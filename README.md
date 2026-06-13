@@ -35,12 +35,14 @@ python scripts/build_site_data.py
 Preview locally:
 
 ```bash
-python -m http.server 8000 --directory docs
+python scripts/serve_data_browser.py
 ```
 
 Then open `http://localhost:8000`.
 
-For GitHub Pages, set the source to the `docs/` folder on the `main` branch.
+The date-level odds table uses the local API server above. The static files in `docs/`
+can still be hosted by GitHub Pages, but the parquet-backed odds lookup requires this
+local Python server.
 
 ## Notes
 

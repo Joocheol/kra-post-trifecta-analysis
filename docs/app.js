@@ -90,6 +90,96 @@ function renderSchemaOptions(schemas) {
   }
 }
 
+async function loadAvailableDates() {
+  const dateSelect = document.getElementById("date-select");
+  const status = document.getElementById("odds-status");
+
+  try {
+    const response = await fetch("./api/dates");
+    if (!response.ok) {
+      throw new Error("API server unavailable");
+    }
+    const payload = await response.json();
+    dateSelect.innerHTML = "";
+    for (const date of payload.dates.reverse()) {
+      const option = document.createElement("option");
+      option.value = date;
+      option.textContent = date;
+      dateSelect.appendChild(option);
+    }
+    status.textContent = `${payload.dates.length} available parsed race dates.`;
+    document.getElementById("load-odds").disabled = false;
+  } catch (error) {
+    document.getElementById("load-odds").disabled = true;
+    status.textContent = "Run `python scripts/serve_data_browser.py` to enable date-level odds lookup.";
+  }
+}
+
+function formatBoolean(value) {
+  if (value === true) return "yes";
+  if (value === false) return "no";
+  return "";
+}
+
+function renderOddsRows(rows) {
+  const body = document.getElementById("odds-body");
+  body.innerHTML = "";
+
+  for (const row of rows) {
+    const tr = document.createElement("tr");
+    const values = [
+      row.race_id,
+      row.meet,
+      row.market,
+      row.combination,
+      row.odds == null ? "" : Number(row.odds).toLocaleString("en-US"),
+      formatBoolean(row.is_hit),
+      formatBoolean(row.is_capped_odds),
+      row.arrival_order,
+    ];
+
+    for (const value of values) {
+      const td = document.createElement("td");
+      td.textContent = value ?? "";
+      tr.appendChild(td);
+    }
+    body.appendChild(tr);
+  }
+}
+
+async function loadOddsForSelection() {
+  const button = document.getElementById("load-odds");
+  const date = document.getElementById("date-select").value;
+  const market = document.getElementById("market-select").value;
+  const status = document.getElementById("odds-status");
+
+  if (!date) return;
+
+  button.disabled = true;
+  status.textContent = `Loading odds for ${date}...`;
+
+  try {
+    const response = await fetch(`./api/odds?date=${encodeURIComponent(date)}&market=${encodeURIComponent(market)}&limit=5000`);
+    if (!response.ok) {
+      throw new Error(`API request failed: ${response.status}`);
+    }
+    const payload = await response.json();
+    renderOddsRows(payload.rows);
+    const suffix = payload.truncated ? ` Showing first ${formatter.format(payload.returned)}.` : "";
+    status.textContent = `${formatter.format(payload.total)} rows for ${payload.date}.${suffix}`;
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+}
+
+function wireOddsControls() {
+  document.getElementById("load-odds").addEventListener("click", loadOddsForSelection);
+  document.getElementById("market-select").addEventListener("change", loadOddsForSelection);
+  document.getElementById("date-select").addEventListener("change", loadOddsForSelection);
+}
+
 function wireCoverageToggle(summary) {
   const buttons = document.querySelectorAll("[data-chart]");
   const chart = document.getElementById("year-chart");
@@ -136,6 +226,9 @@ async function init() {
   );
   renderSamples(summary.raw.samples);
   renderSchemaOptions(summary.parsed.schemas);
+  wireOddsControls();
+  await loadAvailableDates();
+  await loadOddsForSelection();
 }
 
 init().catch((error) => {

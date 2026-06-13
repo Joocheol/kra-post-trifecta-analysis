@@ -93,6 +93,55 @@
         </article>
       </section>
 
+      <section id="odds" class="panel" aria-labelledby="odds-title">
+        <div class="panel-header odds-header">
+          <div>
+            <p class="eyebrow">Odds table</p>
+            <h2 id="odds-title">Daily market odds</h2>
+          </div>
+          <div class="odds-controls">
+            <label class="filter">
+              <span>Date</span>
+              <select id="date-select"></select>
+            </label>
+            <label class="filter">
+              <span>Market</span>
+              <select id="market-select">
+                <option value="all">All markets</option>
+                <option value="win">win</option>
+                <option value="place">place</option>
+                <option value="quinella">quinella</option>
+                <option value="exacta">exacta</option>
+                <option value="quinella_place">quinella_place</option>
+                <option value="trio">trio</option>
+                <option value="trifecta">trifecta</option>
+              </select>
+            </label>
+            <button id="load-odds" class="command-button">Load</button>
+          </div>
+        </div>
+        <div id="odds-status" class="table-status">
+          Start the local API server to load date-level odds.
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Race</th>
+                <th>Meet</th>
+                <th>Market</th>
+                <th>Combination</th>
+                <th>Odds</th>
+                <th>Hit</th>
+                <th>Capped</th>
+                <th>Arrival order</th>
+              </tr>
+            </thead>
+            <tbody id="odds-body"></tbody>
+          </table>
+        </div>
+      </section>
+
       <section id="schemas" class="panel" aria-labelledby="schemas-title">
         <div class="panel-header">
           <div>
