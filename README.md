@@ -30,6 +30,7 @@ Regenerate the site metadata:
 
 ```bash
 python scripts/build_site_data.py
+python scripts/build_static_odds_data.py
 ```
 
 Preview locally:
@@ -41,8 +42,7 @@ python scripts/serve_data_browser.py
 Then open `http://localhost:8000`.
 
 The date-level odds table uses the local API server above. The static files in `docs/`
-can still be hosted by GitHub Pages, but the parquet-backed odds lookup requires this
-local Python server.
+can also be hosted by GitHub Pages after running `build_static_odds_data.py`.
 
 ## Notes
 

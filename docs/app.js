@@ -110,9 +110,35 @@ async function loadAvailableDates() {
     status.textContent = `${payload.dates.length} available parsed race dates.`;
     document.getElementById("load-odds").disabled = false;
   } catch (error) {
-    document.getElementById("load-odds").disabled = true;
-    status.textContent = "Run `python scripts/serve_data_browser.py` to enable date-level odds lookup.";
+    const staticManifest = await loadStaticOddsManifest();
+    dateSelect.innerHTML = "";
+    for (const item of [...staticManifest.dates].reverse()) {
+      const option = document.createElement("option");
+      option.value = item.date;
+      option.textContent = item.date;
+      dateSelect.appendChild(option);
+    }
+    window.staticOddsManifest = staticManifest;
+    status.textContent = `${staticManifest.dates.length} precomputed race dates.`;
+    document.getElementById("load-odds").disabled = false;
   }
+}
+
+async function loadStaticOddsManifest() {
+  const response = await fetch("./data/odds/manifest.json");
+  if (!response.ok) {
+    throw new Error("No local API or precomputed odds manifest is available.");
+  }
+  return response.json();
+}
+
+async function readGzipJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`Static odds file not found: ${response.status}`);
+  }
+  const stream = response.body.pipeThrough(new DecompressionStream("gzip"));
+  return new Response(stream).json();
 }
 
 function formatBoolean(value) {
@@ -125,7 +151,19 @@ function renderOddsRows(rows) {
   const body = document.getElementById("odds-body");
   body.innerHTML = "";
 
-  for (const row of rows) {
+  for (const sourceRow of rows) {
+    const row = Array.isArray(sourceRow)
+      ? {
+          race_id: sourceRow[0],
+          meet: sourceRow[1],
+          market: sourceRow[2],
+          combination: sourceRow[3].join("-"),
+          odds: sourceRow[4],
+          is_hit: sourceRow[5],
+          is_capped_odds: sourceRow[6],
+          arrival_order: sourceRow[7],
+        }
+      : sourceRow;
     const tr = document.createElement("tr");
     const values = [
       row.race_id,
@@ -159,11 +197,7 @@ async function loadOddsForSelection() {
   status.textContent = `Loading odds for ${date}...`;
 
   try {
-    const response = await fetch(`./api/odds?date=${encodeURIComponent(date)}&market=${encodeURIComponent(market)}&limit=5000`);
-    if (!response.ok) {
-      throw new Error(`API request failed: ${response.status}`);
-    }
-    const payload = await response.json();
+    const payload = await loadOddsPayload(date, market);
     renderOddsRows(payload.rows);
     const suffix = payload.truncated ? ` Showing first ${formatter.format(payload.returned)}.` : "";
     status.textContent = `${formatter.format(payload.total)} rows for ${payload.date}.${suffix}`;
@@ -172,6 +206,37 @@ async function loadOddsForSelection() {
   } finally {
     button.disabled = false;
   }
+}
+
+async function loadOddsPayload(date, market) {
+  try {
+    const response = await fetch(`./api/odds?date=${encodeURIComponent(date)}&market=${encodeURIComponent(market)}&limit=5000`);
+    if (!response.ok) {
+      throw new Error(`API request failed: ${response.status}`);
+    }
+    return response.json();
+  } catch (error) {
+    return loadStaticOddsPayload(date, market);
+  }
+}
+
+async function loadStaticOddsPayload(date, market) {
+  const manifest = window.staticOddsManifest ?? await loadStaticOddsManifest();
+  window.staticOddsManifest = manifest;
+  const item = manifest.dates.find((entry) => entry.date === date);
+  if (!item) {
+    return { date, rows: [], returned: 0, total: 0, truncated: false };
+  }
+  const payload = await readGzipJson(`./${item.file}`);
+  const filteredRows = market === "all" ? payload.rows : payload.rows.filter((row) => row[2] === market);
+  const rows = filteredRows.slice(0, 5000);
+  return {
+    date,
+    rows,
+    total: filteredRows.length,
+    returned: rows.length,
+    truncated: filteredRows.length > rows.length,
+  };
 }
 
 function wireOddsControls() {
