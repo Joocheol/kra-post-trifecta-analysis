@@ -1,0 +1,2 @@
+KRA/raw_collected_v3_15w/**/*.json.gz filter=lfs diff=lfs merge=lfs -text
+KRA/parsed/**/*.parquet filter=lfs diff=lfs merge=lfs -text

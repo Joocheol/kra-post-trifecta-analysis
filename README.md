@@ -1,0 +1,27 @@
+# KRA Post-Trifecta Analysis
+
+This repository contains a KRA betting-market data subset for a fresh analysis workflow.
+
+## Data Scope
+
+- Race-date range: `2016-06-10` through `2025-12-31`
+- Cutover rationale: `trifecta` is available from `2016-06-10`, so this repo starts at the post-trifecta market era.
+- Raw source subset: `KRA/raw_collected_v3_15w/`
+- Parsed parquet subset: `KRA/parsed/`
+
+## Included Parsed Partitions
+
+- `kra_2016_post`
+- `kra_2017` through `kra_2025`
+
+## Python Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+## Notes
+
+Raw files are stored as compressed JSON files. Parsed files are parquet datasets intended to be read with `pyarrow`.
