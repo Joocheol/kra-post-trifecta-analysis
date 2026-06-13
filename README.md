@@ -22,6 +22,26 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
+## Data Browser
+
+This repo includes a static data browser in `docs/`.
+
+Regenerate the site metadata:
+
+```bash
+python scripts/build_site_data.py
+```
+
+Preview locally:
+
+```bash
+python -m http.server 8000 --directory docs
+```
+
+Then open `http://localhost:8000`.
+
+For GitHub Pages, set the source to the `docs/` folder on the `main` branch.
+
 ## Notes
 
 Raw files are stored as compressed JSON files. Parsed files are parquet datasets intended to be read with `pyarrow`.
