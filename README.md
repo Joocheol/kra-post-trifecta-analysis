@@ -5,14 +5,24 @@ This repository contains a KRA betting-market data subset for a fresh analysis w
 ## Data Scope
 
 - Race-date range: `2016-06-10` through `2025-12-31`
+- Excluded years: `2020`, `2021` (COVID period)
 - Cutover rationale: `trifecta` is available from `2016-06-10`, so this repo starts at the post-trifecta market era.
 - Raw source subset: `KRA/raw_collected_v3_15w/`
 - Parsed parquet subset: `KRA/parsed/`
+- Parsed source: regenerated from the raw JSON gzip files with `scripts/kra_reparse_raw.py`
 
 ## Included Parsed Partitions
 
 - `kra_2016_post`
-- `kra_2017` through `kra_2025`
+- `kra_2017`, `kra_2018`, `kra_2019`
+- `kra_2022`, `kra_2023`, `kra_2024`, `kra_2025`
+
+The current raw and parsed race universes match exactly for this subset:
+
+- Raw races: `19,301`
+- Parsed races: `19,301`
+- Parsed-only races: `0`
+- Raw-only races: `0`
 
 ## Python Setup
 

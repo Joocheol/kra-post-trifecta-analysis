@@ -169,6 +169,7 @@ def main() -> None:
         "scope": {
             "start_date": "2016-06-10",
             "end_date": "2025-12-31",
+            "excluded_years": ["2020", "2021"],
             "reason": "Post-trifecta market era",
         },
         "raw": summarize_raw(),

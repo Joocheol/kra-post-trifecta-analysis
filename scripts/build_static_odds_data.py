@@ -51,6 +51,12 @@ def compact_row(row: dict, market: str) -> list:
 
 def main() -> None:
     OUT_ROOT.mkdir(parents=True, exist_ok=True)
+    for stale_path in OUT_ROOT.glob("*.json.gz"):
+        stale_path.unlink()
+    manifest_path = OUT_ROOT / "manifest.json"
+    if manifest_path.exists():
+        manifest_path.unlink()
+
     rows_by_date: dict[str, list] = defaultdict(list)
     files = sorted(PARSED_ROOT.glob("kra_*/market=*/year=*/month=*/*.parquet"))
 

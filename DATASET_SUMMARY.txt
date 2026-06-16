@@ -1,5 +1,9 @@
 Dataset subset creation summary
 ================================
 Date range: 2016-06-10 through 2025-12-31
+Excluded years: 2020, 2021
 Raw JSON gzip files copied: 19301
-Parsed partitions copied: kra_2016_post, kra_2017, kra_2018, kra_2019, kra_2020, kra_2021, kra_2022, kra_2023, kra_2024, kra_2025
+Parsed source: regenerated from raw JSON gzip files
+Parsed races: 19301
+Parsed/raw race_id comparison: parsed_only=0, raw_only=0, overlap=19301
+Parsed partitions copied: kra_2016_post, kra_2017, kra_2018, kra_2019, kra_2022, kra_2023, kra_2024, kra_2025
