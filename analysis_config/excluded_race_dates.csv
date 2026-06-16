@@ -1,0 +1,2 @@
+race_date,scope,reason
+2018-07-01,all_markets,Analysis exclusion: odds greater than 9999.9 are concentrated on this race date.

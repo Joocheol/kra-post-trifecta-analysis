@@ -6,10 +6,15 @@ This repository contains a KRA betting-market data subset for a fresh analysis w
 
 - Race-date range: `2016-06-10` through `2025-12-31`
 - Excluded years: `2020`, `2021` (COVID period)
+- Analysis-excluded race dates: `2018-07-01`
 - Cutover rationale: `trifecta` is available from `2016-06-10`, so this repo starts at the post-trifecta market era.
 - Raw source subset: `KRA/raw_collected_v3_15w/`
 - Parsed parquet subset: `KRA/parsed/`
 - Parsed source: regenerated from the raw JSON gzip files with `scripts/kra_reparse_raw.py`
+
+Analysis date exclusions are listed in `analysis_config/excluded_race_dates.csv`.
+The excluded dates remain in raw and parsed data so the dataset stays source-complete,
+but downstream analysis should filter them out.
 
 ## Included Parsed Partitions
 

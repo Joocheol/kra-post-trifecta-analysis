@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-16T05:42:18.144995+00:00",
+  "generated_at": "2026-06-16T06:29:55.200769+00:00",
   "parsed": {
     "by_dataset": {
       "kra_2016_post": {
@@ -495,6 +495,9 @@
   "repo": "kra-post-trifecta-analysis",
   "scope": {
     "end_date": "2025-12-31",
+    "excluded_race_dates": [
+      "2018-07-01"
+    ],
     "excluded_years": [
       "2020",
       "2021"

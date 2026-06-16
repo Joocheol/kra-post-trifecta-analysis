@@ -2,6 +2,7 @@ Dataset subset creation summary
 ================================
 Date range: 2016-06-10 through 2025-12-31
 Excluded years: 2020, 2021
+Analysis-excluded race dates: 2018-07-01
 Raw JSON gzip files copied: 19301
 Parsed source: regenerated from raw JSON gzip files
 Parsed races: 19301
