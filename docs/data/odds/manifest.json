@@ -9,14 +9,14 @@
     {
       "date": "2016-06-11",
       "file": "data/odds/2016-06-11.json.gz",
-      "rows": 12123,
-      "size_bytes": 63329
+      "rows": 21461,
+      "size_bytes": 113768
     },
     {
       "date": "2016-06-12",
       "file": "data/odds/2016-06-12.json.gz",
-      "rows": 10359,
-      "size_bytes": 55752
+      "rows": 19387,
+      "size_bytes": 101588
     },
     {
       "date": "2016-06-17",
@@ -27,32 +27,32 @@
     {
       "date": "2016-06-18",
       "file": "data/odds/2016-06-18.json.gz",
-      "rows": 13559,
-      "size_bytes": 70479
+      "rows": 20715,
+      "size_bytes": 109531
     },
     {
       "date": "2016-06-19",
       "file": "data/odds/2016-06-19.json.gz",
-      "rows": 13916,
-      "size_bytes": 73366
+      "rows": 21261,
+      "size_bytes": 113871
     },
     {
       "date": "2016-06-24",
       "file": "data/odds/2016-06-24.json.gz",
-      "rows": 20923,
-      "size_bytes": 111349
+      "rows": 17015,
+      "size_bytes": 90332
     },
     {
       "date": "2016-06-25",
       "file": "data/odds/2016-06-25.json.gz",
-      "rows": 15730,
-      "size_bytes": 81938
+      "rows": 21806,
+      "size_bytes": 115807
     },
     {
       "date": "2016-06-26",
       "file": "data/odds/2016-06-26.json.gz",
-      "rows": 16444,
-      "size_bytes": 82501
+      "rows": 23132,
+      "size_bytes": 119421
     },
     {
       "date": "2016-07-01",
@@ -63,14 +63,14 @@
     {
       "date": "2016-07-02",
       "file": "data/odds/2016-07-02.json.gz",
-      "rows": 7630,
-      "size_bytes": 43539
+      "rows": 12910,
+      "size_bytes": 73965
     },
     {
       "date": "2016-07-03",
       "file": "data/odds/2016-07-03.json.gz",
-      "rows": 9367,
-      "size_bytes": 51843
+      "rows": 20285,
+      "size_bytes": 105769
     },
     {
       "date": "2016-07-08",
@@ -81,14 +81,14 @@
     {
       "date": "2016-07-09",
       "file": "data/odds/2016-07-09.json.gz",
-      "rows": 10981,
-      "size_bytes": 59488
+      "rows": 18699,
+      "size_bytes": 102694
     },
     {
       "date": "2016-07-10",
       "file": "data/odds/2016-07-10.json.gz",
-      "rows": 8439,
-      "size_bytes": 46180
+      "rows": 12542,
+      "size_bytes": 69285
     },
     {
       "date": "2016-07-15",
@@ -99,14 +99,14 @@
     {
       "date": "2016-07-16",
       "file": "data/odds/2016-07-16.json.gz",
-      "rows": 16264,
-      "size_bytes": 84985
+      "rows": 24812,
+      "size_bytes": 132556
     },
     {
       "date": "2016-07-17",
       "file": "data/odds/2016-07-17.json.gz",
-      "rows": 10196,
-      "size_bytes": 54420
+      "rows": 18563,
+      "size_bytes": 99350
     },
     {
       "date": "2016-07-22",
@@ -117,14 +117,14 @@
     {
       "date": "2016-07-23",
       "file": "data/odds/2016-07-23.json.gz",
-      "rows": 12482,
-      "size_bytes": 68073
+      "rows": 18417,
+      "size_bytes": 101395
     },
     {
       "date": "2016-07-24",
       "file": "data/odds/2016-07-24.json.gz",
-      "rows": 10639,
-      "size_bytes": 58775
+      "rows": 20798,
+      "size_bytes": 109869
     },
     {
       "date": "2016-07-29",
@@ -135,8 +135,8 @@
     {
       "date": "2016-07-30",
       "file": "data/odds/2016-07-30.json.gz",
-      "rows": 16987,
-      "size_bytes": 88030
+      "rows": 21380,
+      "size_bytes": 113045
     },
     {
       "date": "2016-07-31",
@@ -153,8 +153,14 @@
     {
       "date": "2016-08-06",
       "file": "data/odds/2016-08-06.json.gz",
-      "rows": 10231,
-      "size_bytes": 53824
+      "rows": 8336,
+      "size_bytes": 46586
+    },
+    {
+      "date": "2016-08-07",
+      "file": "data/odds/2016-08-07.json.gz",
+      "rows": 18560,
+      "size_bytes": 97776
     },
     {
       "date": "2016-08-12",
@@ -171,8 +177,8 @@
     {
       "date": "2016-08-14",
       "file": "data/odds/2016-08-14.json.gz",
-      "rows": 16057,
-      "size_bytes": 84510
+      "rows": 19407,
+      "size_bytes": 102956
     },
     {
       "date": "2016-08-19",
@@ -183,14 +189,14 @@
     {
       "date": "2016-08-20",
       "file": "data/odds/2016-08-20.json.gz",
-      "rows": 21513,
-      "size_bytes": 109216
+      "rows": 30561,
+      "size_bytes": 159551
     },
     {
       "date": "2016-08-21",
       "file": "data/odds/2016-08-21.json.gz",
-      "rows": 20520,
-      "size_bytes": 102962
+      "rows": 25030,
+      "size_bytes": 128765
     },
     {
       "date": "2016-08-26",
@@ -201,14 +207,14 @@
     {
       "date": "2016-08-27",
       "file": "data/odds/2016-08-27.json.gz",
-      "rows": 19580,
-      "size_bytes": 102776
+      "rows": 28080,
+      "size_bytes": 149169
     },
     {
       "date": "2016-08-28",
       "file": "data/odds/2016-08-28.json.gz",
-      "rows": 16046,
-      "size_bytes": 84765
+      "rows": 20029,
+      "size_bytes": 108394
     },
     {
       "date": "2016-09-02",
@@ -219,14 +225,14 @@
     {
       "date": "2016-09-03",
       "file": "data/odds/2016-09-03.json.gz",
-      "rows": 12637,
-      "size_bytes": 68422
+      "rows": 22622,
+      "size_bytes": 123778
     },
     {
       "date": "2016-09-04",
       "file": "data/odds/2016-09-04.json.gz",
-      "rows": 13651,
-      "size_bytes": 71801
+      "rows": 21466,
+      "size_bytes": 113834
     },
     {
       "date": "2016-09-09",
@@ -237,14 +243,14 @@
     {
       "date": "2016-09-10",
       "file": "data/odds/2016-09-10.json.gz",
-      "rows": 24187,
-      "size_bytes": 121284
+      "rows": 34335,
+      "size_bytes": 176038
     },
     {
       "date": "2016-09-11",
       "file": "data/odds/2016-09-11.json.gz",
-      "rows": 25249,
-      "size_bytes": 122739
+      "rows": 32059,
+      "size_bytes": 157116
     },
     {
       "date": "2016-09-23",
@@ -255,14 +261,14 @@
     {
       "date": "2016-09-24",
       "file": "data/odds/2016-09-24.json.gz",
-      "rows": 26184,
-      "size_bytes": 131109
+      "rows": 36042,
+      "size_bytes": 184761
     },
     {
       "date": "2016-09-25",
       "file": "data/odds/2016-09-25.json.gz",
-      "rows": 25561,
-      "size_bytes": 125836
+      "rows": 36746,
+      "size_bytes": 182613
     },
     {
       "date": "2016-09-30",
@@ -273,14 +279,14 @@
     {
       "date": "2016-10-01",
       "file": "data/odds/2016-10-01.json.gz",
-      "rows": 14000,
-      "size_bytes": 74857
+      "rows": 22595,
+      "size_bytes": 122820
     },
     {
       "date": "2016-10-02",
       "file": "data/odds/2016-10-02.json.gz",
-      "rows": 16740,
-      "size_bytes": 89798
+      "rows": 24714,
+      "size_bytes": 131038
     },
     {
       "date": "2016-10-07",
@@ -291,14 +297,14 @@
     {
       "date": "2016-10-08",
       "file": "data/odds/2016-10-08.json.gz",
-      "rows": 13619,
-      "size_bytes": 74185
+      "rows": 20116,
+      "size_bytes": 111027
     },
     {
       "date": "2016-10-09",
       "file": "data/odds/2016-10-09.json.gz",
-      "rows": 14297,
-      "size_bytes": 76662
+      "rows": 22338,
+      "size_bytes": 119002
     },
     {
       "date": "2016-10-14",
@@ -309,14 +315,14 @@
     {
       "date": "2016-10-15",
       "file": "data/odds/2016-10-15.json.gz",
-      "rows": 13432,
-      "size_bytes": 72560
+      "rows": 19066,
+      "size_bytes": 104336
     },
     {
       "date": "2016-10-16",
       "file": "data/odds/2016-10-16.json.gz",
-      "rows": 13581,
-      "size_bytes": 72097
+      "rows": 22379,
+      "size_bytes": 117680
     },
     {
       "date": "2016-10-21",
@@ -327,32 +333,32 @@
     {
       "date": "2016-10-22",
       "file": "data/odds/2016-10-22.json.gz",
-      "rows": 13887,
-      "size_bytes": 71944
+      "rows": 19964,
+      "size_bytes": 105450
     },
     {
       "date": "2016-10-23",
       "file": "data/odds/2016-10-23.json.gz",
-      "rows": 16302,
-      "size_bytes": 88446
+      "rows": 21342,
+      "size_bytes": 117137
     },
     {
       "date": "2016-10-28",
       "file": "data/odds/2016-10-28.json.gz",
-      "rows": 24231,
-      "size_bytes": 125964
+      "rows": 23191,
+      "size_bytes": 120062
     },
     {
       "date": "2016-10-29",
       "file": "data/odds/2016-10-29.json.gz",
-      "rows": 17330,
-      "size_bytes": 88073
+      "rows": 24878,
+      "size_bytes": 128879
     },
     {
       "date": "2016-10-30",
       "file": "data/odds/2016-10-30.json.gz",
-      "rows": 14156,
-      "size_bytes": 73053
+      "rows": 23905,
+      "size_bytes": 123472
     },
     {
       "date": "2016-11-04",
@@ -363,14 +369,14 @@
     {
       "date": "2016-11-05",
       "file": "data/odds/2016-11-05.json.gz",
-      "rows": 14815,
-      "size_bytes": 78873
+      "rows": 22342,
+      "size_bytes": 121208
     },
     {
       "date": "2016-11-06",
       "file": "data/odds/2016-11-06.json.gz",
-      "rows": 15729,
-      "size_bytes": 84796
+      "rows": 24317,
+      "size_bytes": 128775
     },
     {
       "date": "2016-11-11",
@@ -381,14 +387,14 @@
     {
       "date": "2016-11-12",
       "file": "data/odds/2016-11-12.json.gz",
-      "rows": 12541,
-      "size_bytes": 67102
+      "rows": 22897,
+      "size_bytes": 123115
     },
     {
       "date": "2016-11-13",
       "file": "data/odds/2016-11-13.json.gz",
-      "rows": 13998,
-      "size_bytes": 72980
+      "rows": 20035,
+      "size_bytes": 104699
     },
     {
       "date": "2016-11-18",
@@ -399,14 +405,14 @@
     {
       "date": "2016-11-19",
       "file": "data/odds/2016-11-19.json.gz",
-      "rows": 17402,
-      "size_bytes": 86907
+      "rows": 24890,
+      "size_bytes": 128025
     },
     {
       "date": "2016-11-20",
       "file": "data/odds/2016-11-20.json.gz",
-      "rows": 16235,
-      "size_bytes": 84309
+      "rows": 26206,
+      "size_bytes": 134966
     },
     {
       "date": "2016-11-25",
@@ -417,14 +423,14 @@
     {
       "date": "2016-11-26",
       "file": "data/odds/2016-11-26.json.gz",
-      "rows": 19565,
-      "size_bytes": 95292
+      "rows": 29981,
+      "size_bytes": 151167
     },
     {
       "date": "2016-11-27",
       "file": "data/odds/2016-11-27.json.gz",
-      "rows": 18458,
-      "size_bytes": 97036
+      "rows": 28348,
+      "size_bytes": 149971
     },
     {
       "date": "2016-12-02",
@@ -435,14 +441,14 @@
     {
       "date": "2016-12-03",
       "file": "data/odds/2016-12-03.json.gz",
-      "rows": 13850,
-      "size_bytes": 74480
+      "rows": 23277,
+      "size_bytes": 125738
     },
     {
       "date": "2016-12-04",
       "file": "data/odds/2016-12-04.json.gz",
-      "rows": 17333,
-      "size_bytes": 89194
+      "rows": 25053,
+      "size_bytes": 129417
     },
     {
       "date": "2016-12-09",
@@ -453,14 +459,14 @@
     {
       "date": "2016-12-10",
       "file": "data/odds/2016-12-10.json.gz",
-      "rows": 12379,
-      "size_bytes": 66622
+      "rows": 19712,
+      "size_bytes": 107210
     },
     {
       "date": "2016-12-11",
       "file": "data/odds/2016-12-11.json.gz",
-      "rows": 13265,
-      "size_bytes": 74737
+      "rows": 20829,
+      "size_bytes": 114560
     },
     {
       "date": "2016-12-16",
@@ -471,14 +477,14 @@
     {
       "date": "2016-12-17",
       "file": "data/odds/2016-12-17.json.gz",
-      "rows": 18487,
-      "size_bytes": 97803
+      "rows": 26407,
+      "size_bytes": 141972
     },
     {
       "date": "2016-12-18",
       "file": "data/odds/2016-12-18.json.gz",
-      "rows": 20631,
-      "size_bytes": 103654
+      "rows": 30380,
+      "size_bytes": 155023
     },
     {
       "date": "2016-12-23",
@@ -489,8 +495,8 @@
     {
       "date": "2016-12-24",
       "file": "data/odds/2016-12-24.json.gz",
-      "rows": 25346,
-      "size_bytes": 129849
+      "rows": 33086,
+      "size_bytes": 172759
     },
     {
       "date": "2016-12-25",
@@ -503,12 +509,6 @@
       "file": "data/odds/2016-12-30.json.gz",
       "rows": 22096,
       "size_bytes": 117442
-    },
-    {
-      "date": "2016-12-31",
-      "file": "data/odds/2016-12-31.json.gz",
-      "rows": 25016,
-      "size_bytes": 128115
     },
     {
       "date": "2017-01-06",
@@ -525,8 +525,8 @@
     {
       "date": "2017-01-08",
       "file": "data/odds/2017-01-08.json.gz",
-      "rows": 15895,
-      "size_bytes": 86574
+      "rows": 26432,
+      "size_bytes": 141751
     },
     {
       "date": "2017-01-13",
@@ -537,14 +537,14 @@
     {
       "date": "2017-01-14",
       "file": "data/odds/2017-01-14.json.gz",
-      "rows": 20717,
-      "size_bytes": 109726
+      "rows": 30575,
+      "size_bytes": 163783
     },
     {
       "date": "2017-01-15",
       "file": "data/odds/2017-01-15.json.gz",
-      "rows": 18889,
-      "size_bytes": 100879
+      "rows": 27153,
+      "size_bytes": 146079
     },
     {
       "date": "2017-01-20",
@@ -555,14 +555,14 @@
     {
       "date": "2017-01-21",
       "file": "data/odds/2017-01-21.json.gz",
-      "rows": 19996,
-      "size_bytes": 106208
+      "rows": 29854,
+      "size_bytes": 160843
     },
     {
       "date": "2017-01-22",
       "file": "data/odds/2017-01-22.json.gz",
-      "rows": 20108,
-      "size_bytes": 106589
+      "rows": 29500,
+      "size_bytes": 158060
     },
     {
       "date": "2017-02-03",
@@ -573,14 +573,14 @@
     {
       "date": "2017-02-04",
       "file": "data/odds/2017-02-04.json.gz",
-      "rows": 21505,
-      "size_bytes": 113090
+      "rows": 30613,
+      "size_bytes": 164056
     },
     {
       "date": "2017-02-05",
       "file": "data/odds/2017-02-05.json.gz",
-      "rows": 19677,
-      "size_bytes": 101365
+      "rows": 29783,
+      "size_bytes": 155178
     },
     {
       "date": "2017-02-10",
@@ -591,14 +591,14 @@
     {
       "date": "2017-02-11",
       "file": "data/odds/2017-02-11.json.gz",
-      "rows": 17989,
-      "size_bytes": 94658
+      "rows": 27327,
+      "size_bytes": 146446
     },
     {
       "date": "2017-02-12",
       "file": "data/odds/2017-02-12.json.gz",
-      "rows": 16733,
-      "size_bytes": 88577
+      "rows": 26192,
+      "size_bytes": 138859
     },
     {
       "date": "2017-02-17",
@@ -609,14 +609,14 @@
     {
       "date": "2017-02-18",
       "file": "data/odds/2017-02-18.json.gz",
-      "rows": 18494,
-      "size_bytes": 97556
+      "rows": 27693,
+      "size_bytes": 147469
     },
     {
       "date": "2017-02-19",
       "file": "data/odds/2017-02-19.json.gz",
-      "rows": 15514,
-      "size_bytes": 79905
+      "rows": 26051,
+      "size_bytes": 132312
     },
     {
       "date": "2017-02-24",
@@ -627,14 +627,14 @@
     {
       "date": "2017-02-25",
       "file": "data/odds/2017-02-25.json.gz",
-      "rows": 21074,
-      "size_bytes": 105281
+      "rows": 29981,
+      "size_bytes": 155160
     },
     {
       "date": "2017-02-26",
       "file": "data/odds/2017-02-26.json.gz",
-      "rows": 17953,
-      "size_bytes": 91981
+      "rows": 26914,
+      "size_bytes": 139615
     },
     {
       "date": "2017-03-03",
@@ -645,14 +645,14 @@
     {
       "date": "2017-03-04",
       "file": "data/odds/2017-03-04.json.gz",
-      "rows": 17043,
-      "size_bytes": 86591
+      "rows": 25164,
+      "size_bytes": 132629
     },
     {
       "date": "2017-03-05",
       "file": "data/odds/2017-03-05.json.gz",
-      "rows": 15088,
-      "size_bytes": 78186
+      "rows": 24197,
+      "size_bytes": 125017
     },
     {
       "date": "2017-03-10",
@@ -663,14 +663,14 @@
     {
       "date": "2017-03-11",
       "file": "data/odds/2017-03-11.json.gz",
-      "rows": 16564,
-      "size_bytes": 85616
+      "rows": 23430,
+      "size_bytes": 125261
     },
     {
       "date": "2017-03-12",
       "file": "data/odds/2017-03-12.json.gz",
-      "rows": 17071,
-      "size_bytes": 86589
+      "rows": 26961,
+      "size_bytes": 138941
     },
     {
       "date": "2017-03-17",
@@ -681,14 +681,14 @@
     {
       "date": "2017-03-18",
       "file": "data/odds/2017-03-18.json.gz",
-      "rows": 15715,
-      "size_bytes": 82089
+      "rows": 25233,
+      "size_bytes": 134547
     },
     {
       "date": "2017-03-19",
       "file": "data/odds/2017-03-19.json.gz",
-      "rows": 18815,
-      "size_bytes": 94106
+      "rows": 30464,
+      "size_bytes": 150518
     },
     {
       "date": "2017-03-24",
@@ -699,14 +699,14 @@
     {
       "date": "2017-03-25",
       "file": "data/odds/2017-03-25.json.gz",
-      "rows": 21901,
-      "size_bytes": 108274
+      "rows": 28759,
+      "size_bytes": 147518
     },
     {
       "date": "2017-03-26",
       "file": "data/odds/2017-03-26.json.gz",
-      "rows": 18188,
-      "size_bytes": 91058
+      "rows": 29837,
+      "size_bytes": 150300
     },
     {
       "date": "2017-03-31",
@@ -717,14 +717,14 @@
     {
       "date": "2017-04-01",
       "file": "data/odds/2017-04-01.json.gz",
-      "rows": 15589,
-      "size_bytes": 81389
+      "rows": 24867,
+      "size_bytes": 133427
     },
     {
       "date": "2017-04-02",
       "file": "data/odds/2017-04-02.json.gz",
-      "rows": 14545,
-      "size_bytes": 77893
+      "rows": 24294,
+      "size_bytes": 129543
     },
     {
       "date": "2017-04-07",
@@ -735,14 +735,14 @@
     {
       "date": "2017-04-08",
       "file": "data/odds/2017-04-08.json.gz",
-      "rows": 14132,
-      "size_bytes": 75913
+      "rows": 23968,
+      "size_bytes": 130834
     },
     {
       "date": "2017-04-09",
       "file": "data/odds/2017-04-09.json.gz",
-      "rows": 12223,
-      "size_bytes": 67430
+      "rows": 21110,
+      "size_bytes": 115287
     },
     {
       "date": "2017-04-14",
@@ -753,14 +753,14 @@
     {
       "date": "2017-04-15",
       "file": "data/odds/2017-04-15.json.gz",
-      "rows": 13584,
-      "size_bytes": 72777
+      "rows": 23219,
+      "size_bytes": 126213
     },
     {
       "date": "2017-04-16",
       "file": "data/odds/2017-04-16.json.gz",
-      "rows": 12446,
-      "size_bytes": 66673
+      "rows": 19757,
+      "size_bytes": 105390
     },
     {
       "date": "2017-04-21",
@@ -771,14 +771,14 @@
     {
       "date": "2017-04-22",
       "file": "data/odds/2017-04-22.json.gz",
-      "rows": 13524,
-      "size_bytes": 70514
+      "rows": 22989,
+      "size_bytes": 123105
     },
     {
       "date": "2017-04-23",
       "file": "data/odds/2017-04-23.json.gz",
-      "rows": 13761,
-      "size_bytes": 72827
+      "rows": 20492,
+      "size_bytes": 109608
     },
     {
       "date": "2017-04-28",
@@ -789,14 +789,14 @@
     {
       "date": "2017-04-29",
       "file": "data/odds/2017-04-29.json.gz",
-      "rows": 14259,
-      "size_bytes": 74986
+      "rows": 22380,
+      "size_bytes": 120471
     },
     {
       "date": "2017-04-30",
       "file": "data/odds/2017-04-30.json.gz",
-      "rows": 15783,
-      "size_bytes": 81761
+      "rows": 24380,
+      "size_bytes": 127383
     },
     {
       "date": "2017-05-05",
@@ -807,14 +807,14 @@
     {
       "date": "2017-05-06",
       "file": "data/odds/2017-05-06.json.gz",
-      "rows": 12520,
-      "size_bytes": 67038
+      "rows": 20708,
+      "size_bytes": 113268
     },
     {
       "date": "2017-05-07",
       "file": "data/odds/2017-05-07.json.gz",
-      "rows": 11035,
-      "size_bytes": 60326
+      "rows": 22517,
+      "size_bytes": 117859
     },
     {
       "date": "2017-05-12",
@@ -825,14 +825,14 @@
     {
       "date": "2017-05-13",
       "file": "data/odds/2017-05-13.json.gz",
-      "rows": 10309,
-      "size_bytes": 55385
+      "rows": 19379,
+      "size_bytes": 106146
     },
     {
       "date": "2017-05-14",
       "file": "data/odds/2017-05-14.json.gz",
-      "rows": 12449,
-      "size_bytes": 69109
+      "rows": 21693,
+      "size_bytes": 118731
     },
     {
       "date": "2017-05-19",
@@ -843,14 +843,14 @@
     {
       "date": "2017-05-20",
       "file": "data/odds/2017-05-20.json.gz",
-      "rows": 16020,
-      "size_bytes": 83527
+      "rows": 25358,
+      "size_bytes": 136169
     },
     {
       "date": "2017-05-21",
       "file": "data/odds/2017-05-21.json.gz",
-      "rows": 15515,
-      "size_bytes": 80064
+      "rows": 23034,
+      "size_bytes": 120004
     },
     {
       "date": "2017-05-26",
@@ -861,14 +861,14 @@
     {
       "date": "2017-05-27",
       "file": "data/odds/2017-05-27.json.gz",
-      "rows": 15582,
-      "size_bytes": 80408
+      "rows": 23612,
+      "size_bytes": 125503
     },
     {
       "date": "2017-05-28",
       "file": "data/odds/2017-05-28.json.gz",
-      "rows": 16734,
-      "size_bytes": 84511
+      "rows": 26052,
+      "size_bytes": 133598
     },
     {
       "date": "2017-06-02",
@@ -879,14 +879,14 @@
     {
       "date": "2017-06-03",
       "file": "data/odds/2017-06-03.json.gz",
-      "rows": 14099,
-      "size_bytes": 71894
+      "rows": 21662,
+      "size_bytes": 114510
     },
     {
       "date": "2017-06-04",
       "file": "data/odds/2017-06-04.json.gz",
-      "rows": 12395,
-      "size_bytes": 67205
+      "rows": 19617,
+      "size_bytes": 106950
     },
     {
       "date": "2017-06-09",
@@ -897,14 +897,14 @@
     {
       "date": "2017-06-10",
       "file": "data/odds/2017-06-10.json.gz",
-      "rows": 11897,
-      "size_bytes": 66041
+      "rows": 20425,
+      "size_bytes": 113362
     },
     {
       "date": "2017-06-11",
       "file": "data/odds/2017-06-11.json.gz",
-      "rows": 12812,
-      "size_bytes": 68705
+      "rows": 24645,
+      "size_bytes": 127198
     },
     {
       "date": "2017-06-16",
@@ -915,14 +915,14 @@
     {
       "date": "2017-06-17",
       "file": "data/odds/2017-06-17.json.gz",
-      "rows": 13634,
-      "size_bytes": 73026
+      "rows": 21288,
+      "size_bytes": 116546
     },
     {
       "date": "2017-06-18",
       "file": "data/odds/2017-06-18.json.gz",
-      "rows": 12379,
-      "size_bytes": 66320
+      "rows": 21608,
+      "size_bytes": 115763
     },
     {
       "date": "2017-06-23",
@@ -933,14 +933,14 @@
     {
       "date": "2017-06-24",
       "file": "data/odds/2017-06-24.json.gz",
-      "rows": 15515,
-      "size_bytes": 85089
+      "rows": 24132,
+      "size_bytes": 133532
     },
     {
       "date": "2017-06-25",
       "file": "data/odds/2017-06-25.json.gz",
-      "rows": 16013,
-      "size_bytes": 85906
+      "rows": 24900,
+      "size_bytes": 133188
     },
     {
       "date": "2017-06-30",
@@ -951,14 +951,14 @@
     {
       "date": "2017-07-01",
       "file": "data/odds/2017-07-01.json.gz",
-      "rows": 11411,
-      "size_bytes": 62752
+      "rows": 18899,
+      "size_bytes": 105091
     },
     {
       "date": "2017-07-02",
       "file": "data/odds/2017-07-02.json.gz",
-      "rows": 11049,
-      "size_bytes": 60680
+      "rows": 19646,
+      "size_bytes": 106716
     },
     {
       "date": "2017-07-07",
@@ -969,14 +969,14 @@
     {
       "date": "2017-07-08",
       "file": "data/odds/2017-07-08.json.gz",
-      "rows": 13545,
-      "size_bytes": 71818
+      "rows": 17528,
+      "size_bytes": 94757
     },
     {
       "date": "2017-07-09",
       "file": "data/odds/2017-07-09.json.gz",
-      "rows": 9638,
-      "size_bytes": 53805
+      "rows": 18583,
+      "size_bytes": 101967
     },
     {
       "date": "2017-07-14",
@@ -987,14 +987,14 @@
     {
       "date": "2017-07-15",
       "file": "data/odds/2017-07-15.json.gz",
-      "rows": 13002,
-      "size_bytes": 69685
+      "rows": 20579,
+      "size_bytes": 111836
     },
     {
       "date": "2017-07-16",
       "file": "data/odds/2017-07-16.json.gz",
-      "rows": 11308,
-      "size_bytes": 62868
+      "rows": 18353,
+      "size_bytes": 102548
     },
     {
       "date": "2017-07-21",
@@ -1005,14 +1005,14 @@
     {
       "date": "2017-07-22",
       "file": "data/odds/2017-07-22.json.gz",
-      "rows": 11540,
-      "size_bytes": 62290
+      "rows": 16973,
+      "size_bytes": 92945
     },
     {
       "date": "2017-07-23",
       "file": "data/odds/2017-07-23.json.gz",
-      "rows": 12669,
-      "size_bytes": 68774
+      "rows": 23530,
+      "size_bytes": 124545
     },
     {
       "date": "2017-07-28",
@@ -1023,8 +1023,8 @@
     {
       "date": "2017-07-29",
       "file": "data/odds/2017-07-29.json.gz",
-      "rows": 10668,
-      "size_bytes": 59153
+      "rows": 16457,
+      "size_bytes": 91836
     },
     {
       "date": "2017-07-30",
@@ -1041,8 +1041,14 @@
     {
       "date": "2017-08-05",
       "file": "data/odds/2017-08-05.json.gz",
-      "rows": 11376,
-      "size_bytes": 58584
+      "rows": 7462,
+      "size_bytes": 40261
+    },
+    {
+      "date": "2017-08-06",
+      "file": "data/odds/2017-08-06.json.gz",
+      "rows": 20234,
+      "size_bytes": 106171
     },
     {
       "date": "2017-08-11",
@@ -1059,8 +1065,8 @@
     {
       "date": "2017-08-13",
       "file": "data/odds/2017-08-13.json.gz",
-      "rows": 15574,
-      "size_bytes": 84858
+      "rows": 20462,
+      "size_bytes": 111152
     },
     {
       "date": "2017-08-18",
@@ -1071,14 +1077,14 @@
     {
       "date": "2017-08-19",
       "file": "data/odds/2017-08-19.json.gz",
-      "rows": 14407,
-      "size_bytes": 76188
+      "rows": 23225,
+      "size_bytes": 125280
     },
     {
       "date": "2017-08-20",
       "file": "data/odds/2017-08-20.json.gz",
-      "rows": 17670,
-      "size_bytes": 96058
+      "rows": 22621,
+      "size_bytes": 123778
     },
     {
       "date": "2017-08-25",
@@ -1089,14 +1095,14 @@
     {
       "date": "2017-08-26",
       "file": "data/odds/2017-08-26.json.gz",
-      "rows": 16504,
-      "size_bytes": 88304
+      "rows": 25070,
+      "size_bytes": 137291
     },
     {
       "date": "2017-08-27",
       "file": "data/odds/2017-08-27.json.gz",
-      "rows": 14587,
-      "size_bytes": 78631
+      "rows": 19818,
+      "size_bytes": 107984
     },
     {
       "date": "2017-09-01",
@@ -1107,14 +1113,14 @@
     {
       "date": "2017-09-02",
       "file": "data/odds/2017-09-02.json.gz",
-      "rows": 9564,
-      "size_bytes": 52982
+      "rows": 15983,
+      "size_bytes": 89114
     },
     {
       "date": "2017-09-03",
       "file": "data/odds/2017-09-03.json.gz",
-      "rows": 12000,
-      "size_bytes": 65285
+      "rows": 16481,
+      "size_bytes": 90414
     },
     {
       "date": "2017-09-08",
@@ -1125,14 +1131,14 @@
     {
       "date": "2017-09-09",
       "file": "data/odds/2017-09-09.json.gz",
-      "rows": 14498,
-      "size_bytes": 78024
+      "rows": 22403,
+      "size_bytes": 122666
     },
     {
       "date": "2017-09-10",
       "file": "data/odds/2017-09-10.json.gz",
-      "rows": 12990,
-      "size_bytes": 68426
+      "rows": 19819,
+      "size_bytes": 105333
     },
     {
       "date": "2017-09-15",
@@ -1143,14 +1149,14 @@
     {
       "date": "2017-09-16",
       "file": "data/odds/2017-09-16.json.gz",
-      "rows": 12237,
-      "size_bytes": 67169
+      "rows": 21235,
+      "size_bytes": 116809
     },
     {
       "date": "2017-09-17",
       "file": "data/odds/2017-09-17.json.gz",
-      "rows": 10564,
-      "size_bytes": 58205
+      "rows": 18217,
+      "size_bytes": 100167
     },
     {
       "date": "2017-09-22",
@@ -1161,14 +1167,14 @@
     {
       "date": "2017-09-23",
       "file": "data/odds/2017-09-23.json.gz",
-      "rows": 20212,
-      "size_bytes": 104042
+      "rows": 28454,
+      "size_bytes": 150247
     },
     {
       "date": "2017-09-24",
       "file": "data/odds/2017-09-24.json.gz",
-      "rows": 19246,
-      "size_bytes": 97752
+      "rows": 27486,
+      "size_bytes": 142774
     },
     {
       "date": "2017-09-29",
@@ -1179,14 +1185,14 @@
     {
       "date": "2017-09-30",
       "file": "data/odds/2017-09-30.json.gz",
-      "rows": 18777,
-      "size_bytes": 98875
+      "rows": 28726,
+      "size_bytes": 155099
     },
     {
       "date": "2017-10-01",
       "file": "data/odds/2017-10-01.json.gz",
-      "rows": 18168,
-      "size_bytes": 93624
+      "rows": 27828,
+      "size_bytes": 145552
     },
     {
       "date": "2017-10-13",
@@ -1197,14 +1203,14 @@
     {
       "date": "2017-10-14",
       "file": "data/odds/2017-10-14.json.gz",
-      "rows": 19550,
-      "size_bytes": 96395
+      "rows": 29269,
+      "size_bytes": 150336
     },
     {
       "date": "2017-10-15",
       "file": "data/odds/2017-10-15.json.gz",
-      "rows": 18889,
-      "size_bytes": 97310
+      "rows": 28995,
+      "size_bytes": 149240
     },
     {
       "date": "2017-10-20",
@@ -1215,14 +1221,14 @@
     {
       "date": "2017-10-21",
       "file": "data/odds/2017-10-21.json.gz",
-      "rows": 20643,
-      "size_bytes": 105379
+      "rows": 28273,
+      "size_bytes": 147674
     },
     {
       "date": "2017-10-22",
       "file": "data/odds/2017-10-22.json.gz",
-      "rows": 17938,
-      "size_bytes": 89930
+      "rows": 27182,
+      "size_bytes": 138989
     },
     {
       "date": "2017-10-27",
@@ -1233,14 +1239,14 @@
     {
       "date": "2017-10-28",
       "file": "data/odds/2017-10-28.json.gz",
-      "rows": 20878,
-      "size_bytes": 105452
+      "rows": 28129,
+      "size_bytes": 146137
     },
     {
       "date": "2017-10-29",
       "file": "data/odds/2017-10-29.json.gz",
-      "rows": 19246,
-      "size_bytes": 102160
+      "rows": 28906,
+      "size_bytes": 152677
     },
     {
       "date": "2017-11-03",
@@ -1251,14 +1257,14 @@
     {
       "date": "2017-11-04",
       "file": "data/odds/2017-11-04.json.gz",
-      "rows": 15804,
-      "size_bytes": 82219
+      "rows": 21630,
+      "size_bytes": 115200
     },
     {
       "date": "2017-11-05",
       "file": "data/odds/2017-11-05.json.gz",
-      "rows": 15107,
-      "size_bytes": 77705
+      "rows": 23117,
+      "size_bytes": 120040
     },
     {
       "date": "2017-11-10",
@@ -1269,14 +1275,14 @@
     {
       "date": "2017-11-11",
       "file": "data/odds/2017-11-11.json.gz",
-      "rows": 17203,
-      "size_bytes": 88031
+      "rows": 27190,
+      "size_bytes": 143259
     },
     {
       "date": "2017-11-12",
       "file": "data/odds/2017-11-12.json.gz",
-      "rows": 17492,
-      "size_bytes": 93729
+      "rows": 23317,
+      "size_bytes": 125869
     },
     {
       "date": "2017-11-17",
@@ -1287,14 +1293,14 @@
     {
       "date": "2017-11-18",
       "file": "data/odds/2017-11-18.json.gz",
-      "rows": 18056,
-      "size_bytes": 94949
+      "rows": 26764,
+      "size_bytes": 143403
     },
     {
       "date": "2017-11-19",
       "file": "data/odds/2017-11-19.json.gz",
-      "rows": 17676,
-      "size_bytes": 92003
+      "rows": 24682,
+      "size_bytes": 130959
     },
     {
       "date": "2017-11-24",
@@ -1305,14 +1311,14 @@
     {
       "date": "2017-11-25",
       "file": "data/odds/2017-11-25.json.gz",
-      "rows": 21074,
-      "size_bytes": 111370
+      "rows": 30499,
+      "size_bytes": 163750
     },
     {
       "date": "2017-11-26",
       "file": "data/odds/2017-11-26.json.gz",
-      "rows": 18458,
-      "size_bytes": 95874
+      "rows": 28995,
+      "size_bytes": 151963
     },
     {
       "date": "2017-12-01",
@@ -1323,14 +1329,14 @@
     {
       "date": "2017-12-02",
       "file": "data/odds/2017-12-02.json.gz",
-      "rows": 17469,
-      "size_bytes": 91794
+      "rows": 27974,
+      "size_bytes": 150422
     },
     {
       "date": "2017-12-03",
       "file": "data/odds/2017-12-03.json.gz",
-      "rows": 16111,
-      "size_bytes": 86856
+      "rows": 23728,
+      "size_bytes": 128065
     },
     {
       "date": "2017-12-08",
@@ -1341,14 +1347,14 @@
     {
       "date": "2017-12-09",
       "file": "data/odds/2017-12-09.json.gz",
-      "rows": 15917,
-      "size_bytes": 86847
+      "rows": 24359,
+      "size_bytes": 133101
     },
     {
       "date": "2017-12-10",
       "file": "data/odds/2017-12-10.json.gz",
-      "rows": 18101,
-      "size_bytes": 96570
+      "rows": 26415,
+      "size_bytes": 141602
     },
     {
       "date": "2017-12-15",
@@ -1359,8 +1365,8 @@
     {
       "date": "2017-12-16",
       "file": "data/odds/2017-12-16.json.gz",
-      "rows": 16630,
-      "size_bytes": 89453
+      "rows": 24283,
+      "size_bytes": 131527
     },
     {
       "date": "2017-12-17",
@@ -1377,14 +1383,14 @@
     {
       "date": "2017-12-23",
       "file": "data/odds/2017-12-23.json.gz",
-      "rows": 20070,
-      "size_bytes": 107514
+      "rows": 28040,
+      "size_bytes": 152534
     },
     {
       "date": "2017-12-24",
       "file": "data/odds/2017-12-24.json.gz",
-      "rows": 19840,
-      "size_bytes": 106386
+      "rows": 28118,
+      "size_bytes": 151493
     },
     {
       "date": "2017-12-29",
@@ -1395,8 +1401,14 @@
     {
       "date": "2017-12-30",
       "file": "data/odds/2017-12-30.json.gz",
-      "rows": 13777,
-      "size_bytes": 75261
+      "rows": 7816,
+      "size_bytes": 43933
+    },
+    {
+      "date": "2017-12-31",
+      "file": "data/odds/2017-12-31.json.gz",
+      "rows": 22328,
+      "size_bytes": 118824
     },
     {
       "date": "2018-01-05",
@@ -1413,8 +1425,8 @@
     {
       "date": "2018-01-07",
       "file": "data/odds/2018-01-07.json.gz",
-      "rows": 17291,
-      "size_bytes": 94530
+      "rows": 22508,
+      "size_bytes": 123422
     },
     {
       "date": "2018-01-12",
@@ -1425,14 +1437,14 @@
     {
       "date": "2018-01-13",
       "file": "data/odds/2018-01-13.json.gz",
-      "rows": 15878,
-      "size_bytes": 85986
+      "rows": 26883,
+      "size_bytes": 146945
     },
     {
       "date": "2018-01-14",
       "file": "data/odds/2018-01-14.json.gz",
-      "rows": 16087,
-      "size_bytes": 86167
+      "rows": 21495,
+      "size_bytes": 116212
     },
     {
       "date": "2018-01-19",
@@ -1443,14 +1455,14 @@
     {
       "date": "2018-01-20",
       "file": "data/odds/2018-01-20.json.gz",
-      "rows": 18762,
-      "size_bytes": 98748
+      "rows": 29513,
+      "size_bytes": 156638
     },
     {
       "date": "2018-01-21",
       "file": "data/odds/2018-01-21.json.gz",
-      "rows": 13749,
-      "size_bytes": 75931
+      "rows": 23639,
+      "size_bytes": 127159
     },
     {
       "date": "2018-01-26",
@@ -1461,14 +1473,14 @@
     {
       "date": "2018-01-27",
       "file": "data/odds/2018-01-27.json.gz",
-      "rows": 19639,
-      "size_bytes": 103427
+      "rows": 30783,
+      "size_bytes": 164937
     },
     {
       "date": "2018-01-28",
       "file": "data/odds/2018-01-28.json.gz",
-      "rows": 16749,
-      "size_bytes": 88646
+      "rows": 23755,
+      "size_bytes": 127084
     },
     {
       "date": "2018-02-02",
@@ -1479,14 +1491,14 @@
     {
       "date": "2018-02-03",
       "file": "data/odds/2018-02-03.json.gz",
-      "rows": 17112,
-      "size_bytes": 92039
+      "rows": 25501,
+      "size_bytes": 138366
     },
     {
       "date": "2018-02-04",
       "file": "data/odds/2018-02-04.json.gz",
-      "rows": 16949,
-      "size_bytes": 91008
+      "rows": 25100,
+      "size_bytes": 135018
     },
     {
       "date": "2018-02-09",
@@ -1497,14 +1509,14 @@
     {
       "date": "2018-02-10",
       "file": "data/odds/2018-02-10.json.gz",
-      "rows": 21148,
-      "size_bytes": 112680
+      "rows": 32620,
+      "size_bytes": 175572
     },
     {
       "date": "2018-02-11",
       "file": "data/odds/2018-02-11.json.gz",
-      "rows": 15804,
-      "size_bytes": 85734
+      "rows": 24906,
+      "size_bytes": 136195
     },
     {
       "date": "2018-02-23",
@@ -1515,14 +1527,14 @@
     {
       "date": "2018-02-24",
       "file": "data/odds/2018-02-24.json.gz",
-      "rows": 21148,
-      "size_bytes": 109163
+      "rows": 33229,
+      "size_bytes": 176133
     },
     {
       "date": "2018-02-25",
       "file": "data/odds/2018-02-25.json.gz",
-      "rows": 18192,
-      "size_bytes": 93694
+      "rows": 29160,
+      "size_bytes": 149178
     },
     {
       "date": "2018-03-02",
@@ -1533,14 +1545,14 @@
     {
       "date": "2018-03-03",
       "file": "data/odds/2018-03-03.json.gz",
-      "rows": 18815,
-      "size_bytes": 97603
+      "rows": 28258,
+      "size_bytes": 149962
     },
     {
       "date": "2018-03-04",
       "file": "data/odds/2018-03-04.json.gz",
-      "rows": 15931,
-      "size_bytes": 87607
+      "rows": 24283,
+      "size_bytes": 130273
     },
     {
       "date": "2018-03-09",
@@ -1551,14 +1563,14 @@
     {
       "date": "2018-03-10",
       "file": "data/odds/2018-03-10.json.gz",
-      "rows": 16503,
-      "size_bytes": 89072
+      "rows": 27506,
+      "size_bytes": 151460
     },
     {
       "date": "2018-03-11",
       "file": "data/odds/2018-03-11.json.gz",
-      "rows": 17596,
-      "size_bytes": 95640
+      "rows": 26624,
+      "size_bytes": 143746
     },
     {
       "date": "2018-03-16",
@@ -1569,14 +1581,14 @@
     {
       "date": "2018-03-17",
       "file": "data/odds/2018-03-17.json.gz",
-      "rows": 15871,
-      "size_bytes": 88905
+      "rows": 26785,
+      "size_bytes": 150522
     },
     {
       "date": "2018-03-18",
       "file": "data/odds/2018-03-18.json.gz",
-      "rows": 13459,
-      "size_bytes": 73152
+      "rows": 21900,
+      "size_bytes": 118195
     },
     {
       "date": "2018-03-23",
@@ -1587,14 +1599,14 @@
     {
       "date": "2018-03-24",
       "file": "data/odds/2018-03-24.json.gz",
-      "rows": 15373,
-      "size_bytes": 84723
+      "rows": 25209,
+      "size_bytes": 139723
     },
     {
       "date": "2018-03-25",
       "file": "data/odds/2018-03-25.json.gz",
-      "rows": 15411,
-      "size_bytes": 82986
+      "rows": 20628,
+      "size_bytes": 112667
     },
     {
       "date": "2018-03-30",
@@ -1605,14 +1617,14 @@
     {
       "date": "2018-03-31",
       "file": "data/odds/2018-03-31.json.gz",
-      "rows": 15514,
-      "size_bytes": 85339
+      "rows": 24224,
+      "size_bytes": 135179
     },
     {
       "date": "2018-04-01",
       "file": "data/odds/2018-04-01.json.gz",
-      "rows": 17953,
-      "size_bytes": 94432
+      "rows": 25115,
+      "size_bytes": 133725
     },
     {
       "date": "2018-04-06",
@@ -1623,14 +1635,14 @@
     {
       "date": "2018-04-07",
       "file": "data/odds/2018-04-07.json.gz",
-      "rows": 11360,
-      "size_bytes": 64187
+      "rows": 18975,
+      "size_bytes": 106933
     },
     {
       "date": "2018-04-08",
       "file": "data/odds/2018-04-08.json.gz",
-      "rows": 12414,
-      "size_bytes": 69585
+      "rows": 18632,
+      "size_bytes": 104267
     },
     {
       "date": "2018-04-13",
@@ -1641,14 +1653,14 @@
     {
       "date": "2018-04-14",
       "file": "data/odds/2018-04-14.json.gz",
-      "rows": 10139,
-      "size_bytes": 56244
+      "rows": 18312,
+      "size_bytes": 101977
     },
     {
       "date": "2018-04-15",
       "file": "data/odds/2018-04-15.json.gz",
-      "rows": 16793,
-      "size_bytes": 88076
+      "rows": 25606,
+      "size_bytes": 134915
     },
     {
       "date": "2018-04-20",
@@ -1659,14 +1671,14 @@
     {
       "date": "2018-04-21",
       "file": "data/odds/2018-04-21.json.gz",
-      "rows": 18815,
-      "size_bytes": 97575
+      "rows": 29499,
+      "size_bytes": 156474
     },
     {
       "date": "2018-04-22",
       "file": "data/odds/2018-04-22.json.gz",
-      "rows": 18800,
-      "size_bytes": 98406
+      "rows": 26252,
+      "size_bytes": 138185
     },
     {
       "date": "2018-04-27",
@@ -1677,14 +1689,14 @@
     {
       "date": "2018-04-28",
       "file": "data/odds/2018-04-28.json.gz",
-      "rows": 17239,
-      "size_bytes": 91378
+      "rows": 24447,
+      "size_bytes": 131520
     },
     {
       "date": "2018-04-29",
       "file": "data/odds/2018-04-29.json.gz",
-      "rows": 16288,
-      "size_bytes": 87031
+      "rows": 23764,
+      "size_bytes": 126895
     },
     {
       "date": "2018-05-04",
@@ -1695,14 +1707,14 @@
     {
       "date": "2018-05-05",
       "file": "data/odds/2018-05-05.json.gz",
-      "rows": 14141,
-      "size_bytes": 76298
+      "rows": 24854,
+      "size_bytes": 136111
     },
     {
       "date": "2018-05-06",
       "file": "data/odds/2018-05-06.json.gz",
-      "rows": 13926,
-      "size_bytes": 75481
+      "rows": 20412,
+      "size_bytes": 111169
     },
     {
       "date": "2018-05-11",
@@ -1713,14 +1725,14 @@
     {
       "date": "2018-05-12",
       "file": "data/odds/2018-05-12.json.gz",
-      "rows": 13284,
-      "size_bytes": 72422
+      "rows": 23142,
+      "size_bytes": 128271
     },
     {
       "date": "2018-05-13",
       "file": "data/odds/2018-05-13.json.gz",
-      "rows": 14295,
-      "size_bytes": 78689
+      "rows": 21888,
+      "size_bytes": 120421
     },
     {
       "date": "2018-05-18",
@@ -1731,14 +1743,14 @@
     {
       "date": "2018-05-19",
       "file": "data/odds/2018-05-19.json.gz",
-      "rows": 16719,
-      "size_bytes": 88364
+      "rows": 27492,
+      "size_bytes": 148015
     },
     {
       "date": "2018-05-20",
       "file": "data/odds/2018-05-20.json.gz",
-      "rows": 16377,
-      "size_bytes": 88281
+      "rows": 24907,
+      "size_bytes": 133991
     },
     {
       "date": "2018-05-25",
@@ -1749,14 +1761,14 @@
     {
       "date": "2018-05-26",
       "file": "data/odds/2018-05-26.json.gz",
-      "rows": 17165,
-      "size_bytes": 89811
+      "rows": 22555,
+      "size_bytes": 120463
     },
     {
       "date": "2018-05-27",
       "file": "data/odds/2018-05-27.json.gz",
-      "rows": 15574,
-      "size_bytes": 82798
+      "rows": 23167,
+      "size_bytes": 123237
     },
     {
       "date": "2018-06-01",
@@ -1767,14 +1779,14 @@
     {
       "date": "2018-06-02",
       "file": "data/odds/2018-06-02.json.gz",
-      "rows": 9120,
-      "size_bytes": 49810
+      "rows": 15214,
+      "size_bytes": 85363
     },
     {
       "date": "2018-06-03",
       "file": "data/odds/2018-06-03.json.gz",
-      "rows": 17398,
-      "size_bytes": 86643
+      "rows": 21558,
+      "size_bytes": 110683
     },
     {
       "date": "2018-06-08",
@@ -1785,14 +1797,14 @@
     {
       "date": "2018-06-09",
       "file": "data/odds/2018-06-09.json.gz",
-      "rows": 9266,
-      "size_bytes": 50961
+      "rows": 17504,
+      "size_bytes": 98248
     },
     {
       "date": "2018-06-10",
       "file": "data/odds/2018-06-10.json.gz",
-      "rows": 11413,
-      "size_bytes": 62979
+      "rows": 15109,
+      "size_bytes": 84262
     },
     {
       "date": "2018-06-15",
@@ -1803,14 +1815,14 @@
     {
       "date": "2018-06-16",
       "file": "data/odds/2018-06-16.json.gz",
-      "rows": 6703,
-      "size_bytes": 38156
+      "rows": 13339,
+      "size_bytes": 75444
     },
     {
       "date": "2018-06-17",
       "file": "data/odds/2018-06-17.json.gz",
-      "rows": 9394,
-      "size_bytes": 52295
+      "rows": 16149,
+      "size_bytes": 90493
     },
     {
       "date": "2018-06-22",
@@ -1821,14 +1833,14 @@
     {
       "date": "2018-06-23",
       "file": "data/odds/2018-06-23.json.gz",
-      "rows": 13143,
-      "size_bytes": 70652
+      "rows": 22304,
+      "size_bytes": 122138
     },
     {
       "date": "2018-06-24",
       "file": "data/odds/2018-06-24.json.gz",
-      "rows": 13701,
-      "size_bytes": 73682
+      "rows": 21510,
+      "size_bytes": 116144
     },
     {
       "date": "2018-06-29",
@@ -1839,14 +1851,14 @@
     {
       "date": "2018-06-30",
       "file": "data/odds/2018-06-30.json.gz",
-      "rows": 11969,
-      "size_bytes": 65453
+      "rows": 18782,
+      "size_bytes": 103011
     },
     {
       "date": "2018-07-01",
       "file": "data/odds/2018-07-01.json.gz",
-      "rows": 11032,
-      "size_bytes": 66340
+      "rows": 19808,
+      "size_bytes": 120140
     },
     {
       "date": "2018-07-06",
@@ -1857,14 +1869,14 @@
     {
       "date": "2018-07-07",
       "file": "data/odds/2018-07-07.json.gz",
-      "rows": 9195,
-      "size_bytes": 51651
+      "rows": 15402,
+      "size_bytes": 85733
     },
     {
       "date": "2018-07-08",
       "file": "data/odds/2018-07-08.json.gz",
-      "rows": 7707,
-      "size_bytes": 42596
+      "rows": 14869,
+      "size_bytes": 81779
     },
     {
       "date": "2018-07-13",
@@ -1875,14 +1887,14 @@
     {
       "date": "2018-07-14",
       "file": "data/odds/2018-07-14.json.gz",
-      "rows": 7566,
-      "size_bytes": 43252
+      "rows": 17670,
+      "size_bytes": 99782
     },
     {
       "date": "2018-07-15",
       "file": "data/odds/2018-07-15.json.gz",
-      "rows": 6866,
-      "size_bytes": 39337
+      "rows": 17098,
+      "size_bytes": 93727
     },
     {
       "date": "2018-07-20",
@@ -1893,14 +1905,14 @@
     {
       "date": "2018-07-21",
       "file": "data/odds/2018-07-21.json.gz",
-      "rows": 13902,
-      "size_bytes": 74717
+      "rows": 24246,
+      "size_bytes": 130899
     },
     {
       "date": "2018-07-22",
       "file": "data/odds/2018-07-22.json.gz",
-      "rows": 14065,
-      "size_bytes": 75970
+      "rows": 23383,
+      "size_bytes": 125950
     },
     {
       "date": "2018-07-27",
@@ -1917,8 +1929,8 @@
     {
       "date": "2018-07-29",
       "file": "data/odds/2018-07-29.json.gz",
-      "rows": 14994,
-      "size_bytes": 83187
+      "rows": 20098,
+      "size_bytes": 111726
     },
     {
       "date": "2018-08-03",
@@ -1929,8 +1941,14 @@
     {
       "date": "2018-08-04",
       "file": "data/odds/2018-08-04.json.gz",
-      "rows": 4948,
-      "size_bytes": 28489
+      "rows": 9034,
+      "size_bytes": 50372
+    },
+    {
+      "date": "2018-08-05",
+      "file": "data/odds/2018-08-05.json.gz",
+      "rows": 9663,
+      "size_bytes": 55323
     },
     {
       "date": "2018-08-10",
@@ -1941,8 +1959,8 @@
     {
       "date": "2018-08-11",
       "file": "data/odds/2018-08-11.json.gz",
-      "rows": 13797,
-      "size_bytes": 76133
+      "rows": 17992,
+      "size_bytes": 99928
     },
     {
       "date": "2018-08-12",
@@ -1959,14 +1977,14 @@
     {
       "date": "2018-08-18",
       "file": "data/odds/2018-08-18.json.gz",
-      "rows": 12920,
-      "size_bytes": 70826
+      "rows": 19963,
+      "size_bytes": 110537
     },
     {
       "date": "2018-08-19",
       "file": "data/odds/2018-08-19.json.gz",
-      "rows": 11703,
-      "size_bytes": 65672
+      "rows": 21924,
+      "size_bytes": 120484
     },
     {
       "date": "2018-08-24",
@@ -1977,14 +1995,14 @@
     {
       "date": "2018-08-25",
       "file": "data/odds/2018-08-25.json.gz",
-      "rows": 15536,
-      "size_bytes": 84593
+      "rows": 22986,
+      "size_bytes": 125553
     },
     {
       "date": "2018-08-26",
       "file": "data/odds/2018-08-26.json.gz",
-      "rows": 14714,
-      "size_bytes": 78946
+      "rows": 22813,
+      "size_bytes": 123324
     },
     {
       "date": "2018-08-31",
@@ -1995,14 +2013,14 @@
     {
       "date": "2018-09-01",
       "file": "data/odds/2018-09-01.json.gz",
-      "rows": 12721,
-      "size_bytes": 70598
+      "rows": 20499,
+      "size_bytes": 113775
     },
     {
       "date": "2018-09-02",
       "file": "data/odds/2018-09-02.json.gz",
-      "rows": 9581,
-      "size_bytes": 52626
+      "rows": 16944,
+      "size_bytes": 93371
     },
     {
       "date": "2018-09-07",
@@ -2013,14 +2031,14 @@
     {
       "date": "2018-09-08",
       "file": "data/odds/2018-09-08.json.gz",
-      "rows": 15504,
-      "size_bytes": 83626
+      "rows": 23994,
+      "size_bytes": 131302
     },
     {
       "date": "2018-09-09",
       "file": "data/odds/2018-09-09.json.gz",
-      "rows": 13075,
-      "size_bytes": 69245
+      "rows": 18903,
+      "size_bytes": 102158
     },
     {
       "date": "2018-09-14",
@@ -2031,14 +2049,14 @@
     {
       "date": "2018-09-15",
       "file": "data/odds/2018-09-15.json.gz",
-      "rows": 19766,
-      "size_bytes": 106824
+      "rows": 28655,
+      "size_bytes": 156660
     },
     {
       "date": "2018-09-16",
       "file": "data/odds/2018-09-16.json.gz",
-      "rows": 16362,
-      "size_bytes": 91745
+      "rows": 23675,
+      "size_bytes": 132271
     },
     {
       "date": "2018-09-28",
@@ -2049,14 +2067,14 @@
     {
       "date": "2018-09-29",
       "file": "data/odds/2018-09-29.json.gz",
-      "rows": 21326,
-      "size_bytes": 111084
+      "rows": 30070,
+      "size_bytes": 159445
     },
     {
       "date": "2018-09-30",
       "file": "data/odds/2018-09-30.json.gz",
-      "rows": 17737,
-      "size_bytes": 93237
+      "rows": 26789,
+      "size_bytes": 141338
     },
     {
       "date": "2018-10-05",
@@ -2067,14 +2085,14 @@
     {
       "date": "2018-10-06",
       "file": "data/odds/2018-10-06.json.gz",
-      "rows": 19350,
-      "size_bytes": 100402
+      "rows": 24716,
+      "size_bytes": 130350
     },
     {
       "date": "2018-10-07",
       "file": "data/odds/2018-10-07.json.gz",
-      "rows": 18369,
-      "size_bytes": 94644
+      "rows": 27598,
+      "size_bytes": 143114
     },
     {
       "date": "2018-10-12",
@@ -2085,14 +2103,14 @@
     {
       "date": "2018-10-13",
       "file": "data/odds/2018-10-13.json.gz",
-      "rows": 15677,
-      "size_bytes": 83428
+      "rows": 25795,
+      "size_bytes": 138341
     },
     {
       "date": "2018-10-14",
       "file": "data/odds/2018-10-14.json.gz",
-      "rows": 14853,
-      "size_bytes": 81304
+      "rows": 23524,
+      "size_bytes": 128827
     },
     {
       "date": "2018-10-19",
@@ -2103,14 +2121,14 @@
     {
       "date": "2018-10-20",
       "file": "data/odds/2018-10-20.json.gz",
-      "rows": 18576,
-      "size_bytes": 98772
+      "rows": 26606,
+      "size_bytes": 143577
     },
     {
       "date": "2018-10-21",
       "file": "data/odds/2018-10-21.json.gz",
-      "rows": 19283,
-      "size_bytes": 101178
+      "rows": 26229,
+      "size_bytes": 139604
     },
     {
       "date": "2018-10-26",
@@ -2121,14 +2139,14 @@
     {
       "date": "2018-10-27",
       "file": "data/odds/2018-10-27.json.gz",
-      "rows": 21219,
-      "size_bytes": 111092
+      "rows": 29050,
+      "size_bytes": 155380
     },
     {
       "date": "2018-10-28",
       "file": "data/odds/2018-10-28.json.gz",
-      "rows": 18425,
-      "size_bytes": 96888
+      "rows": 24569,
+      "size_bytes": 130329
     },
     {
       "date": "2018-11-02",
@@ -2139,14 +2157,14 @@
     {
       "date": "2018-11-03",
       "file": "data/odds/2018-11-03.json.gz",
-      "rows": 16655,
-      "size_bytes": 85331
+      "rows": 24285,
+      "size_bytes": 128035
     },
     {
       "date": "2018-11-04",
       "file": "data/odds/2018-11-04.json.gz",
-      "rows": 18460,
-      "size_bytes": 92987
+      "rows": 25749,
+      "size_bytes": 132404
     },
     {
       "date": "2018-11-09",
@@ -2157,14 +2175,14 @@
     {
       "date": "2018-11-10",
       "file": "data/odds/2018-11-10.json.gz",
-      "rows": 15388,
-      "size_bytes": 83088
+      "rows": 24436,
+      "size_bytes": 133858
     },
     {
       "date": "2018-11-11",
       "file": "data/odds/2018-11-11.json.gz",
-      "rows": 11197,
-      "size_bytes": 61971
+      "rows": 20925,
+      "size_bytes": 112072
     },
     {
       "date": "2018-11-16",
@@ -2175,14 +2193,14 @@
     {
       "date": "2018-11-17",
       "file": "data/odds/2018-11-17.json.gz",
-      "rows": 19766,
-      "size_bytes": 100330
+      "rows": 28316,
+      "size_bytes": 147920
     },
     {
       "date": "2018-11-18",
       "file": "data/odds/2018-11-18.json.gz",
-      "rows": 16882,
-      "size_bytes": 87106
+      "rows": 27576,
+      "size_bytes": 141844
     },
     {
       "date": "2018-11-23",
@@ -2193,14 +2211,14 @@
     {
       "date": "2018-11-24",
       "file": "data/odds/2018-11-24.json.gz",
-      "rows": 19156,
-      "size_bytes": 100890
+      "rows": 29014,
+      "size_bytes": 155190
     },
     {
       "date": "2018-11-25",
       "file": "data/odds/2018-11-25.json.gz",
-      "rows": 18970,
-      "size_bytes": 99742
+      "rows": 30450,
+      "size_bytes": 158120
     },
     {
       "date": "2018-11-30",
@@ -2211,14 +2229,14 @@
     {
       "date": "2018-12-01",
       "file": "data/odds/2018-12-01.json.gz",
-      "rows": 16607,
-      "size_bytes": 87723
+      "rows": 25454,
+      "size_bytes": 137700
     },
     {
       "date": "2018-12-02",
       "file": "data/odds/2018-12-02.json.gz",
-      "rows": 15945,
-      "size_bytes": 85672
+      "rows": 22943,
+      "size_bytes": 124649
     },
     {
       "date": "2018-12-07",
@@ -2229,14 +2247,14 @@
     {
       "date": "2018-12-08",
       "file": "data/odds/2018-12-08.json.gz",
-      "rows": 17654,
-      "size_bytes": 92570
+      "rows": 25864,
+      "size_bytes": 138640
     },
     {
       "date": "2018-12-09",
       "file": "data/odds/2018-12-09.json.gz",
-      "rows": 16022,
-      "size_bytes": 83122
+      "rows": 23764,
+      "size_bytes": 125588
     },
     {
       "date": "2018-12-14",
@@ -2247,14 +2265,14 @@
     {
       "date": "2018-12-15",
       "file": "data/odds/2018-12-15.json.gz",
-      "rows": 19639,
-      "size_bytes": 102044
+      "rows": 28776,
+      "size_bytes": 152765
     },
     {
       "date": "2018-12-16",
       "file": "data/odds/2018-12-16.json.gz",
-      "rows": 20427,
-      "size_bytes": 104271
+      "rows": 28705,
+      "size_bytes": 146094
     },
     {
       "date": "2018-12-21",
@@ -2265,8 +2283,8 @@
     {
       "date": "2018-12-22",
       "file": "data/odds/2018-12-22.json.gz",
-      "rows": 19246,
-      "size_bytes": 96502
+      "rows": 26341,
+      "size_bytes": 136951
     },
     {
       "date": "2018-12-23",
@@ -2283,8 +2301,14 @@
     {
       "date": "2018-12-29",
       "file": "data/odds/2018-12-29.json.gz",
-      "rows": 18280,
-      "size_bytes": 90747
+      "rows": 8084,
+      "size_bytes": 44822
+    },
+    {
+      "date": "2018-12-30",
+      "file": "data/odds/2018-12-30.json.gz",
+      "rows": 26201,
+      "size_bytes": 134218
     },
     {
       "date": "2019-01-04",
@@ -2301,8 +2325,8 @@
     {
       "date": "2019-01-06",
       "file": "data/odds/2019-01-06.json.gz",
-      "rows": 17287,
-      "size_bytes": 89052
+      "rows": 25565,
+      "size_bytes": 134701
     },
     {
       "date": "2019-01-11",
@@ -2313,14 +2337,14 @@
     {
       "date": "2019-01-12",
       "file": "data/odds/2019-01-12.json.gz",
-      "rows": 21252,
-      "size_bytes": 110464
+      "rows": 30880,
+      "size_bytes": 164146
     },
     {
       "date": "2019-01-13",
       "file": "data/odds/2019-01-13.json.gz",
-      "rows": 17771,
-      "size_bytes": 91109
+      "rows": 26766,
+      "size_bytes": 137452
     },
     {
       "date": "2019-01-18",
@@ -2331,14 +2355,14 @@
     {
       "date": "2019-01-19",
       "file": "data/odds/2019-01-19.json.gz",
-      "rows": 21393,
-      "size_bytes": 111904
+      "rows": 30769,
+      "size_bytes": 165078
     },
     {
       "date": "2019-01-20",
       "file": "data/odds/2019-01-20.json.gz",
-      "rows": 18619,
-      "size_bytes": 92304
+      "rows": 27451,
+      "size_bytes": 138981
     },
     {
       "date": "2019-01-25",
@@ -2349,14 +2373,14 @@
     {
       "date": "2019-01-26",
       "file": "data/odds/2019-01-26.json.gz",
-      "rows": 21501,
-      "size_bytes": 110469
+      "rows": 31218,
+      "size_bytes": 165251
     },
     {
       "date": "2019-01-27",
       "file": "data/odds/2019-01-27.json.gz",
-      "rows": 19030,
-      "size_bytes": 98393
+      "rows": 28779,
+      "size_bytes": 150975
     },
     {
       "date": "2019-02-01",
@@ -2367,14 +2391,14 @@
     {
       "date": "2019-02-02",
       "file": "data/odds/2019-02-02.json.gz",
-      "rows": 22471,
-      "size_bytes": 121311
+      "rows": 32279,
+      "size_bytes": 177200
     },
     {
       "date": "2019-02-03",
       "file": "data/odds/2019-02-03.json.gz",
-      "rows": 17090,
-      "size_bytes": 89766
+      "rows": 24973,
+      "size_bytes": 134432
     },
     {
       "date": "2019-02-15",
@@ -2385,14 +2409,14 @@
     {
       "date": "2019-02-16",
       "file": "data/odds/2019-02-16.json.gz",
-      "rows": 21757,
-      "size_bytes": 111812
+      "rows": 31208,
+      "size_bytes": 163843
     },
     {
       "date": "2019-02-17",
       "file": "data/odds/2019-02-17.json.gz",
-      "rows": 17306,
-      "size_bytes": 90728
+      "rows": 28274,
+      "size_bytes": 144981
     },
     {
       "date": "2019-02-22",
@@ -2403,14 +2427,14 @@
     {
       "date": "2019-02-23",
       "file": "data/odds/2019-02-23.json.gz",
-      "rows": 20286,
-      "size_bytes": 105559
+      "rows": 30501,
+      "size_bytes": 163600
     },
     {
       "date": "2019-02-24",
       "file": "data/odds/2019-02-24.json.gz",
-      "rows": 19677,
-      "size_bytes": 101270
+      "rows": 29857,
+      "size_bytes": 155072
     },
     {
       "date": "2019-03-01",
@@ -2421,14 +2445,14 @@
     {
       "date": "2019-03-02",
       "file": "data/odds/2019-03-02.json.gz",
-      "rows": 20427,
-      "size_bytes": 103793
+      "rows": 28457,
+      "size_bytes": 149124
     },
     {
       "date": "2019-03-03",
       "file": "data/odds/2019-03-03.json.gz",
-      "rows": 17454,
-      "size_bytes": 89281
+      "rows": 27203,
+      "size_bytes": 139075
     },
     {
       "date": "2019-03-08",
@@ -2439,14 +2463,14 @@
     {
       "date": "2019-03-09",
       "file": "data/odds/2019-03-09.json.gz",
-      "rows": 17759,
-      "size_bytes": 93214
+      "rows": 27365,
+      "size_bytes": 147144
     },
     {
       "date": "2019-03-10",
       "file": "data/odds/2019-03-10.json.gz",
-      "rows": 11286,
-      "size_bytes": 62591
+      "rows": 20247,
+      "size_bytes": 110787
     },
     {
       "date": "2019-03-15",
@@ -2457,14 +2481,14 @@
     {
       "date": "2019-03-16",
       "file": "data/odds/2019-03-16.json.gz",
-      "rows": 15426,
-      "size_bytes": 81138
+      "rows": 25389,
+      "size_bytes": 136585
     },
     {
       "date": "2019-03-17",
       "file": "data/odds/2019-03-17.json.gz",
-      "rows": 16606,
-      "size_bytes": 86004
+      "rows": 22304,
+      "size_bytes": 117317
     },
     {
       "date": "2019-03-22",
@@ -2475,14 +2499,14 @@
     {
       "date": "2019-03-23",
       "file": "data/odds/2019-03-23.json.gz",
-      "rows": 19639,
-      "size_bytes": 102475
+      "rows": 28955,
+      "size_bytes": 154672
     },
     {
       "date": "2019-03-24",
       "file": "data/odds/2019-03-24.json.gz",
-      "rows": 17953,
-      "size_bytes": 94848
+      "rows": 26119,
+      "size_bytes": 140086
     },
     {
       "date": "2019-03-29",
@@ -2493,14 +2517,14 @@
     {
       "date": "2019-03-30",
       "file": "data/odds/2019-03-30.json.gz",
-      "rows": 18703,
-      "size_bytes": 94718
+      "rows": 26771,
+      "size_bytes": 140191
     },
     {
       "date": "2019-03-31",
       "file": "data/odds/2019-03-31.json.gz",
-      "rows": 17306,
-      "size_bytes": 91922
+      "rows": 25977,
+      "size_bytes": 139412
     },
     {
       "date": "2019-04-05",
@@ -2511,14 +2535,14 @@
     {
       "date": "2019-04-06",
       "file": "data/odds/2019-04-06.json.gz",
-      "rows": 13099,
-      "size_bytes": 71487
+      "rows": 20990,
+      "size_bytes": 116641
     },
     {
       "date": "2019-04-07",
       "file": "data/odds/2019-04-07.json.gz",
-      "rows": 17404,
-      "size_bytes": 89617
+      "rows": 28969,
+      "size_bytes": 151486
     },
     {
       "date": "2019-04-12",
@@ -2529,14 +2553,14 @@
     {
       "date": "2019-04-13",
       "file": "data/odds/2019-04-13.json.gz",
-      "rows": 15425,
-      "size_bytes": 81240
+      "rows": 25009,
+      "size_bytes": 134328
     },
     {
       "date": "2019-04-14",
       "file": "data/odds/2019-04-14.json.gz",
-      "rows": 13775,
-      "size_bytes": 73066
+      "rows": 20060,
+      "size_bytes": 107455
     },
     {
       "date": "2019-04-19",
@@ -2547,14 +2571,14 @@
     {
       "date": "2019-04-20",
       "file": "data/odds/2019-04-20.json.gz",
-      "rows": 18458,
-      "size_bytes": 95114
+      "rows": 28562,
+      "size_bytes": 150335
     },
     {
       "date": "2019-04-21",
       "file": "data/odds/2019-04-21.json.gz",
-      "rows": 13049,
-      "size_bytes": 68989
+      "rows": 23586,
+      "size_bytes": 124595
     },
     {
       "date": "2019-04-26",
@@ -2565,14 +2589,14 @@
     {
       "date": "2019-04-27",
       "file": "data/odds/2019-04-27.json.gz",
-      "rows": 18458,
-      "size_bytes": 96238
+      "rows": 29410,
+      "size_bytes": 156374
     },
     {
       "date": "2019-04-28",
       "file": "data/odds/2019-04-28.json.gz",
-      "rows": 18458,
-      "size_bytes": 95358
+      "rows": 28368,
+      "size_bytes": 145390
     },
     {
       "date": "2019-05-03",
@@ -2583,14 +2607,14 @@
     {
       "date": "2019-05-04",
       "file": "data/odds/2019-05-04.json.gz",
-      "rows": 15069,
-      "size_bytes": 80355
+      "rows": 23559,
+      "size_bytes": 128448
     },
     {
       "date": "2019-05-05",
       "file": "data/odds/2019-05-05.json.gz",
-      "rows": 14266,
-      "size_bytes": 76411
+      "rows": 25315,
+      "size_bytes": 132369
     },
     {
       "date": "2019-05-10",
@@ -2601,14 +2625,14 @@
     {
       "date": "2019-05-11",
       "file": "data/odds/2019-05-11.json.gz",
-      "rows": 13363,
-      "size_bytes": 71216
+      "rows": 23578,
+      "size_bytes": 128913
     },
     {
       "date": "2019-05-12",
       "file": "data/odds/2019-05-12.json.gz",
-      "rows": 15443,
-      "size_bytes": 79404
+      "rows": 24827,
+      "size_bytes": 129421
     },
     {
       "date": "2019-05-17",
@@ -2619,14 +2643,14 @@
     {
       "date": "2019-05-18",
       "file": "data/odds/2019-05-18.json.gz",
-      "rows": 15054,
-      "size_bytes": 80476
+      "rows": 21980,
+      "size_bytes": 120247
     },
     {
       "date": "2019-05-19",
       "file": "data/odds/2019-05-19.json.gz",
-      "rows": 15749,
-      "size_bytes": 84754
+      "rows": 27381,
+      "size_bytes": 145139
     },
     {
       "date": "2019-05-24",
@@ -2637,14 +2661,14 @@
     {
       "date": "2019-05-25",
       "file": "data/odds/2019-05-25.json.gz",
-      "rows": 16949,
-      "size_bytes": 88635
+      "rows": 26874,
+      "size_bytes": 145008
     },
     {
       "date": "2019-05-26",
       "file": "data/odds/2019-05-26.json.gz",
-      "rows": 15722,
-      "size_bytes": 85021
+      "rows": 23962,
+      "size_bytes": 131753
     },
     {
       "date": "2019-05-31",
@@ -2655,50 +2679,50 @@
     {
       "date": "2019-06-01",
       "file": "data/odds/2019-06-01.json.gz",
-      "rows": 8545,
-      "size_bytes": 47706
+      "rows": 17809,
+      "size_bytes": 100244
     },
     {
       "date": "2019-06-02",
       "file": "data/odds/2019-06-02.json.gz",
-      "rows": 19606,
-      "size_bytes": 100260
+      "rows": 27223,
+      "size_bytes": 142578
     },
     {
       "date": "2019-06-07",
       "file": "data/odds/2019-06-07.json.gz",
-      "rows": 23048,
-      "size_bytes": 125362
+      "rows": 16020,
+      "size_bytes": 86070
     },
     {
       "date": "2019-06-08",
       "file": "data/odds/2019-06-08.json.gz",
-      "rows": 11547,
-      "size_bytes": 62642
+      "rows": 20722,
+      "size_bytes": 115069
     },
     {
       "date": "2019-06-09",
       "file": "data/odds/2019-06-09.json.gz",
-      "rows": 12221,
-      "size_bytes": 65623
+      "rows": 18722,
+      "size_bytes": 101760
     },
     {
       "date": "2019-06-14",
       "file": "data/odds/2019-06-14.json.gz",
-      "rows": 21256,
-      "size_bytes": 116195
+      "rows": 18136,
+      "size_bytes": 98309
     },
     {
       "date": "2019-06-15",
       "file": "data/odds/2019-06-15.json.gz",
-      "rows": 10869,
-      "size_bytes": 59409
+      "rows": 19189,
+      "size_bytes": 105722
     },
     {
       "date": "2019-06-16",
       "file": "data/odds/2019-06-16.json.gz",
-      "rows": 14146,
-      "size_bytes": 76130
+      "rows": 20290,
+      "size_bytes": 109966
     },
     {
       "date": "2019-06-21",
@@ -2709,14 +2733,14 @@
     {
       "date": "2019-06-22",
       "file": "data/odds/2019-06-22.json.gz",
-      "rows": 14858,
-      "size_bytes": 78023
+      "rows": 24464,
+      "size_bytes": 132444
     },
     {
       "date": "2019-06-23",
       "file": "data/odds/2019-06-23.json.gz",
-      "rows": 12400,
-      "size_bytes": 68455
+      "rows": 20841,
+      "size_bytes": 114507
     },
     {
       "date": "2019-06-28",
@@ -2727,14 +2751,14 @@
     {
       "date": "2019-06-29",
       "file": "data/odds/2019-06-29.json.gz",
-      "rows": 12527,
-      "size_bytes": 68608
+      "rows": 21829,
+      "size_bytes": 121936
     },
     {
       "date": "2019-06-30",
       "file": "data/odds/2019-06-30.json.gz",
-      "rows": 14657,
-      "size_bytes": 77365
+      "rows": 25518,
+      "size_bytes": 134235
     },
     {
       "date": "2019-07-05",
@@ -2745,14 +2769,14 @@
     {
       "date": "2019-07-06",
       "file": "data/odds/2019-07-06.json.gz",
-      "rows": 10490,
-      "size_bytes": 57568
+      "rows": 16960,
+      "size_bytes": 93834
     },
     {
       "date": "2019-07-07",
       "file": "data/odds/2019-07-07.json.gz",
-      "rows": 10816,
-      "size_bytes": 59779
+      "rows": 15527,
+      "size_bytes": 86309
     },
     {
       "date": "2019-07-12",
@@ -2763,14 +2787,14 @@
     {
       "date": "2019-07-13",
       "file": "data/odds/2019-07-13.json.gz",
-      "rows": 7290,
-      "size_bytes": 39948
+      "rows": 15358,
+      "size_bytes": 86076
     },
     {
       "date": "2019-07-14",
       "file": "data/odds/2019-07-14.json.gz",
-      "rows": 12110,
-      "size_bytes": 64848
+      "rows": 20120,
+      "size_bytes": 107898
     },
     {
       "date": "2019-07-19",
@@ -2781,14 +2805,14 @@
     {
       "date": "2019-07-20",
       "file": "data/odds/2019-07-20.json.gz",
-      "rows": 12304,
-      "size_bytes": 67312
+      "rows": 21680,
+      "size_bytes": 120901
     },
     {
       "date": "2019-07-21",
       "file": "data/odds/2019-07-21.json.gz",
-      "rows": 12177,
-      "size_bytes": 67759
+      "rows": 19042,
+      "size_bytes": 106694
     },
     {
       "date": "2019-07-26",
@@ -2805,8 +2829,8 @@
     {
       "date": "2019-07-28",
       "file": "data/odds/2019-07-28.json.gz",
-      "rows": 15388,
-      "size_bytes": 83209
+      "rows": 22878,
+      "size_bytes": 122968
     },
     {
       "date": "2019-08-02",
@@ -2817,8 +2841,14 @@
     {
       "date": "2019-08-03",
       "file": "data/odds/2019-08-03.json.gz",
-      "rows": 8923,
-      "size_bytes": 49098
+      "rows": 8796,
+      "size_bytes": 48576
+    },
+    {
+      "date": "2019-08-04",
+      "file": "data/odds/2019-08-04.json.gz",
+      "rows": 13038,
+      "size_bytes": 73030
     },
     {
       "date": "2019-08-09",
@@ -2829,8 +2859,8 @@
     {
       "date": "2019-08-10",
       "file": "data/odds/2019-08-10.json.gz",
-      "rows": 14347,
-      "size_bytes": 75133
+      "rows": 20297,
+      "size_bytes": 108066
     },
     {
       "date": "2019-08-11",
@@ -2847,14 +2877,14 @@
     {
       "date": "2019-08-17",
       "file": "data/odds/2019-08-17.json.gz",
-      "rows": 9621,
-      "size_bytes": 53709
+      "rows": 17629,
+      "size_bytes": 98906
     },
     {
       "date": "2019-08-18",
       "file": "data/odds/2019-08-18.json.gz",
-      "rows": 13389,
-      "size_bytes": 73108
+      "rows": 25222,
+      "size_bytes": 131367
     },
     {
       "date": "2019-08-23",
@@ -2865,14 +2895,14 @@
     {
       "date": "2019-08-24",
       "file": "data/odds/2019-08-24.json.gz",
-      "rows": 11084,
-      "size_bytes": 59743
+      "rows": 19495,
+      "size_bytes": 105616
     },
     {
       "date": "2019-08-25",
       "file": "data/odds/2019-08-25.json.gz",
-      "rows": 11604,
-      "size_bytes": 64272
+      "rows": 21353,
+      "size_bytes": 114511
     },
     {
       "date": "2019-08-30",
@@ -2883,14 +2913,14 @@
     {
       "date": "2019-08-31",
       "file": "data/odds/2019-08-31.json.gz",
-      "rows": 17826,
-      "size_bytes": 92914
+      "rows": 25367,
+      "size_bytes": 135880
     },
     {
       "date": "2019-09-01",
       "file": "data/odds/2019-09-01.json.gz",
-      "rows": 14333,
-      "size_bytes": 76393
+      "rows": 24439,
+      "size_bytes": 130602
     },
     {
       "date": "2019-09-06",
@@ -2901,14 +2931,14 @@
     {
       "date": "2019-09-07",
       "file": "data/odds/2019-09-07.json.gz",
-      "rows": 18501,
-      "size_bytes": 97122
+      "rows": 27928,
+      "size_bytes": 150880
     },
     {
       "date": "2019-09-08",
       "file": "data/odds/2019-09-08.json.gz",
-      "rows": 20022,
-      "size_bytes": 104352
+      "rows": 27675,
+      "size_bytes": 146778
     },
     {
       "date": "2019-09-20",
@@ -2919,14 +2949,14 @@
     {
       "date": "2019-09-21",
       "file": "data/odds/2019-09-21.json.gz",
-      "rows": 23333,
-      "size_bytes": 117215
+      "rows": 33979,
+      "size_bytes": 176317
     },
     {
       "date": "2019-09-22",
       "file": "data/odds/2019-09-22.json.gz",
-      "rows": 16377,
-      "size_bytes": 89898
+      "rows": 24959,
+      "size_bytes": 136732
     },
     {
       "date": "2019-09-27",
@@ -2937,14 +2967,14 @@
     {
       "date": "2019-09-28",
       "file": "data/odds/2019-09-28.json.gz",
-      "rows": 18710,
-      "size_bytes": 99395
+      "rows": 28925,
+      "size_bytes": 157395
     },
     {
       "date": "2019-09-29",
       "file": "data/odds/2019-09-29.json.gz",
-      "rows": 17581,
-      "size_bytes": 93270
+      "rows": 24817,
+      "size_bytes": 133173
     },
     {
       "date": "2019-10-04",
@@ -2955,14 +2985,14 @@
     {
       "date": "2019-10-05",
       "file": "data/odds/2019-10-05.json.gz",
-      "rows": 18561,
-      "size_bytes": 96936
+      "rows": 25781,
+      "size_bytes": 137026
     },
     {
       "date": "2019-10-06",
       "file": "data/odds/2019-10-06.json.gz",
-      "rows": 18889,
-      "size_bytes": 95672
+      "rows": 26163,
+      "size_bytes": 134800
     },
     {
       "date": "2019-10-11",
@@ -2973,32 +3003,32 @@
     {
       "date": "2019-10-12",
       "file": "data/odds/2019-10-12.json.gz",
-      "rows": 18063,
-      "size_bytes": 92833
+      "rows": 27081,
+      "size_bytes": 141716
     },
     {
       "date": "2019-10-13",
       "file": "data/odds/2019-10-13.json.gz",
-      "rows": 15931,
-      "size_bytes": 82772
+      "rows": 23450,
+      "size_bytes": 124214
     },
     {
       "date": "2019-10-18",
       "file": "data/odds/2019-10-18.json.gz",
-      "rows": 23760,
-      "size_bytes": 124900
+      "rows": 23010,
+      "size_bytes": 120514
     },
     {
       "date": "2019-10-19",
       "file": "data/odds/2019-10-19.json.gz",
-      "rows": 11336,
-      "size_bytes": 61242
+      "rows": 19404,
+      "size_bytes": 107363
     },
     {
       "date": "2019-10-20",
       "file": "data/odds/2019-10-20.json.gz",
-      "rows": 11501,
-      "size_bytes": 62507
+      "rows": 20595,
+      "size_bytes": 107841
     },
     {
       "date": "2019-10-25",
@@ -3009,14 +3039,14 @@
     {
       "date": "2019-10-26",
       "file": "data/odds/2019-10-26.json.gz",
-      "rows": 19067,
-      "size_bytes": 98112
+      "rows": 26845,
+      "size_bytes": 140934
     },
     {
       "date": "2019-10-27",
       "file": "data/odds/2019-10-27.json.gz",
-      "rows": 18458,
-      "size_bytes": 92844
+      "rows": 27776,
+      "size_bytes": 140189
     },
     {
       "date": "2019-11-01",
@@ -3027,14 +3057,14 @@
     {
       "date": "2019-11-02",
       "file": "data/odds/2019-11-02.json.gz",
-      "rows": 19134,
-      "size_bytes": 96769
+      "rows": 27164,
+      "size_bytes": 140880
     },
     {
       "date": "2019-11-03",
       "file": "data/odds/2019-11-03.json.gz",
-      "rows": 16890,
-      "size_bytes": 88794
+      "rows": 23733,
+      "size_bytes": 124887
     },
     {
       "date": "2019-11-08",
@@ -3045,14 +3075,14 @@
     {
       "date": "2019-11-09",
       "file": "data/odds/2019-11-09.json.gz",
-      "rows": 14019,
-      "size_bytes": 73370
+      "rows": 20429,
+      "size_bytes": 108994
     },
     {
       "date": "2019-11-10",
       "file": "data/odds/2019-11-10.json.gz",
-      "rows": 16520,
-      "size_bytes": 82918
+      "rows": 23593,
+      "size_bytes": 119643
     },
     {
       "date": "2019-11-15",
@@ -3063,14 +3093,14 @@
     {
       "date": "2019-11-16",
       "file": "data/odds/2019-11-16.json.gz",
-      "rows": 14384,
-      "size_bytes": 76193
+      "rows": 20334,
+      "size_bytes": 109936
     },
     {
       "date": "2019-11-17",
       "file": "data/odds/2019-11-17.json.gz",
-      "rows": 15232,
-      "size_bytes": 79593
+      "rows": 24781,
+      "size_bytes": 127136
     },
     {
       "date": "2019-11-22",
@@ -3081,32 +3111,32 @@
     {
       "date": "2019-11-23",
       "file": "data/odds/2019-11-23.json.gz",
-      "rows": 20967,
-      "size_bytes": 104227
+      "rows": 28300,
+      "size_bytes": 146069
     },
     {
       "date": "2019-11-24",
       "file": "data/odds/2019-11-24.json.gz",
-      "rows": 18101,
-      "size_bytes": 91153
+      "rows": 28241,
+      "size_bytes": 141005
     },
     {
       "date": "2019-11-29",
       "file": "data/odds/2019-11-29.json.gz",
-      "rows": 26488,
-      "size_bytes": 83498
+      "rows": 8030,
+      "size_bytes": 44342
     },
     {
       "date": "2019-11-30",
       "file": "data/odds/2019-11-30.json.gz",
-      "rows": 19527,
-      "size_bytes": 100593
+      "rows": 28204,
+      "size_bytes": 148979
     },
     {
       "date": "2019-12-01",
       "file": "data/odds/2019-12-01.json.gz",
-      "rows": 16592,
-      "size_bytes": 84883
+      "rows": 23280,
+      "size_bytes": 121097
     },
     {
       "date": "2019-12-06",
@@ -3117,14 +3147,14 @@
     {
       "date": "2019-12-07",
       "file": "data/odds/2019-12-07.json.gz",
-      "rows": 22471,
-      "size_bytes": 110187
+      "rows": 30791,
+      "size_bytes": 156476
     },
     {
       "date": "2019-12-08",
       "file": "data/odds/2019-12-08.json.gz",
-      "rows": 18458,
-      "size_bytes": 93037
+      "rows": 27917,
+      "size_bytes": 143439
     },
     {
       "date": "2019-12-13",
@@ -3135,14 +3165,14 @@
     {
       "date": "2019-12-14",
       "file": "data/odds/2019-12-14.json.gz",
-      "rows": 22114,
-      "size_bytes": 112067
+      "rows": 31474,
+      "size_bytes": 164445
     },
     {
       "date": "2019-12-15",
       "file": "data/odds/2019-12-15.json.gz",
-      "rows": 16525,
-      "size_bytes": 84643
+      "rows": 27493,
+      "size_bytes": 141372
     },
     {
       "date": "2019-12-20",
@@ -3153,8 +3183,8 @@
     {
       "date": "2019-12-21",
       "file": "data/odds/2019-12-21.json.gz",
-      "rows": 18599,
-      "size_bytes": 93292
+      "rows": 24067,
+      "size_bytes": 125143
     },
     {
       "date": "2019-12-22",
@@ -3171,1286 +3201,14 @@
     {
       "date": "2019-12-28",
       "file": "data/odds/2019-12-28.json.gz",
-      "rows": 25464,
-      "size_bytes": 118762
+      "rows": 6448,
+      "size_bytes": 36616
     },
     {
-      "date": "2020-01-03",
-      "file": "data/odds/2020-01-03.json.gz",
-      "rows": 26399,
-      "size_bytes": 141105
-    },
-    {
-      "date": "2020-01-04",
-      "file": "data/odds/2020-01-04.json.gz",
-      "rows": 22902,
-      "size_bytes": 117977
-    },
-    {
-      "date": "2020-01-05",
-      "file": "data/odds/2020-01-05.json.gz",
-      "rows": 18458,
-      "size_bytes": 95780
-    },
-    {
-      "date": "2020-01-10",
-      "file": "data/odds/2020-01-10.json.gz",
-      "rows": 24600,
-      "size_bytes": 129814
-    },
-    {
-      "date": "2020-01-11",
-      "file": "data/odds/2020-01-11.json.gz",
-      "rows": 23333,
-      "size_bytes": 118601
-    },
-    {
-      "date": "2020-01-12",
-      "file": "data/odds/2020-01-12.json.gz",
-      "rows": 18012,
-      "size_bytes": 91715
-    },
-    {
-      "date": "2020-01-17",
-      "file": "data/odds/2020-01-17.json.gz",
-      "rows": 29267,
-      "size_bytes": 154959
-    },
-    {
-      "date": "2020-01-18",
-      "file": "data/odds/2020-01-18.json.gz",
-      "rows": 22114,
-      "size_bytes": 111527
-    },
-    {
-      "date": "2020-01-19",
-      "file": "data/odds/2020-01-19.json.gz",
-      "rows": 20789,
-      "size_bytes": 104809
-    },
-    {
-      "date": "2020-01-31",
-      "file": "data/odds/2020-01-31.json.gz",
-      "rows": 27796,
-      "size_bytes": 144369
-    },
-    {
-      "date": "2020-02-01",
-      "file": "data/odds/2020-02-01.json.gz",
-      "rows": 19908,
-      "size_bytes": 100214
-    },
-    {
-      "date": "2020-02-02",
-      "file": "data/odds/2020-02-02.json.gz",
-      "rows": 16666,
-      "size_bytes": 83525
-    },
-    {
-      "date": "2020-02-07",
-      "file": "data/odds/2020-02-07.json.gz",
-      "rows": 23872,
-      "size_bytes": 126370
-    },
-    {
-      "date": "2020-02-08",
-      "file": "data/odds/2020-02-08.json.gz",
-      "rows": 21936,
-      "size_bytes": 108981
-    },
-    {
-      "date": "2020-02-09",
-      "file": "data/odds/2020-02-09.json.gz",
-      "rows": 17023,
-      "size_bytes": 87798
-    },
-    {
-      "date": "2020-02-14",
-      "file": "data/odds/2020-02-14.json.gz",
-      "rows": 23240,
-      "size_bytes": 125028
-    },
-    {
-      "date": "2020-02-15",
-      "file": "data/odds/2020-02-15.json.gz",
-      "rows": 19929,
-      "size_bytes": 101301
-    },
-    {
-      "date": "2020-02-16",
-      "file": "data/odds/2020-02-16.json.gz",
-      "rows": 16808,
-      "size_bytes": 86209
-    },
-    {
-      "date": "2020-02-21",
-      "file": "data/odds/2020-02-21.json.gz",
-      "rows": 25229,
-      "size_bytes": 133516
-    },
-    {
-      "date": "2020-02-22",
-      "file": "data/odds/2020-02-22.json.gz",
-      "rows": 16896,
-      "size_bytes": 89507
-    },
-    {
-      "date": "2020-02-23",
-      "file": "data/odds/2020-02-23.json.gz",
-      "rows": 17597,
-      "size_bytes": 56839
-    },
-    {
-      "date": "2020-06-19",
-      "file": "data/odds/2020-06-19.json.gz",
-      "rows": 1278,
-      "size_bytes": 4277
-    },
-    {
-      "date": "2020-06-20",
-      "file": "data/odds/2020-06-20.json.gz",
-      "rows": 1337,
-      "size_bytes": 4387
-    },
-    {
-      "date": "2020-06-21",
-      "file": "data/odds/2020-06-21.json.gz",
-      "rows": 1279,
-      "size_bytes": 4488
-    },
-    {
-      "date": "2020-06-26",
-      "file": "data/odds/2020-06-26.json.gz",
-      "rows": 1247,
-      "size_bytes": 4133
-    },
-    {
-      "date": "2020-06-27",
-      "file": "data/odds/2020-06-27.json.gz",
-      "rows": 1300,
-      "size_bytes": 4887
-    },
-    {
-      "date": "2020-06-28",
-      "file": "data/odds/2020-06-28.json.gz",
-      "rows": 1196,
-      "size_bytes": 4257
-    },
-    {
-      "date": "2020-07-03",
-      "file": "data/odds/2020-07-03.json.gz",
-      "rows": 1015,
-      "size_bytes": 3461
-    },
-    {
-      "date": "2020-07-04",
-      "file": "data/odds/2020-07-04.json.gz",
-      "rows": 1018,
-      "size_bytes": 3966
-    },
-    {
-      "date": "2020-07-05",
-      "file": "data/odds/2020-07-05.json.gz",
-      "rows": 841,
-      "size_bytes": 3387
-    },
-    {
-      "date": "2020-07-10",
-      "file": "data/odds/2020-07-10.json.gz",
-      "rows": 1037,
-      "size_bytes": 3247
-    },
-    {
-      "date": "2020-07-11",
-      "file": "data/odds/2020-07-11.json.gz",
-      "rows": 677,
-      "size_bytes": 2723
-    },
-    {
-      "date": "2020-07-12",
-      "file": "data/odds/2020-07-12.json.gz",
-      "rows": 691,
-      "size_bytes": 2816
-    },
-    {
-      "date": "2020-07-17",
-      "file": "data/odds/2020-07-17.json.gz",
-      "rows": 1149,
-      "size_bytes": 3424
-    },
-    {
-      "date": "2020-07-18",
-      "file": "data/odds/2020-07-18.json.gz",
-      "rows": 1224,
-      "size_bytes": 3849
-    },
-    {
-      "date": "2020-07-19",
-      "file": "data/odds/2020-07-19.json.gz",
-      "rows": 1062,
-      "size_bytes": 3443
-    },
-    {
-      "date": "2020-07-24",
-      "file": "data/odds/2020-07-24.json.gz",
-      "rows": 1071,
-      "size_bytes": 3456
-    },
-    {
-      "date": "2020-07-25",
-      "file": "data/odds/2020-07-25.json.gz",
-      "rows": 1223,
-      "size_bytes": 4439
-    },
-    {
-      "date": "2020-07-26",
-      "file": "data/odds/2020-07-26.json.gz",
-      "rows": 1148,
-      "size_bytes": 4345
-    },
-    {
-      "date": "2020-07-31",
-      "file": "data/odds/2020-07-31.json.gz",
-      "rows": 1037,
-      "size_bytes": 3115
-    },
-    {
-      "date": "2020-08-01",
-      "file": "data/odds/2020-08-01.json.gz",
-      "rows": 1047,
-      "size_bytes": 3605
-    },
-    {
-      "date": "2020-08-02",
-      "file": "data/odds/2020-08-02.json.gz",
-      "rows": 925,
-      "size_bytes": 3219
-    },
-    {
-      "date": "2020-08-07",
-      "file": "data/odds/2020-08-07.json.gz",
-      "rows": 1131,
-      "size_bytes": 3558
-    },
-    {
-      "date": "2020-08-08",
-      "file": "data/odds/2020-08-08.json.gz",
-      "rows": 1119,
-      "size_bytes": 3840
-    },
-    {
-      "date": "2020-08-09",
-      "file": "data/odds/2020-08-09.json.gz",
-      "rows": 866,
-      "size_bytes": 1553
-    },
-    {
-      "date": "2020-08-14",
-      "file": "data/odds/2020-08-14.json.gz",
-      "rows": 901,
-      "size_bytes": 2587
-    },
-    {
-      "date": "2020-08-15",
-      "file": "data/odds/2020-08-15.json.gz",
-      "rows": 1077,
-      "size_bytes": 3642
-    },
-    {
-      "date": "2020-08-16",
-      "file": "data/odds/2020-08-16.json.gz",
-      "rows": 900,
-      "size_bytes": 3157
-    },
-    {
-      "date": "2020-08-21",
-      "file": "data/odds/2020-08-21.json.gz",
-      "rows": 734,
-      "size_bytes": 2555
-    },
-    {
-      "date": "2020-08-22",
-      "file": "data/odds/2020-08-22.json.gz",
-      "rows": 1131,
-      "size_bytes": 3696
-    },
-    {
-      "date": "2020-08-23",
-      "file": "data/odds/2020-08-23.json.gz",
-      "rows": 989,
-      "size_bytes": 3537
-    },
-    {
-      "date": "2020-08-28",
-      "file": "data/odds/2020-08-28.json.gz",
-      "rows": 1108,
-      "size_bytes": 3098
-    },
-    {
-      "date": "2020-08-29",
-      "file": "data/odds/2020-08-29.json.gz",
-      "rows": 1143,
-      "size_bytes": 4083
-    },
-    {
-      "date": "2020-08-30",
-      "file": "data/odds/2020-08-30.json.gz",
-      "rows": 969,
-      "size_bytes": 3545
-    },
-    {
-      "date": "2020-10-16",
-      "file": "data/odds/2020-10-16.json.gz",
-      "rows": 1829,
-      "size_bytes": 4031
-    },
-    {
-      "date": "2020-10-23",
-      "file": "data/odds/2020-10-23.json.gz",
-      "rows": 1810,
-      "size_bytes": 4245
-    },
-    {
-      "date": "2020-10-30",
-      "file": "data/odds/2020-10-30.json.gz",
-      "rows": 10110,
-      "size_bytes": 53090
-    },
-    {
-      "date": "2020-10-31",
-      "file": "data/odds/2020-10-31.json.gz",
-      "rows": 28200,
-      "size_bytes": 123378
-    },
-    {
-      "date": "2020-11-01",
-      "file": "data/odds/2020-11-01.json.gz",
-      "rows": 44100,
-      "size_bytes": 192365
-    },
-    {
-      "date": "2020-11-06",
-      "file": "data/odds/2020-11-06.json.gz",
-      "rows": 27650,
-      "size_bytes": 140696
-    },
-    {
-      "date": "2020-11-07",
-      "file": "data/odds/2020-11-07.json.gz",
-      "rows": 21074,
-      "size_bytes": 104370
-    },
-    {
-      "date": "2020-11-08",
-      "file": "data/odds/2020-11-08.json.gz",
-      "rows": 19246,
-      "size_bytes": 94030
-    },
-    {
-      "date": "2020-11-13",
-      "file": "data/odds/2020-11-13.json.gz",
-      "rows": 25529,
-      "size_bytes": 132998
-    },
-    {
-      "date": "2020-11-14",
-      "file": "data/odds/2020-11-14.json.gz",
-      "rows": 20427,
-      "size_bytes": 99600
-    },
-    {
-      "date": "2020-11-15",
-      "file": "data/odds/2020-11-15.json.gz",
-      "rows": 17811,
-      "size_bytes": 89600
-    },
-    {
-      "date": "2020-11-20",
-      "file": "data/odds/2020-11-20.json.gz",
-      "rows": 27915,
-      "size_bytes": 142420
-    },
-    {
-      "date": "2020-11-21",
-      "file": "data/odds/2020-11-21.json.gz",
-      "rows": 20643,
-      "size_bytes": 102082
-    },
-    {
-      "date": "2020-11-22",
-      "file": "data/odds/2020-11-22.json.gz",
-      "rows": 16949,
-      "size_bytes": 86209
-    },
-    {
-      "date": "2020-11-27",
-      "file": "data/odds/2020-11-27.json.gz",
-      "rows": 23028,
-      "size_bytes": 103182
-    },
-    {
-      "date": "2020-11-28",
-      "file": "data/odds/2020-11-28.json.gz",
-      "rows": 18868,
-      "size_bytes": 82213
-    },
-    {
-      "date": "2020-11-29",
-      "file": "data/odds/2020-11-29.json.gz",
-      "rows": 23520,
-      "size_bytes": 103245
-    },
-    {
-      "date": "2020-12-04",
-      "file": "data/odds/2020-12-04.json.gz",
-      "rows": 12436,
-      "size_bytes": 63295
-    },
-    {
-      "date": "2020-12-05",
-      "file": "data/odds/2020-12-05.json.gz",
-      "rows": 40757,
-      "size_bytes": 169925
-    },
-    {
-      "date": "2020-12-06",
-      "file": "data/odds/2020-12-06.json.gz",
-      "rows": 24660,
-      "size_bytes": 105540
-    },
-    {
-      "date": "2020-12-12",
-      "file": "data/odds/2020-12-12.json.gz",
-      "rows": 3097,
-      "size_bytes": 6822
-    },
-    {
-      "date": "2020-12-19",
-      "file": "data/odds/2020-12-19.json.gz",
-      "rows": 3093,
-      "size_bytes": 7615
-    },
-    {
-      "date": "2020-12-20",
-      "file": "data/odds/2020-12-20.json.gz",
-      "rows": 2535,
-      "size_bytes": 4850
-    },
-    {
-      "date": "2021-01-08",
-      "file": "data/odds/2021-01-08.json.gz",
-      "rows": 1584,
-      "size_bytes": 3076
-    },
-    {
-      "date": "2021-01-15",
-      "file": "data/odds/2021-01-15.json.gz",
-      "rows": 1662,
-      "size_bytes": 3528
-    },
-    {
-      "date": "2021-01-22",
-      "file": "data/odds/2021-01-22.json.gz",
-      "rows": 1662,
-      "size_bytes": 4199
-    },
-    {
-      "date": "2021-01-29",
-      "file": "data/odds/2021-01-29.json.gz",
-      "rows": 1636,
-      "size_bytes": 4211
-    },
-    {
-      "date": "2021-02-05",
-      "file": "data/odds/2021-02-05.json.gz",
-      "rows": 1914,
-      "size_bytes": 4230
-    },
-    {
-      "date": "2021-02-19",
-      "file": "data/odds/2021-02-19.json.gz",
-      "rows": 12972,
-      "size_bytes": 66101
-    },
-    {
-      "date": "2021-02-20",
-      "file": "data/odds/2021-02-20.json.gz",
-      "rows": 27088,
-      "size_bytes": 119217
-    },
-    {
-      "date": "2021-02-21",
-      "file": "data/odds/2021-02-21.json.gz",
-      "rows": 40076,
-      "size_bytes": 176838
-    },
-    {
-      "date": "2021-02-26",
-      "file": "data/odds/2021-02-26.json.gz",
-      "rows": 13619,
-      "size_bytes": 69770
-    },
-    {
-      "date": "2021-02-27",
-      "file": "data/odds/2021-02-27.json.gz",
-      "rows": 27176,
-      "size_bytes": 115134
-    },
-    {
-      "date": "2021-02-28",
-      "file": "data/odds/2021-02-28.json.gz",
-      "rows": 40676,
-      "size_bytes": 174672
-    },
-    {
-      "date": "2021-03-05",
-      "file": "data/odds/2021-03-05.json.gz",
-      "rows": 12184,
-      "size_bytes": 61801
-    },
-    {
-      "date": "2021-03-06",
-      "file": "data/odds/2021-03-06.json.gz",
-      "rows": 28800,
-      "size_bytes": 128247
-    },
-    {
-      "date": "2021-03-07",
-      "file": "data/odds/2021-03-07.json.gz",
-      "rows": 42388,
-      "size_bytes": 183605
-    },
-    {
-      "date": "2021-03-12",
-      "file": "data/odds/2021-03-12.json.gz",
-      "rows": 14340,
-      "size_bytes": 74853
-    },
-    {
-      "date": "2021-03-13",
-      "file": "data/odds/2021-03-13.json.gz",
-      "rows": 25357,
-      "size_bytes": 115963
-    },
-    {
-      "date": "2021-03-14",
-      "file": "data/odds/2021-03-14.json.gz",
-      "rows": 42300,
-      "size_bytes": 183223
-    },
-    {
-      "date": "2021-03-19",
-      "file": "data/odds/2021-03-19.json.gz",
-      "rows": 13782,
-      "size_bytes": 72764
-    },
-    {
-      "date": "2021-03-20",
-      "file": "data/odds/2021-03-20.json.gz",
-      "rows": 24602,
-      "size_bytes": 106935
-    },
-    {
-      "date": "2021-03-21",
-      "file": "data/odds/2021-03-21.json.gz",
-      "rows": 42900,
-      "size_bytes": 182502
-    },
-    {
-      "date": "2021-03-26",
-      "file": "data/odds/2021-03-26.json.gz",
-      "rows": 14949,
-      "size_bytes": 77906
-    },
-    {
-      "date": "2021-03-27",
-      "file": "data/odds/2021-03-27.json.gz",
-      "rows": 28800,
-      "size_bytes": 126433
-    },
-    {
-      "date": "2021-03-28",
-      "file": "data/odds/2021-03-28.json.gz",
-      "rows": 40245,
-      "size_bytes": 177398
-    },
-    {
-      "date": "2021-04-02",
-      "file": "data/odds/2021-04-02.json.gz",
-      "rows": 14643,
-      "size_bytes": 75687
-    },
-    {
-      "date": "2021-04-03",
-      "file": "data/odds/2021-04-03.json.gz",
-      "rows": 35358,
-      "size_bytes": 156634
-    },
-    {
-      "date": "2021-04-04",
-      "file": "data/odds/2021-04-04.json.gz",
-      "rows": 23376,
-      "size_bytes": 103464
-    },
-    {
-      "date": "2021-04-09",
-      "file": "data/odds/2021-04-09.json.gz",
-      "rows": 14415,
-      "size_bytes": 74132
-    },
-    {
-      "date": "2021-04-10",
-      "file": "data/odds/2021-04-10.json.gz",
-      "rows": 29744,
-      "size_bytes": 136618
-    },
-    {
-      "date": "2021-04-11",
-      "file": "data/odds/2021-04-11.json.gz",
-      "rows": 22102,
-      "size_bytes": 101359
-    },
-    {
-      "date": "2021-04-16",
-      "file": "data/odds/2021-04-16.json.gz",
-      "rows": 15320,
-      "size_bytes": 78465
-    },
-    {
-      "date": "2021-04-17",
-      "file": "data/odds/2021-04-17.json.gz",
-      "rows": 32857,
-      "size_bytes": 145006
-    },
-    {
-      "date": "2021-04-18",
-      "file": "data/odds/2021-04-18.json.gz",
-      "rows": 25888,
-      "size_bytes": 114015
-    },
-    {
-      "date": "2021-04-23",
-      "file": "data/odds/2021-04-23.json.gz",
-      "rows": 15052,
-      "size_bytes": 77991
-    },
-    {
-      "date": "2021-04-24",
-      "file": "data/odds/2021-04-24.json.gz",
-      "rows": 30526,
-      "size_bytes": 140890
-    },
-    {
-      "date": "2021-04-25",
-      "file": "data/odds/2021-04-25.json.gz",
-      "rows": 22202,
-      "size_bytes": 102502
-    },
-    {
-      "date": "2021-04-30",
-      "file": "data/odds/2021-04-30.json.gz",
-      "rows": 13543,
-      "size_bytes": 71619
-    },
-    {
-      "date": "2021-05-01",
-      "file": "data/odds/2021-05-01.json.gz",
-      "rows": 36705,
-      "size_bytes": 158885
-    },
-    {
-      "date": "2021-05-02",
-      "file": "data/odds/2021-05-02.json.gz",
-      "rows": 23321,
-      "size_bytes": 108791
-    },
-    {
-      "date": "2021-05-07",
-      "file": "data/odds/2021-05-07.json.gz",
-      "rows": 14101,
-      "size_bytes": 73907
-    },
-    {
-      "date": "2021-05-08",
-      "file": "data/odds/2021-05-08.json.gz",
-      "rows": 29326,
-      "size_bytes": 136038
-    },
-    {
-      "date": "2021-05-09",
-      "file": "data/odds/2021-05-09.json.gz",
-      "rows": 16988,
-      "size_bytes": 85120
-    },
-    {
-      "date": "2021-05-14",
-      "file": "data/odds/2021-05-14.json.gz",
-      "rows": 14554,
-      "size_bytes": 75453
-    },
-    {
-      "date": "2021-05-15",
-      "file": "data/odds/2021-05-15.json.gz",
-      "rows": 29071,
-      "size_bytes": 134457
-    },
-    {
-      "date": "2021-05-16",
-      "file": "data/odds/2021-05-16.json.gz",
-      "rows": 19912,
-      "size_bytes": 94448
-    },
-    {
-      "date": "2021-05-21",
-      "file": "data/odds/2021-05-21.json.gz",
-      "rows": 16420,
-      "size_bytes": 83366
-    },
-    {
-      "date": "2021-05-22",
-      "file": "data/odds/2021-05-22.json.gz",
-      "rows": 29790,
-      "size_bytes": 136914
-    },
-    {
-      "date": "2021-05-23",
-      "file": "data/odds/2021-05-23.json.gz",
-      "rows": 18800,
-      "size_bytes": 89569
-    },
-    {
-      "date": "2021-05-28",
-      "file": "data/odds/2021-05-28.json.gz",
-      "rows": 13246,
-      "size_bytes": 70957
-    },
-    {
-      "date": "2021-05-29",
-      "file": "data/odds/2021-05-29.json.gz",
-      "rows": 30350,
-      "size_bytes": 142539
-    },
-    {
-      "date": "2021-05-30",
-      "file": "data/odds/2021-05-30.json.gz",
-      "rows": 23186,
-      "size_bytes": 107947
-    },
-    {
-      "date": "2021-06-04",
-      "file": "data/odds/2021-06-04.json.gz",
-      "rows": 15342,
-      "size_bytes": 79051
-    },
-    {
-      "date": "2021-06-05",
-      "file": "data/odds/2021-06-05.json.gz",
-      "rows": 23503,
-      "size_bytes": 114526
-    },
-    {
-      "date": "2021-06-06",
-      "file": "data/odds/2021-06-06.json.gz",
-      "rows": 17330,
-      "size_bytes": 83973
-    },
-    {
-      "date": "2021-06-11",
-      "file": "data/odds/2021-06-11.json.gz",
-      "rows": 14242,
-      "size_bytes": 75053
-    },
-    {
-      "date": "2021-06-12",
-      "file": "data/odds/2021-06-12.json.gz",
-      "rows": 27722,
-      "size_bytes": 132384
-    },
-    {
-      "date": "2021-06-13",
-      "file": "data/odds/2021-06-13.json.gz",
-      "rows": 18623,
-      "size_bytes": 90799
-    },
-    {
-      "date": "2021-06-18",
-      "file": "data/odds/2021-06-18.json.gz",
-      "rows": 12436,
-      "size_bytes": 66819
-    },
-    {
-      "date": "2021-06-19",
-      "file": "data/odds/2021-06-19.json.gz",
-      "rows": 22586,
-      "size_bytes": 107636
-    },
-    {
-      "date": "2021-06-20",
-      "file": "data/odds/2021-06-20.json.gz",
-      "rows": 16380,
-      "size_bytes": 82427
-    },
-    {
-      "date": "2021-06-25",
-      "file": "data/odds/2021-06-25.json.gz",
-      "rows": 16056,
-      "size_bytes": 83593
-    },
-    {
-      "date": "2021-06-26",
-      "file": "data/odds/2021-06-26.json.gz",
-      "rows": 26530,
-      "size_bytes": 125630
-    },
-    {
-      "date": "2021-06-27",
-      "file": "data/odds/2021-06-27.json.gz",
-      "rows": 25288,
-      "size_bytes": 110932
-    },
-    {
-      "date": "2021-07-02",
-      "file": "data/odds/2021-07-02.json.gz",
-      "rows": 12666,
-      "size_bytes": 67138
-    },
-    {
-      "date": "2021-07-03",
-      "file": "data/odds/2021-07-03.json.gz",
-      "rows": 8097,
-      "size_bytes": 44715
-    },
-    {
-      "date": "2021-07-04",
-      "file": "data/odds/2021-07-04.json.gz",
-      "rows": 10677,
-      "size_bytes": 57359
-    },
-    {
-      "date": "2021-07-09",
-      "file": "data/odds/2021-07-09.json.gz",
-      "rows": 17348,
-      "size_bytes": 92196
-    },
-    {
-      "date": "2021-07-10",
-      "file": "data/odds/2021-07-10.json.gz",
-      "rows": 13106,
-      "size_bytes": 68330
-    },
-    {
-      "date": "2021-07-11",
-      "file": "data/odds/2021-07-11.json.gz",
-      "rows": 15679,
-      "size_bytes": 79538
-    },
-    {
-      "date": "2021-07-16",
-      "file": "data/odds/2021-07-16.json.gz",
-      "rows": 15476,
-      "size_bytes": 79289
-    },
-    {
-      "date": "2021-07-17",
-      "file": "data/odds/2021-07-17.json.gz",
-      "rows": 12490,
-      "size_bytes": 66201
-    },
-    {
-      "date": "2021-07-18",
-      "file": "data/odds/2021-07-18.json.gz",
-      "rows": 11935,
-      "size_bytes": 63598
-    },
-    {
-      "date": "2021-07-23",
-      "file": "data/odds/2021-07-23.json.gz",
-      "rows": 14480,
-      "size_bytes": 77145
-    },
-    {
-      "date": "2021-07-24",
-      "file": "data/odds/2021-07-24.json.gz",
-      "rows": 14876,
-      "size_bytes": 74112
-    },
-    {
-      "date": "2021-07-25",
-      "file": "data/odds/2021-07-25.json.gz",
-      "rows": 15374,
-      "size_bytes": 77592
-    },
-    {
-      "date": "2021-07-30",
-      "file": "data/odds/2021-07-30.json.gz",
-      "rows": 11610,
-      "size_bytes": 62437
-    },
-    {
-      "date": "2021-07-31",
-      "file": "data/odds/2021-07-31.json.gz",
-      "rows": 9140,
-      "size_bytes": 46784
-    },
-    {
-      "date": "2021-08-06",
-      "file": "data/odds/2021-08-06.json.gz",
-      "rows": 12324,
-      "size_bytes": 65939
-    },
-    {
-      "date": "2021-08-07",
-      "file": "data/odds/2021-08-07.json.gz",
-      "rows": 11880,
-      "size_bytes": 62915
-    },
-    {
-      "date": "2021-08-08",
-      "file": "data/odds/2021-08-08.json.gz",
-      "rows": 23406,
-      "size_bytes": 121769
-    },
-    {
-      "date": "2021-08-13",
-      "file": "data/odds/2021-08-13.json.gz",
-      "rows": 1067,
-      "size_bytes": 1850
-    },
-    {
-      "date": "2021-08-14",
-      "file": "data/odds/2021-08-14.json.gz",
-      "rows": 1197,
-      "size_bytes": 3522
-    },
-    {
-      "date": "2021-08-15",
-      "file": "data/odds/2021-08-15.json.gz",
-      "rows": 1001,
-      "size_bytes": 3385
-    },
-    {
-      "date": "2021-08-20",
-      "file": "data/odds/2021-08-20.json.gz",
-      "rows": 930,
-      "size_bytes": 2056
-    },
-    {
-      "date": "2021-08-21",
-      "file": "data/odds/2021-08-21.json.gz",
-      "rows": 721,
-      "size_bytes": 2126
-    },
-    {
-      "date": "2021-08-22",
-      "file": "data/odds/2021-08-22.json.gz",
-      "rows": 698,
-      "size_bytes": 2266
-    },
-    {
-      "date": "2021-08-27",
-      "file": "data/odds/2021-08-27.json.gz",
-      "rows": 906,
-      "size_bytes": 2423
-    },
-    {
-      "date": "2021-08-28",
-      "file": "data/odds/2021-08-28.json.gz",
-      "rows": 733,
-      "size_bytes": 2202
-    },
-    {
-      "date": "2021-08-29",
-      "file": "data/odds/2021-08-29.json.gz",
-      "rows": 736,
-      "size_bytes": 2287
-    },
-    {
-      "date": "2021-09-03",
-      "file": "data/odds/2021-09-03.json.gz",
-      "rows": 936,
-      "size_bytes": 2247
-    },
-    {
-      "date": "2021-09-04",
-      "file": "data/odds/2021-09-04.json.gz",
-      "rows": 772,
-      "size_bytes": 2296
-    },
-    {
-      "date": "2021-09-05",
-      "file": "data/odds/2021-09-05.json.gz",
-      "rows": 698,
-      "size_bytes": 2219
-    },
-    {
-      "date": "2021-09-10",
-      "file": "data/odds/2021-09-10.json.gz",
-      "rows": 20143,
-      "size_bytes": 104355
-    },
-    {
-      "date": "2021-09-11",
-      "file": "data/odds/2021-09-11.json.gz",
-      "rows": 13063,
-      "size_bytes": 66537
-    },
-    {
-      "date": "2021-09-12",
-      "file": "data/odds/2021-09-12.json.gz",
-      "rows": 15552,
-      "size_bytes": 77761
-    },
-    {
-      "date": "2021-09-17",
-      "file": "data/odds/2021-09-17.json.gz",
-      "rows": 20076,
-      "size_bytes": 103772
-    },
-    {
-      "date": "2021-09-18",
-      "file": "data/odds/2021-09-18.json.gz",
-      "rows": 15374,
-      "size_bytes": 78267
-    },
-    {
-      "date": "2021-09-19",
-      "file": "data/odds/2021-09-19.json.gz",
-      "rows": 17492,
-      "size_bytes": 88736
-    },
-    {
-      "date": "2021-10-01",
-      "file": "data/odds/2021-10-01.json.gz",
-      "rows": 16880,
-      "size_bytes": 86196
-    },
-    {
-      "date": "2021-10-02",
-      "file": "data/odds/2021-10-02.json.gz",
-      "rows": 15664,
-      "size_bytes": 79704
-    },
-    {
-      "date": "2021-10-03",
-      "file": "data/odds/2021-10-03.json.gz",
-      "rows": 14943,
-      "size_bytes": 73663
-    },
-    {
-      "date": "2021-10-08",
-      "file": "data/odds/2021-10-08.json.gz",
-      "rows": 17795,
-      "size_bytes": 91982
-    },
-    {
-      "date": "2021-10-09",
-      "file": "data/odds/2021-10-09.json.gz",
-      "rows": 15233,
-      "size_bytes": 74613
-    },
-    {
-      "date": "2021-10-10",
-      "file": "data/odds/2021-10-10.json.gz",
-      "rows": 14356,
-      "size_bytes": 70454
-    },
-    {
-      "date": "2021-10-15",
-      "file": "data/odds/2021-10-15.json.gz",
-      "rows": 16360,
-      "size_bytes": 83356
-    },
-    {
-      "date": "2021-10-16",
-      "file": "data/odds/2021-10-16.json.gz",
-      "rows": 13724,
-      "size_bytes": 69744
-    },
-    {
-      "date": "2021-10-17",
-      "file": "data/odds/2021-10-17.json.gz",
-      "rows": 14155,
-      "size_bytes": 73520
-    },
-    {
-      "date": "2021-10-22",
-      "file": "data/odds/2021-10-22.json.gz",
-      "rows": 17996,
-      "size_bytes": 91870
-    },
-    {
-      "date": "2021-10-23",
-      "file": "data/odds/2021-10-23.json.gz",
-      "rows": 16021,
-      "size_bytes": 82076
-    },
-    {
-      "date": "2021-10-24",
-      "file": "data/odds/2021-10-24.json.gz",
-      "rows": 18259,
-      "size_bytes": 90578
-    },
-    {
-      "date": "2021-10-29",
-      "file": "data/odds/2021-10-29.json.gz",
-      "rows": 15119,
-      "size_bytes": 79363
-    },
-    {
-      "date": "2021-10-30",
-      "file": "data/odds/2021-10-30.json.gz",
-      "rows": 13724,
-      "size_bytes": 71892
-    },
-    {
-      "date": "2021-10-31",
-      "file": "data/odds/2021-10-31.json.gz",
-      "rows": 14713,
-      "size_bytes": 75367
-    },
-    {
-      "date": "2021-11-05",
-      "file": "data/odds/2021-11-05.json.gz",
-      "rows": 18239,
-      "size_bytes": 96630
-    },
-    {
-      "date": "2021-11-06",
-      "file": "data/odds/2021-11-06.json.gz",
-      "rows": 18530,
-      "size_bytes": 89628
-    },
-    {
-      "date": "2021-11-07",
-      "file": "data/odds/2021-11-07.json.gz",
-      "rows": 19211,
-      "size_bytes": 95565
-    },
-    {
-      "date": "2021-11-12",
-      "file": "data/odds/2021-11-12.json.gz",
-      "rows": 17012,
-      "size_bytes": 91214
-    },
-    {
-      "date": "2021-11-13",
-      "file": "data/odds/2021-11-13.json.gz",
-      "rows": 18578,
-      "size_bytes": 92773
-    },
-    {
-      "date": "2021-11-14",
-      "file": "data/odds/2021-11-14.json.gz",
-      "rows": 13448,
-      "size_bytes": 71276
-    },
-    {
-      "date": "2021-11-19",
-      "file": "data/odds/2021-11-19.json.gz",
-      "rows": 18582,
-      "size_bytes": 100632
-    },
-    {
-      "date": "2021-11-20",
-      "file": "data/odds/2021-11-20.json.gz",
-      "rows": 13968,
-      "size_bytes": 72907
-    },
-    {
-      "date": "2021-11-21",
-      "file": "data/odds/2021-11-21.json.gz",
-      "rows": 16340,
-      "size_bytes": 86351
-    },
-    {
-      "date": "2021-11-26",
-      "file": "data/odds/2021-11-26.json.gz",
-      "rows": 21775,
-      "size_bytes": 112778
-    },
-    {
-      "date": "2021-11-27",
-      "file": "data/odds/2021-11-27.json.gz",
-      "rows": 18546,
-      "size_bytes": 95460
-    },
-    {
-      "date": "2021-11-28",
-      "file": "data/odds/2021-11-28.json.gz",
-      "rows": 23108,
-      "size_bytes": 115267
-    },
-    {
-      "date": "2021-12-03",
-      "file": "data/odds/2021-12-03.json.gz",
-      "rows": 20411,
-      "size_bytes": 108560
-    },
-    {
-      "date": "2021-12-04",
-      "file": "data/odds/2021-12-04.json.gz",
-      "rows": 15842,
-      "size_bytes": 84556
-    },
-    {
-      "date": "2021-12-05",
-      "file": "data/odds/2021-12-05.json.gz",
-      "rows": 16273,
-      "size_bytes": 87126
-    },
-    {
-      "date": "2021-12-10",
-      "file": "data/odds/2021-12-10.json.gz",
-      "rows": 15393,
-      "size_bytes": 86507
-    },
-    {
-      "date": "2021-12-11",
-      "file": "data/odds/2021-12-11.json.gz",
-      "rows": 18423,
-      "size_bytes": 94605
-    },
-    {
-      "date": "2021-12-12",
-      "file": "data/odds/2021-12-12.json.gz",
-      "rows": 18408,
-      "size_bytes": 94363
-    },
-    {
-      "date": "2021-12-17",
-      "file": "data/odds/2021-12-17.json.gz",
-      "rows": 20636,
-      "size_bytes": 109979
-    },
-    {
-      "date": "2021-12-18",
-      "file": "data/odds/2021-12-18.json.gz",
-      "rows": 22345,
-      "size_bytes": 107699
-    },
-    {
-      "date": "2021-12-19",
-      "file": "data/odds/2021-12-19.json.gz",
-      "rows": 18593,
-      "size_bytes": 94798
-    },
-    {
-      "date": "2021-12-24",
-      "file": "data/odds/2021-12-24.json.gz",
-      "rows": 23455,
-      "size_bytes": 125948
-    },
-    {
-      "date": "2021-12-25",
-      "file": "data/odds/2021-12-25.json.gz",
-      "rows": 21333,
-      "size_bytes": 109783
-    },
-    {
-      "date": "2021-12-26",
-      "file": "data/odds/2021-12-26.json.gz",
-      "rows": 25844,
-      "size_bytes": 130378
+      "date": "2019-12-29",
+      "file": "data/odds/2019-12-29.json.gz",
+      "rows": 35864,
+      "size_bytes": 174288
     },
     {
       "date": "2022-01-07",
@@ -4461,14 +3219,14 @@
     {
       "date": "2022-01-08",
       "file": "data/odds/2022-01-08.json.gz",
-      "rows": 20212,
-      "size_bytes": 101589
+      "rows": 27202,
+      "size_bytes": 141634
     },
     {
       "date": "2022-01-09",
       "file": "data/odds/2022-01-09.json.gz",
-      "rows": 25230,
-      "size_bytes": 124088
+      "rows": 36172,
+      "size_bytes": 182459
     },
     {
       "date": "2022-01-14",
@@ -4479,14 +3237,14 @@
     {
       "date": "2022-01-15",
       "file": "data/odds/2022-01-15.json.gz",
-      "rows": 17848,
-      "size_bytes": 92929
+      "rows": 25106,
+      "size_bytes": 133436
     },
     {
       "date": "2022-01-16",
       "file": "data/odds/2022-01-16.json.gz",
-      "rows": 27204,
-      "size_bytes": 133668
+      "rows": 37742,
+      "size_bytes": 186941
     },
     {
       "date": "2022-01-21",
@@ -4497,14 +3255,14 @@
     {
       "date": "2022-01-22",
       "file": "data/odds/2022-01-22.json.gz",
-      "rows": 19026,
-      "size_bytes": 94993
+      "rows": 25609,
+      "size_bytes": 132738
     },
     {
       "date": "2022-01-23",
       "file": "data/odds/2022-01-23.json.gz",
-      "rows": 21463,
-      "size_bytes": 110521
+      "rows": 35848,
+      "size_bytes": 186208
     },
     {
       "date": "2022-01-28",
@@ -4515,14 +3273,14 @@
     {
       "date": "2022-01-29",
       "file": "data/odds/2022-01-29.json.gz",
-      "rows": 22948,
-      "size_bytes": 114446
+      "rows": 29938,
+      "size_bytes": 155241
     },
     {
       "date": "2022-01-30",
       "file": "data/odds/2022-01-30.json.gz",
-      "rows": 22090,
-      "size_bytes": 112929
+      "rows": 35518,
+      "size_bytes": 180006
     },
     {
       "date": "2022-02-11",
@@ -4533,14 +3291,14 @@
     {
       "date": "2022-02-12",
       "file": "data/odds/2022-02-12.json.gz",
-      "rows": 21958,
-      "size_bytes": 105217
+      "rows": 30026,
+      "size_bytes": 149867
     },
     {
       "date": "2022-02-13",
       "file": "data/odds/2022-02-13.json.gz",
-      "rows": 25507,
-      "size_bytes": 123546
+      "rows": 36003,
+      "size_bytes": 176399
     },
     {
       "date": "2022-02-18",
@@ -4551,14 +3309,14 @@
     {
       "date": "2022-02-19",
       "file": "data/odds/2022-02-19.json.gz",
-      "rows": 19505,
-      "size_bytes": 97094
+      "rows": 24125,
+      "size_bytes": 122979
     },
     {
       "date": "2022-02-20",
       "file": "data/odds/2022-02-20.json.gz",
-      "rows": 29428,
-      "size_bytes": 136108
+      "rows": 45356,
+      "size_bytes": 212031
     },
     {
       "date": "2022-02-25",
@@ -4569,14 +3327,14 @@
     {
       "date": "2022-02-26",
       "file": "data/odds/2022-02-26.json.gz",
-      "rows": 21836,
-      "size_bytes": 107675
+      "rows": 30156,
+      "size_bytes": 154151
     },
     {
       "date": "2022-02-27",
       "file": "data/odds/2022-02-27.json.gz",
-      "rows": 24104,
-      "size_bytes": 120432
+      "rows": 40544,
+      "size_bytes": 195935
     },
     {
       "date": "2022-03-04",
@@ -4587,14 +3345,14 @@
     {
       "date": "2022-03-05",
       "file": "data/odds/2022-03-05.json.gz",
-      "rows": 15306,
-      "size_bytes": 77397
+      "rows": 22586,
+      "size_bytes": 117726
     },
     {
       "date": "2022-03-06",
       "file": "data/odds/2022-03-06.json.gz",
-      "rows": 15797,
-      "size_bytes": 82166
+      "rows": 22305,
+      "size_bytes": 118193
     },
     {
       "date": "2022-03-11",
@@ -4605,32 +3363,32 @@
     {
       "date": "2022-03-12",
       "file": "data/odds/2022-03-12.json.gz",
-      "rows": 15361,
-      "size_bytes": 79929
+      "rows": 22061,
+      "size_bytes": 116901
     },
     {
       "date": "2022-03-13",
       "file": "data/odds/2022-03-13.json.gz",
-      "rows": 15052,
-      "size_bytes": 78765
+      "rows": 22705,
+      "size_bytes": 119189
     },
     {
       "date": "2022-03-18",
       "file": "data/odds/2022-03-18.json.gz",
-      "rows": 15839,
-      "size_bytes": 86824
+      "rows": 14799,
+      "size_bytes": 80538
     },
     {
       "date": "2022-03-19",
       "file": "data/odds/2022-03-19.json.gz",
-      "rows": 16022,
-      "size_bytes": 78585
+      "rows": 23369,
+      "size_bytes": 120746
     },
     {
       "date": "2022-03-20",
       "file": "data/odds/2022-03-20.json.gz",
-      "rows": 18385,
-      "size_bytes": 93073
+      "rows": 25087,
+      "size_bytes": 130254
     },
     {
       "date": "2022-03-25",
@@ -4641,14 +3399,14 @@
     {
       "date": "2022-03-26",
       "file": "data/odds/2022-03-26.json.gz",
-      "rows": 14943,
-      "size_bytes": 79429
+      "rows": 18420,
+      "size_bytes": 99153
     },
     {
       "date": "2022-03-27",
       "file": "data/odds/2022-03-27.json.gz",
-      "rows": 18182,
-      "size_bytes": 97080
+      "rows": 25658,
+      "size_bytes": 138560
     },
     {
       "date": "2022-04-01",
@@ -4659,14 +3417,14 @@
     {
       "date": "2022-04-02",
       "file": "data/odds/2022-04-02.json.gz",
-      "rows": 11338,
-      "size_bytes": 63147
+      "rows": 18826,
+      "size_bytes": 105549
     },
     {
       "date": "2022-04-03",
       "file": "data/odds/2022-04-03.json.gz",
-      "rows": 17892,
-      "size_bytes": 95359
+      "rows": 21992,
+      "size_bytes": 119123
     },
     {
       "date": "2022-04-08",
@@ -4677,14 +3435,14 @@
     {
       "date": "2022-04-09",
       "file": "data/odds/2022-04-09.json.gz",
-      "rows": 10550,
-      "size_bytes": 58387
+      "rows": 17540,
+      "size_bytes": 97619
     },
     {
       "date": "2022-04-10",
       "file": "data/odds/2022-04-10.json.gz",
-      "rows": 13099,
-      "size_bytes": 72858
+      "rows": 23172,
+      "size_bytes": 126668
     },
     {
       "date": "2022-04-15",
@@ -4695,14 +3453,14 @@
     {
       "date": "2022-04-16",
       "file": "data/odds/2022-04-16.json.gz",
-      "rows": 12200,
-      "size_bytes": 66077
+      "rows": 18380,
+      "size_bytes": 100937
     },
     {
       "date": "2022-04-17",
       "file": "data/odds/2022-04-17.json.gz",
-      "rows": 11947,
-      "size_bytes": 65219
+      "rows": 19868,
+      "size_bytes": 107644
     },
     {
       "date": "2022-04-22",
@@ -4713,14 +3471,14 @@
     {
       "date": "2022-04-23",
       "file": "data/odds/2022-04-23.json.gz",
-      "rows": 11398,
-      "size_bytes": 62390
+      "rows": 18098,
+      "size_bytes": 100513
     },
     {
       "date": "2022-04-24",
       "file": "data/odds/2022-04-24.json.gz",
-      "rows": 14793,
-      "size_bytes": 81339
+      "rows": 22178,
+      "size_bytes": 121861
     },
     {
       "date": "2022-04-29",
@@ -4731,14 +3489,14 @@
     {
       "date": "2022-04-30",
       "file": "data/odds/2022-04-30.json.gz",
-      "rows": 14356,
-      "size_bytes": 76326
+      "rows": 21614,
+      "size_bytes": 117630
     },
     {
       "date": "2022-05-01",
       "file": "data/odds/2022-05-01.json.gz",
-      "rows": 17394,
-      "size_bytes": 93572
+      "rows": 25775,
+      "size_bytes": 139718
     },
     {
       "date": "2022-05-06",
@@ -4749,32 +3507,32 @@
     {
       "date": "2022-05-07",
       "file": "data/odds/2022-05-07.json.gz",
-      "rows": 9673,
-      "size_bytes": 54471
+      "rows": 16754,
+      "size_bytes": 92539
     },
     {
       "date": "2022-05-08",
       "file": "data/odds/2022-05-08.json.gz",
-      "rows": 12177,
-      "size_bytes": 67625
+      "rows": 18522,
+      "size_bytes": 103002
     },
     {
       "date": "2022-05-13",
       "file": "data/odds/2022-05-13.json.gz",
-      "rows": 16143,
-      "size_bytes": 91071
+      "rows": 14063,
+      "size_bytes": 78565
     },
     {
       "date": "2022-05-14",
       "file": "data/odds/2022-05-14.json.gz",
-      "rows": 9295,
-      "size_bytes": 51790
+      "rows": 15765,
+      "size_bytes": 87936
     },
     {
       "date": "2022-05-15",
       "file": "data/odds/2022-05-15.json.gz",
-      "rows": 18251,
-      "size_bytes": 95252
+      "rows": 22934,
+      "size_bytes": 122198
     },
     {
       "date": "2022-05-20",
@@ -4785,14 +3543,14 @@
     {
       "date": "2022-05-21",
       "file": "data/odds/2022-05-21.json.gz",
-      "rows": 9800,
-      "size_bytes": 54604
+      "rows": 16270,
+      "size_bytes": 91455
     },
     {
       "date": "2022-05-22",
       "file": "data/odds/2022-05-22.json.gz",
-      "rows": 15500,
-      "size_bytes": 84122
+      "rows": 22276,
+      "size_bytes": 121707
     },
     {
       "date": "2022-05-27",
@@ -4803,14 +3561,14 @@
     {
       "date": "2022-05-28",
       "file": "data/odds/2022-05-28.json.gz",
-      "rows": 11058,
-      "size_bytes": 60820
+      "rows": 18338,
+      "size_bytes": 101744
     },
     {
       "date": "2022-05-29",
       "file": "data/odds/2022-05-29.json.gz",
-      "rows": 16453,
-      "size_bytes": 87805
+      "rows": 24195,
+      "size_bytes": 131055
     },
     {
       "date": "2022-06-03",
@@ -4821,14 +3579,14 @@
     {
       "date": "2022-06-04",
       "file": "data/odds/2022-06-04.json.gz",
-      "rows": 13925,
-      "size_bytes": 75784
+      "rows": 21183,
+      "size_bytes": 117486
     },
     {
       "date": "2022-06-05",
       "file": "data/odds/2022-06-05.json.gz",
-      "rows": 16383,
-      "size_bytes": 86163
+      "rows": 25181,
+      "size_bytes": 134452
     },
     {
       "date": "2022-06-10",
@@ -4839,14 +3597,14 @@
     {
       "date": "2022-06-11",
       "file": "data/odds/2022-06-11.json.gz",
-      "rows": 12646,
-      "size_bytes": 70519
+      "rows": 19554,
+      "size_bytes": 108896
     },
     {
       "date": "2022-06-12",
       "file": "data/odds/2022-06-12.json.gz",
-      "rows": 13698,
-      "size_bytes": 73325
+      "rows": 19933,
+      "size_bytes": 108294
     },
     {
       "date": "2022-06-17",
@@ -4857,14 +3615,14 @@
     {
       "date": "2022-06-18",
       "file": "data/odds/2022-06-18.json.gz",
-      "rows": 9422,
-      "size_bytes": 53002
+      "rows": 17200,
+      "size_bytes": 96947
     },
     {
       "date": "2022-06-19",
       "file": "data/odds/2022-06-19.json.gz",
-      "rows": 12036,
-      "size_bytes": 66649
+      "rows": 17444,
+      "size_bytes": 96866
     },
     {
       "date": "2022-06-24",
@@ -4875,14 +3633,14 @@
     {
       "date": "2022-06-25",
       "file": "data/odds/2022-06-25.json.gz",
-      "rows": 9369,
-      "size_bytes": 51694
+      "rows": 16649,
+      "size_bytes": 92393
     },
     {
       "date": "2022-06-26",
       "file": "data/odds/2022-06-26.json.gz",
-      "rows": 15821,
-      "size_bytes": 84040
+      "rows": 28165,
+      "size_bytes": 145485
     },
     {
       "date": "2022-07-01",
@@ -4893,14 +3651,14 @@
     {
       "date": "2022-07-02",
       "file": "data/odds/2022-07-02.json.gz",
-      "rows": 7272,
-      "size_bytes": 41186
+      "rows": 13490,
+      "size_bytes": 76452
     },
     {
       "date": "2022-07-03",
       "file": "data/odds/2022-07-03.json.gz",
-      "rows": 6996,
-      "size_bytes": 40101
+      "rows": 13663,
+      "size_bytes": 77256
     },
     {
       "date": "2022-07-08",
@@ -4911,32 +3669,32 @@
     {
       "date": "2022-07-09",
       "file": "data/odds/2022-07-09.json.gz",
-      "rows": 7923,
-      "size_bytes": 45138
+      "rows": 16007,
+      "size_bytes": 89408
     },
     {
       "date": "2022-07-10",
       "file": "data/odds/2022-07-10.json.gz",
-      "rows": 6172,
-      "size_bytes": 35377
+      "rows": 10728,
+      "size_bytes": 61125
     },
     {
       "date": "2022-07-15",
       "file": "data/odds/2022-07-15.json.gz",
-      "rows": 16376,
-      "size_bytes": 91380
+      "rows": 14548,
+      "size_bytes": 81657
     },
     {
       "date": "2022-07-16",
       "file": "data/odds/2022-07-16.json.gz",
-      "rows": 7807,
-      "size_bytes": 44716
+      "rows": 13594,
+      "size_bytes": 77533
     },
     {
       "date": "2022-07-17",
       "file": "data/odds/2022-07-17.json.gz",
-      "rows": 7400,
-      "size_bytes": 42345
+      "rows": 14036,
+      "size_bytes": 76409
     },
     {
       "date": "2022-07-22",
@@ -4947,14 +3705,14 @@
     {
       "date": "2022-07-23",
       "file": "data/odds/2022-07-23.json.gz",
-      "rows": 10027,
-      "size_bytes": 56906
+      "rows": 16475,
+      "size_bytes": 92832
     },
     {
       "date": "2022-07-24",
       "file": "data/odds/2022-07-24.json.gz",
-      "rows": 7456,
-      "size_bytes": 42832
+      "rows": 15138,
+      "size_bytes": 85035
     },
     {
       "date": "2022-07-29",
@@ -4971,8 +3729,8 @@
     {
       "date": "2022-07-31",
       "file": "data/odds/2022-07-31.json.gz",
-      "rows": 12578,
-      "size_bytes": 70998
+      "rows": 18559,
+      "size_bytes": 104797
     },
     {
       "date": "2022-08-05",
@@ -4983,8 +3741,14 @@
     {
       "date": "2022-08-06",
       "file": "data/odds/2022-08-06.json.gz",
-      "rows": 7934,
-      "size_bytes": 46094
+      "rows": 7740,
+      "size_bytes": 44125
+    },
+    {
+      "date": "2022-08-07",
+      "file": "data/odds/2022-08-07.json.gz",
+      "rows": 15298,
+      "size_bytes": 87630
     },
     {
       "date": "2022-08-12",
@@ -4995,8 +3759,8 @@
     {
       "date": "2022-08-13",
       "file": "data/odds/2022-08-13.json.gz",
-      "rows": 11211,
-      "size_bytes": 64255
+      "rows": 17161,
+      "size_bytes": 98410
     },
     {
       "date": "2022-08-14",
@@ -5013,14 +3777,14 @@
     {
       "date": "2022-08-20",
       "file": "data/odds/2022-08-20.json.gz",
-      "rows": 14534,
-      "size_bytes": 79978
+      "rows": 20261,
+      "size_bytes": 113102
     },
     {
       "date": "2022-08-21",
       "file": "data/odds/2022-08-21.json.gz",
-      "rows": 12735,
-      "size_bytes": 70416
+      "rows": 22803,
+      "size_bytes": 125382
     },
     {
       "date": "2022-08-26",
@@ -5031,14 +3795,14 @@
     {
       "date": "2022-08-27",
       "file": "data/odds/2022-08-27.json.gz",
-      "rows": 14170,
-      "size_bytes": 76270
+      "rows": 20908,
+      "size_bytes": 114090
     },
     {
       "date": "2022-08-28",
       "file": "data/odds/2022-08-28.json.gz",
-      "rows": 14474,
-      "size_bytes": 79922
+      "rows": 23375,
+      "size_bytes": 129902
     },
     {
       "date": "2022-09-02",
@@ -5049,14 +3813,14 @@
     {
       "date": "2022-09-03",
       "file": "data/odds/2022-09-03.json.gz",
-      "rows": 16880,
-      "size_bytes": 89418
+      "rows": 25446,
+      "size_bytes": 137804
     },
     {
       "date": "2022-09-04",
       "file": "data/odds/2022-09-04.json.gz",
-      "rows": 13790,
-      "size_bytes": 75523
+      "rows": 23019,
+      "size_bytes": 125537
     },
     {
       "date": "2022-09-16",
@@ -5067,14 +3831,14 @@
     {
       "date": "2022-09-17",
       "file": "data/odds/2022-09-17.json.gz",
-      "rows": 15842,
-      "size_bytes": 84126
+      "rows": 24267,
+      "size_bytes": 130718
     },
     {
       "date": "2022-09-18",
       "file": "data/odds/2022-09-18.json.gz",
-      "rows": 16072,
-      "size_bytes": 88058
+      "rows": 24743,
+      "size_bytes": 135131
     },
     {
       "date": "2022-09-23",
@@ -5085,14 +3849,14 @@
     {
       "date": "2022-09-24",
       "file": "data/odds/2022-09-24.json.gz",
-      "rows": 16199,
-      "size_bytes": 86569
+      "rows": 23687,
+      "size_bytes": 128488
     },
     {
       "date": "2022-09-25",
       "file": "data/odds/2022-09-25.json.gz",
-      "rows": 14429,
-      "size_bytes": 80266
+      "rows": 22870,
+      "size_bytes": 125523
     },
     {
       "date": "2022-09-30",
@@ -5103,14 +3867,14 @@
     {
       "date": "2022-10-01",
       "file": "data/odds/2022-10-01.json.gz",
-      "rows": 17418,
-      "size_bytes": 96087
+      "rows": 24326,
+      "size_bytes": 135824
     },
     {
       "date": "2022-10-02",
       "file": "data/odds/2022-10-02.json.gz",
-      "rows": 15660,
-      "size_bytes": 84143
+      "rows": 25119,
+      "size_bytes": 134999
     },
     {
       "date": "2022-10-07",
@@ -5121,14 +3885,14 @@
     {
       "date": "2022-10-08",
       "file": "data/odds/2022-10-08.json.gz",
-      "rows": 12349,
-      "size_bytes": 69287
+      "rows": 22060,
+      "size_bytes": 123239
     },
     {
       "date": "2022-10-09",
       "file": "data/odds/2022-10-09.json.gz",
-      "rows": 13232,
-      "size_bytes": 73354
+      "rows": 19287,
+      "size_bytes": 106538
     },
     {
       "date": "2022-10-14",
@@ -5139,14 +3903,14 @@
     {
       "date": "2022-10-15",
       "file": "data/odds/2022-10-15.json.gz",
-      "rows": 13329,
-      "size_bytes": 75144
+      "rows": 22899,
+      "size_bytes": 129730
     },
     {
       "date": "2022-10-16",
       "file": "data/odds/2022-10-16.json.gz",
-      "rows": 13611,
-      "size_bytes": 73200
+      "rows": 19108,
+      "size_bytes": 104956
     },
     {
       "date": "2022-10-21",
@@ -5157,14 +3921,14 @@
     {
       "date": "2022-10-22",
       "file": "data/odds/2022-10-22.json.gz",
-      "rows": 14117,
-      "size_bytes": 76779
+      "rows": 22252,
+      "size_bytes": 122733
     },
     {
       "date": "2022-10-23",
       "file": "data/odds/2022-10-23.json.gz",
-      "rows": 15380,
-      "size_bytes": 82502
+      "rows": 24408,
+      "size_bytes": 132280
     },
     {
       "date": "2022-10-28",
@@ -5175,14 +3939,14 @@
     {
       "date": "2022-10-29",
       "file": "data/odds/2022-10-29.json.gz",
-      "rows": 13619,
-      "size_bytes": 75351
+      "rows": 22185,
+      "size_bytes": 123403
     },
     {
       "date": "2022-10-30",
       "file": "data/odds/2022-10-30.json.gz",
-      "rows": 15500,
-      "size_bytes": 84352
+      "rows": 23881,
+      "size_bytes": 131801
     },
     {
       "date": "2022-11-04",
@@ -5193,14 +3957,14 @@
     {
       "date": "2022-11-05",
       "file": "data/odds/2022-11-05.json.gz",
-      "rows": 12364,
-      "size_bytes": 68651
+      "rows": 22506,
+      "size_bytes": 123832
     },
     {
       "date": "2022-11-06",
       "file": "data/odds/2022-11-06.json.gz",
-      "rows": 13813,
-      "size_bytes": 74200
+      "rows": 21466,
+      "size_bytes": 115395
     },
     {
       "date": "2022-11-11",
@@ -5211,14 +3975,14 @@
     {
       "date": "2022-11-12",
       "file": "data/odds/2022-11-12.json.gz",
-      "rows": 11516,
-      "size_bytes": 64732
+      "rows": 20082,
+      "size_bytes": 113744
     },
     {
       "date": "2022-11-13",
       "file": "data/odds/2022-11-13.json.gz",
-      "rows": 14999,
-      "size_bytes": 76977
+      "rows": 23960,
+      "size_bytes": 127975
     },
     {
       "date": "2022-11-18",
@@ -5229,14 +3993,14 @@
     {
       "date": "2022-11-19",
       "file": "data/odds/2022-11-19.json.gz",
-      "rows": 14697,
-      "size_bytes": 83287
+      "rows": 22870,
+      "size_bytes": 130831
     },
     {
       "date": "2022-11-20",
       "file": "data/odds/2022-11-20.json.gz",
-      "rows": 18458,
-      "size_bytes": 99990
+      "rows": 28672,
+      "size_bytes": 154206
     },
     {
       "date": "2022-11-25",
@@ -5247,14 +4011,14 @@
     {
       "date": "2022-11-26",
       "file": "data/odds/2022-11-26.json.gz",
-      "rows": 17061,
-      "size_bytes": 92548
+      "rows": 27584,
+      "size_bytes": 151604
     },
     {
       "date": "2022-11-27",
       "file": "data/odds/2022-11-27.json.gz",
-      "rows": 16451,
-      "size_bytes": 91253
+      "rows": 27726,
+      "size_bytes": 148090
     },
     {
       "date": "2022-12-02",
@@ -5265,14 +4029,14 @@
     {
       "date": "2022-12-03",
       "file": "data/odds/2022-12-03.json.gz",
-      "rows": 10052,
-      "size_bytes": 56335
+      "rows": 19406,
+      "size_bytes": 109645
     },
     {
       "date": "2022-12-04",
       "file": "data/odds/2022-12-04.json.gz",
-      "rows": 15804,
-      "size_bytes": 84580
+      "rows": 27206,
+      "size_bytes": 142640
     },
     {
       "date": "2022-12-09",
@@ -5283,14 +4047,14 @@
     {
       "date": "2022-12-10",
       "file": "data/odds/2022-12-10.json.gz",
-      "rows": 8782,
-      "size_bytes": 49879
+      "rows": 18517,
+      "size_bytes": 104285
     },
     {
       "date": "2022-12-11",
       "file": "data/odds/2022-12-11.json.gz",
-      "rows": 12507,
-      "size_bytes": 65539
+      "rows": 20100,
+      "size_bytes": 108176
     },
     {
       "date": "2022-12-16",
@@ -5301,14 +4065,14 @@
     {
       "date": "2022-12-17",
       "file": "data/odds/2022-12-17.json.gz",
-      "rows": 17849,
-      "size_bytes": 93761
+      "rows": 28281,
+      "size_bytes": 153064
     },
     {
       "date": "2022-12-18",
       "file": "data/odds/2022-12-18.json.gz",
-      "rows": 20432,
-      "size_bytes": 108963
+      "rows": 33193,
+      "size_bytes": 175619
     },
     {
       "date": "2022-12-23",
@@ -5319,14 +4083,14 @@
     {
       "date": "2022-12-24",
       "file": "data/odds/2022-12-24.json.gz",
-      "rows": 18280,
-      "size_bytes": 94155
+      "rows": 26594,
+      "size_bytes": 140981
     },
     {
       "date": "2022-12-25",
       "file": "data/odds/2022-12-25.json.gz",
-      "rows": 18599,
-      "size_bytes": 99861
+      "rows": 29136,
+      "size_bytes": 155483
     },
     {
       "date": "2023-01-06",
@@ -5337,20 +4101,20 @@
     {
       "date": "2023-01-07",
       "file": "data/odds/2023-01-07.json.gz",
-      "rows": 20286,
-      "size_bytes": 109286
+      "rows": 27633,
+      "size_bytes": 150653
     },
     {
       "date": "2023-01-08",
       "file": "data/odds/2023-01-08.json.gz",
-      "rows": 18889,
-      "size_bytes": 103556
+      "rows": 29857,
+      "size_bytes": 162338
     },
     {
       "date": "2023-01-13",
       "file": "data/odds/2023-01-13.json.gz",
-      "rows": 26600,
-      "size_bytes": 147624
+      "rows": 23480,
+      "size_bytes": 129753
     },
     {
       "date": "2023-01-14",
@@ -5361,8 +4125,8 @@
     {
       "date": "2023-01-15",
       "file": "data/odds/2023-01-15.json.gz",
-      "rows": 18458,
-      "size_bytes": 104044
+      "rows": 25770,
+      "size_bytes": 144757
     },
     {
       "date": "2023-01-27",
@@ -5373,14 +4137,14 @@
     {
       "date": "2023-01-28",
       "file": "data/odds/2023-01-28.json.gz",
-      "rows": 20286,
-      "size_bytes": 110371
+      "rows": 27276,
+      "size_bytes": 150369
     },
     {
       "date": "2023-01-29",
       "file": "data/odds/2023-01-29.json.gz",
-      "rows": 17380,
-      "size_bytes": 95895
+      "rows": 27560,
+      "size_bytes": 151620
     },
     {
       "date": "2023-02-03",
@@ -5391,14 +4155,14 @@
     {
       "date": "2023-02-04",
       "file": "data/odds/2023-02-04.json.gz",
-      "rows": 18993,
-      "size_bytes": 105277
+      "rows": 25693,
+      "size_bytes": 143849
     },
     {
       "date": "2023-02-05",
       "file": "data/odds/2023-02-05.json.gz",
-      "rows": 16882,
-      "size_bytes": 94861
+      "rows": 25843,
+      "size_bytes": 144714
     },
     {
       "date": "2023-02-10",
@@ -5409,14 +4173,14 @@
     {
       "date": "2023-02-11",
       "file": "data/odds/2023-02-11.json.gz",
-      "rows": 17773,
-      "size_bytes": 94439
+      "rows": 24763,
+      "size_bytes": 134229
     },
     {
       "date": "2023-02-12",
       "file": "data/odds/2023-02-12.json.gz",
-      "rows": 16949,
-      "size_bytes": 91513
+      "rows": 27055,
+      "size_bytes": 144865
     },
     {
       "date": "2023-02-17",
@@ -5427,14 +4191,14 @@
     {
       "date": "2023-02-18",
       "file": "data/odds/2023-02-18.json.gz",
-      "rows": 15514,
-      "size_bytes": 85668
+      "rows": 22504,
+      "size_bytes": 125375
     },
     {
       "date": "2023-02-19",
       "file": "data/odds/2023-02-19.json.gz",
-      "rows": 16302,
-      "size_bytes": 88695
+      "rows": 24973,
+      "size_bytes": 136938
     },
     {
       "date": "2023-02-24",
@@ -5445,14 +4209,14 @@
     {
       "date": "2023-02-25",
       "file": "data/odds/2023-02-25.json.gz",
-      "rows": 14496,
-      "size_bytes": 81820
+      "rows": 21776,
+      "size_bytes": 123675
     },
     {
       "date": "2023-02-26",
       "file": "data/odds/2023-02-26.json.gz",
-      "rows": 15739,
-      "size_bytes": 88699
+      "rows": 26707,
+      "size_bytes": 147579
     },
     {
       "date": "2023-03-03",
@@ -5463,14 +4227,14 @@
     {
       "date": "2023-03-04",
       "file": "data/odds/2023-03-04.json.gz",
-      "rows": 9175,
-      "size_bytes": 51301
+      "rows": 16455,
+      "size_bytes": 92454
     },
     {
       "date": "2023-03-05",
       "file": "data/odds/2023-03-05.json.gz",
-      "rows": 13209,
-      "size_bytes": 73391
+      "rows": 22081,
+      "size_bytes": 122806
     },
     {
       "date": "2023-03-10",
@@ -5481,32 +4245,32 @@
     {
       "date": "2023-03-11",
       "file": "data/odds/2023-03-11.json.gz",
-      "rows": 11137,
-      "size_bytes": 62276
+      "rows": 17837,
+      "size_bytes": 100696
     },
     {
       "date": "2023-03-12",
       "file": "data/odds/2023-03-12.json.gz",
-      "rows": 14132,
-      "size_bytes": 79039
+      "rows": 22803,
+      "size_bytes": 129740
     },
     {
       "date": "2023-03-17",
       "file": "data/odds/2023-03-17.json.gz",
-      "rows": 21224,
-      "size_bytes": 113243
+      "rows": 19176,
+      "size_bytes": 109302
     },
     {
       "date": "2023-03-18",
       "file": "data/odds/2023-03-18.json.gz",
-      "rows": 13597,
-      "size_bytes": 75126
+      "rows": 20357,
+      "size_bytes": 113389
     },
     {
       "date": "2023-03-19",
       "file": "data/odds/2023-03-19.json.gz",
-      "rows": 18889,
-      "size_bytes": 104263
+      "rows": 27917,
+      "size_bytes": 154469
     },
     {
       "date": "2023-03-24",
@@ -5517,14 +4281,14 @@
     {
       "date": "2023-03-25",
       "file": "data/odds/2023-03-25.json.gz",
-      "rows": 14333,
-      "size_bytes": 80450
+      "rows": 21613,
+      "size_bytes": 121169
     },
     {
       "date": "2023-03-26",
       "file": "data/odds/2023-03-26.json.gz",
-      "rows": 18458,
-      "size_bytes": 103552
+      "rows": 28207,
+      "size_bytes": 156905
     },
     {
       "date": "2023-03-31",
@@ -5535,14 +4299,14 @@
     {
       "date": "2023-04-01",
       "file": "data/odds/2023-04-01.json.gz",
-      "rows": 8857,
-      "size_bytes": 50595
+      "rows": 16137,
+      "size_bytes": 91862
     },
     {
       "date": "2023-04-02",
       "file": "data/odds/2023-04-02.json.gz",
-      "rows": 11181,
-      "size_bytes": 63706
+      "rows": 19745,
+      "size_bytes": 108380
     },
     {
       "date": "2023-04-07",
@@ -5553,32 +4317,32 @@
     {
       "date": "2023-04-08",
       "file": "data/odds/2023-04-08.json.gz",
-      "rows": 9664,
-      "size_bytes": 55134
+      "rows": 16654,
+      "size_bytes": 94698
     },
     {
       "date": "2023-04-09",
       "file": "data/odds/2023-04-09.json.gz",
-      "rows": 14080,
-      "size_bytes": 79687
+      "rows": 22610,
+      "size_bytes": 127091
     },
     {
       "date": "2023-04-14",
       "file": "data/odds/2023-04-14.json.gz",
-      "rows": 15913,
-      "size_bytes": 89297
+      "rows": 14873,
+      "size_bytes": 82850
     },
     {
       "date": "2023-04-15",
       "file": "data/odds/2023-04-15.json.gz",
-      "rows": 10692,
-      "size_bytes": 60709
+      "rows": 17972,
+      "size_bytes": 102200
     },
     {
       "date": "2023-04-16",
       "file": "data/odds/2023-04-16.json.gz",
-      "rows": 12772,
-      "size_bytes": 71469
+      "rows": 20046,
+      "size_bytes": 112221
     },
     {
       "date": "2023-04-21",
@@ -5589,14 +4353,14 @@
     {
       "date": "2023-04-22",
       "file": "data/odds/2023-04-22.json.gz",
-      "rows": 11145,
-      "size_bytes": 63113
+      "rows": 18135,
+      "size_bytes": 102557
     },
     {
       "date": "2023-04-23",
       "file": "data/odds/2023-04-23.json.gz",
-      "rows": 14133,
-      "size_bytes": 79851
+      "rows": 23882,
+      "size_bytes": 132348
     },
     {
       "date": "2023-04-28",
@@ -5607,32 +4371,32 @@
     {
       "date": "2023-04-29",
       "file": "data/odds/2023-04-29.json.gz",
-      "rows": 10021,
-      "size_bytes": 57894
+      "rows": 14931,
+      "size_bytes": 85804
     },
     {
       "date": "2023-04-30",
       "file": "data/odds/2023-04-30.json.gz",
-      "rows": 12185,
-      "size_bytes": 69474
+      "rows": 24464,
+      "size_bytes": 133702
     },
     {
       "date": "2023-05-05",
       "file": "data/odds/2023-05-05.json.gz",
-      "rows": 16041,
-      "size_bytes": 90529
+      "rows": 15001,
+      "size_bytes": 84195
     },
     {
       "date": "2023-05-06",
       "file": "data/odds/2023-05-06.json.gz",
-      "rows": 9034,
-      "size_bytes": 47749
+      "rows": 7800,
+      "size_bytes": 44100
     },
     {
       "date": "2023-05-07",
       "file": "data/odds/2023-05-07.json.gz",
-      "rows": 10734,
-      "size_bytes": 60407
+      "rows": 16308,
+      "size_bytes": 92405
     },
     {
       "date": "2023-05-12",
@@ -5643,14 +4407,14 @@
     {
       "date": "2023-05-13",
       "file": "data/odds/2023-05-13.json.gz",
-      "rows": 11145,
-      "size_bytes": 61040
+      "rows": 17095,
+      "size_bytes": 94826
     },
     {
       "date": "2023-05-14",
       "file": "data/odds/2023-05-14.json.gz",
-      "rows": 16539,
-      "size_bytes": 89298
+      "rows": 22884,
+      "size_bytes": 125177
     },
     {
       "date": "2023-05-19",
@@ -5661,14 +4425,14 @@
     {
       "date": "2023-05-20",
       "file": "data/odds/2023-05-20.json.gz",
-      "rows": 12609,
-      "size_bytes": 70261
+      "rows": 19369,
+      "size_bytes": 108573
     },
     {
       "date": "2023-05-21",
       "file": "data/odds/2023-05-21.json.gz",
-      "rows": 14296,
-      "size_bytes": 80245
+      "rows": 20567,
+      "size_bytes": 115750
     },
     {
       "date": "2023-05-26",
@@ -5679,32 +4443,32 @@
     {
       "date": "2023-05-27",
       "file": "data/odds/2023-05-27.json.gz",
-      "rows": 12899,
-      "size_bytes": 71708
+      "rows": 19369,
+      "size_bytes": 108427
     },
     {
       "date": "2023-05-28",
       "file": "data/odds/2023-05-28.json.gz",
-      "rows": 13939,
-      "size_bytes": 77722
+      "rows": 21964,
+      "size_bytes": 121735
     },
     {
       "date": "2023-06-02",
       "file": "data/odds/2023-06-02.json.gz",
-      "rows": 16908,
-      "size_bytes": 94991
+      "rows": 15868,
+      "size_bytes": 89152
     },
     {
       "date": "2023-06-03",
       "file": "data/odds/2023-06-03.json.gz",
-      "rows": 11962,
-      "size_bytes": 67682
+      "rows": 18432,
+      "size_bytes": 104568
     },
     {
       "date": "2023-06-04",
       "file": "data/odds/2023-06-04.json.gz",
-      "rows": 10371,
-      "size_bytes": 59016
+      "rows": 22538,
+      "size_bytes": 123451
     },
     {
       "date": "2023-06-09",
@@ -5715,14 +4479,14 @@
     {
       "date": "2023-06-10",
       "file": "data/odds/2023-06-10.json.gz",
-      "rows": 10855,
-      "size_bytes": 62151
+      "rows": 17265,
+      "size_bytes": 98561
     },
     {
       "date": "2023-06-11",
       "file": "data/odds/2023-06-11.json.gz",
-      "rows": 14707,
-      "size_bytes": 78767
+      "rows": 24129,
+      "size_bytes": 131609
     },
     {
       "date": "2023-06-16",
@@ -5733,14 +4497,14 @@
     {
       "date": "2023-06-17",
       "file": "data/odds/2023-06-17.json.gz",
-      "rows": 12319,
-      "size_bytes": 68927
+      "rows": 18559,
+      "size_bytes": 104473
     },
     {
       "date": "2023-06-18",
       "file": "data/odds/2023-06-18.json.gz",
-      "rows": 14327,
-      "size_bytes": 78436
+      "rows": 21995,
+      "size_bytes": 122376
     },
     {
       "date": "2023-06-23",
@@ -5751,14 +4515,14 @@
     {
       "date": "2023-06-24",
       "file": "data/odds/2023-06-24.json.gz",
-      "rows": 10982,
-      "size_bytes": 60726
+      "rows": 17742,
+      "size_bytes": 98857
     },
     {
       "date": "2023-06-25",
       "file": "data/odds/2023-06-25.json.gz",
-      "rows": 12966,
-      "size_bytes": 74017
+      "rows": 23217,
+      "size_bytes": 128047
     },
     {
       "date": "2023-06-30",
@@ -5769,14 +4533,14 @@
     {
       "date": "2023-07-01",
       "file": "data/odds/2023-07-01.json.gz",
-      "rows": 9918,
-      "size_bytes": 56694
+      "rows": 16618,
+      "size_bytes": 94347
     },
     {
       "date": "2023-07-02",
       "file": "data/odds/2023-07-02.json.gz",
-      "rows": 8914,
-      "size_bytes": 51275
+      "rows": 16745,
+      "size_bytes": 94440
     },
     {
       "date": "2023-07-07",
@@ -5787,14 +4551,14 @@
     {
       "date": "2023-07-08",
       "file": "data/odds/2023-07-08.json.gz",
-      "rows": 10922,
-      "size_bytes": 61306
+      "rows": 17600,
+      "size_bytes": 99646
     },
     {
       "date": "2023-07-09",
       "file": "data/odds/2023-07-09.json.gz",
-      "rows": 8267,
-      "size_bytes": 46952
+      "rows": 20434,
+      "size_bytes": 111669
     },
     {
       "date": "2023-07-14",
@@ -5805,14 +4569,14 @@
     {
       "date": "2023-07-15",
       "file": "data/odds/2023-07-15.json.gz",
-      "rows": 13159,
-      "size_bytes": 73032
+      "rows": 20439,
+      "size_bytes": 114799
     },
     {
       "date": "2023-07-16",
       "file": "data/odds/2023-07-16.json.gz",
-      "rows": 11375,
-      "size_bytes": 63037
+      "rows": 19563,
+      "size_bytes": 109486
     },
     {
       "date": "2023-07-21",
@@ -5823,14 +4587,14 @@
     {
       "date": "2023-07-22",
       "file": "data/odds/2023-07-22.json.gz",
-      "rows": 15934,
-      "size_bytes": 85622
+      "rows": 22924,
+      "size_bytes": 125431
     },
     {
       "date": "2023-07-23",
       "file": "data/odds/2023-07-23.json.gz",
-      "rows": 11538,
-      "size_bytes": 65627
+      "rows": 16908,
+      "size_bytes": 96530
     },
     {
       "date": "2023-07-28",
@@ -5841,8 +4605,14 @@
     {
       "date": "2023-07-29",
       "file": "data/odds/2023-07-29.json.gz",
-      "rows": 10172,
-      "size_bytes": 56320
+      "rows": 7280,
+      "size_bytes": 41737
+    },
+    {
+      "date": "2023-07-30",
+      "file": "data/odds/2023-07-30.json.gz",
+      "rows": 19951,
+      "size_bytes": 110904
     },
     {
       "date": "2023-08-05",
@@ -5865,14 +4635,14 @@
     {
       "date": "2023-08-12",
       "file": "data/odds/2023-08-12.json.gz",
-      "rows": 11315,
-      "size_bytes": 62025
+      "rows": 18305,
+      "size_bytes": 101472
     },
     {
       "date": "2023-08-13",
       "file": "data/odds/2023-08-13.json.gz",
-      "rows": 10371,
-      "size_bytes": 59567
+      "rows": 19436,
+      "size_bytes": 109714
     },
     {
       "date": "2023-08-18",
@@ -5883,14 +4653,14 @@
     {
       "date": "2023-08-19",
       "file": "data/odds/2023-08-19.json.gz",
-      "rows": 12899,
-      "size_bytes": 71835
+      "rows": 19599,
+      "size_bytes": 110244
     },
     {
       "date": "2023-08-20",
       "file": "data/odds/2023-08-20.json.gz",
-      "rows": 11895,
-      "size_bytes": 65522
+      "rows": 21317,
+      "size_bytes": 119028
     },
     {
       "date": "2023-08-25",
@@ -5901,14 +4671,14 @@
     {
       "date": "2023-08-26",
       "file": "data/odds/2023-08-26.json.gz",
-      "rows": 13828,
-      "size_bytes": 75053
+      "rows": 20298,
+      "size_bytes": 111723
     },
     {
       "date": "2023-08-27",
       "file": "data/odds/2023-08-27.json.gz",
-      "rows": 13835,
-      "size_bytes": 74752
+      "rows": 23762,
+      "size_bytes": 129073
     },
     {
       "date": "2023-09-01",
@@ -5919,14 +4689,14 @@
     {
       "date": "2023-09-02",
       "file": "data/odds/2023-09-02.json.gz",
-      "rows": 10081,
-      "size_bytes": 54831
+      "rows": 16781,
+      "size_bytes": 93016
     },
     {
       "date": "2023-09-03",
       "file": "data/odds/2023-09-03.json.gz",
-      "rows": 10505,
-      "size_bytes": 60091
+      "rows": 19392,
+      "size_bytes": 110308
     },
     {
       "date": "2023-09-08",
@@ -5937,14 +4707,14 @@
     {
       "date": "2023-09-09",
       "file": "data/odds/2023-09-09.json.gz",
-      "rows": 13706,
-      "size_bytes": 75020
+      "rows": 20116,
+      "size_bytes": 111407
     },
     {
       "date": "2023-09-10",
       "file": "data/odds/2023-09-10.json.gz",
-      "rows": 15319,
-      "size_bytes": 77122
+      "rows": 21530,
+      "size_bytes": 111601
     },
     {
       "date": "2023-09-15",
@@ -5955,14 +4725,14 @@
     {
       "date": "2023-09-16",
       "file": "data/odds/2023-09-16.json.gz",
-      "rows": 9688,
-      "size_bytes": 54256
+      "rows": 16448,
+      "size_bytes": 92361
     },
     {
       "date": "2023-09-17",
       "file": "data/odds/2023-09-17.json.gz",
-      "rows": 14428,
-      "size_bytes": 78098
+      "rows": 20869,
+      "size_bytes": 114635
     },
     {
       "date": "2023-09-22",
@@ -5973,14 +4743,14 @@
     {
       "date": "2023-09-23",
       "file": "data/odds/2023-09-23.json.gz",
-      "rows": 15544,
-      "size_bytes": 85087
+      "rows": 20744,
+      "size_bytes": 114857
     },
     {
       "date": "2023-09-24",
       "file": "data/odds/2023-09-24.json.gz",
-      "rows": 15240,
-      "size_bytes": 81400
+      "rows": 23607,
+      "size_bytes": 127844
     },
     {
       "date": "2023-10-06",
@@ -5991,14 +4761,14 @@
     {
       "date": "2023-10-07",
       "file": "data/odds/2023-10-07.json.gz",
-      "rows": 11806,
-      "size_bytes": 64188
+      "rows": 19086,
+      "size_bytes": 105449
     },
     {
       "date": "2023-10-08",
       "file": "data/odds/2023-10-08.json.gz",
-      "rows": 12022,
-      "size_bytes": 67109
+      "rows": 20998,
+      "size_bytes": 116292
     },
     {
       "date": "2023-10-13",
@@ -6009,14 +4779,14 @@
     {
       "date": "2023-10-14",
       "file": "data/odds/2023-10-14.json.gz",
-      "rows": 12075,
-      "size_bytes": 67625
+      "rows": 17275,
+      "size_bytes": 97129
     },
     {
       "date": "2023-10-15",
       "file": "data/odds/2023-10-15.json.gz",
-      "rows": 12453,
-      "size_bytes": 70117
+      "rows": 17660,
+      "size_bytes": 100024
     },
     {
       "date": "2023-10-20",
@@ -6027,14 +4797,14 @@
     {
       "date": "2023-10-21",
       "file": "data/odds/2023-10-21.json.gz",
-      "rows": 13790,
-      "size_bytes": 75266
+      "rows": 20030,
+      "size_bytes": 111021
     },
     {
       "date": "2023-10-22",
       "file": "data/odds/2023-10-22.json.gz",
-      "rows": 14080,
-      "size_bytes": 78777
+      "rows": 22536,
+      "size_bytes": 124615
     },
     {
       "date": "2023-10-27",
@@ -6045,14 +4815,14 @@
     {
       "date": "2023-10-28",
       "file": "data/odds/2023-10-28.json.gz",
-      "rows": 14564,
-      "size_bytes": 79634
+      "rows": 20804,
+      "size_bytes": 115016
     },
     {
       "date": "2023-10-29",
       "file": "data/odds/2023-10-29.json.gz",
-      "rows": 14490,
-      "size_bytes": 81375
+      "rows": 24246,
+      "size_bytes": 132495
     },
     {
       "date": "2023-11-03",
@@ -6063,14 +4833,14 @@
     {
       "date": "2023-11-04",
       "file": "data/odds/2023-11-04.json.gz",
-      "rows": 10244,
-      "size_bytes": 58265
+      "rows": 15904,
+      "size_bytes": 90722
     },
     {
       "date": "2023-11-05",
       "file": "data/odds/2023-11-05.json.gz",
-      "rows": 14592,
-      "size_bytes": 81938
+      "rows": 21740,
+      "size_bytes": 121218
     },
     {
       "date": "2023-11-10",
@@ -6081,14 +4851,14 @@
     {
       "date": "2023-11-11",
       "file": "data/odds/2023-11-11.json.gz",
-      "rows": 10311,
-      "size_bytes": 58473
+      "rows": 16031,
+      "size_bytes": 91380
     },
     {
       "date": "2023-11-12",
       "file": "data/odds/2023-11-12.json.gz",
-      "rows": 13649,
-      "size_bytes": 75799
+      "rows": 24709,
+      "size_bytes": 131933
     },
     {
       "date": "2023-11-17",
@@ -6099,14 +4869,14 @@
     {
       "date": "2023-11-18",
       "file": "data/odds/2023-11-18.json.gz",
-      "rows": 15515,
-      "size_bytes": 82971
+      "rows": 21465,
+      "size_bytes": 116773
     },
     {
       "date": "2023-11-19",
       "file": "data/odds/2023-11-19.json.gz",
-      "rows": 17688,
-      "size_bytes": 90538
+      "rows": 23705,
+      "size_bytes": 124510
     },
     {
       "date": "2023-11-24",
@@ -6117,14 +4887,14 @@
     {
       "date": "2023-11-25",
       "file": "data/odds/2023-11-25.json.gz",
-      "rows": 14437,
-      "size_bytes": 79194
+      "rows": 20677,
+      "size_bytes": 114741
     },
     {
       "date": "2023-11-26",
       "file": "data/odds/2023-11-26.json.gz",
-      "rows": 16229,
-      "size_bytes": 87164
+      "rows": 23631,
+      "size_bytes": 126439
     },
     {
       "date": "2023-12-01",
@@ -6135,14 +4905,14 @@
     {
       "date": "2023-12-02",
       "file": "data/odds/2023-12-02.json.gz",
-      "rows": 14370,
-      "size_bytes": 78802
+      "rows": 20610,
+      "size_bytes": 114740
     },
     {
       "date": "2023-12-03",
       "file": "data/odds/2023-12-03.json.gz",
-      "rows": 15103,
-      "size_bytes": 83779
+      "rows": 22481,
+      "size_bytes": 124520
     },
     {
       "date": "2023-12-08",
@@ -6153,32 +4923,32 @@
     {
       "date": "2023-12-09",
       "file": "data/odds/2023-12-09.json.gz",
-      "rows": 9434,
-      "size_bytes": 53346
+      "rows": 15384,
+      "size_bytes": 87429
     },
     {
       "date": "2023-12-10",
       "file": "data/odds/2023-12-10.json.gz",
-      "rows": 10728,
-      "size_bytes": 59678
+      "rows": 22017,
+      "size_bytes": 114621
     },
     {
       "date": "2023-12-15",
       "file": "data/odds/2023-12-15.json.gz",
-      "rows": 20358,
-      "size_bytes": 111221
+      "rows": 18278,
+      "size_bytes": 99151
     },
     {
       "date": "2023-12-16",
       "file": "data/odds/2023-12-16.json.gz",
-      "rows": 14942,
-      "size_bytes": 79870
+      "rows": 21182,
+      "size_bytes": 115502
     },
     {
       "date": "2023-12-17",
       "file": "data/odds/2023-12-17.json.gz",
-      "rows": 16617,
-      "size_bytes": 85959
+      "rows": 24642,
+      "size_bytes": 131182
     },
     {
       "date": "2023-12-22",
@@ -6189,14 +4959,14 @@
     {
       "date": "2023-12-23",
       "file": "data/odds/2023-12-23.json.gz",
-      "rows": 7481,
-      "size_bytes": 41539
+      "rows": 16841,
+      "size_bytes": 94723
     },
     {
       "date": "2023-12-24",
       "file": "data/odds/2023-12-24.json.gz",
-      "rows": 8492,
-      "size_bytes": 48059
+      "rows": 20744,
+      "size_bytes": 117114
     },
     {
       "date": "2023-12-29",
@@ -6207,14 +4977,14 @@
     {
       "date": "2023-12-30",
       "file": "data/odds/2023-12-30.json.gz",
-      "rows": 13939,
-      "size_bytes": 77958
+      "rows": 19889,
+      "size_bytes": 111779
     },
     {
       "date": "2023-12-31",
       "file": "data/odds/2023-12-31.json.gz",
-      "rows": 13136,
-      "size_bytes": 72307
+      "rows": 21161,
+      "size_bytes": 116954
     },
     {
       "date": "2024-01-05",
@@ -6225,14 +4995,14 @@
     {
       "date": "2024-01-06",
       "file": "data/odds/2024-01-06.json.gz",
-      "rows": 11099,
-      "size_bytes": 61591
+      "rows": 17049,
+      "size_bytes": 95589
     },
     {
       "date": "2024-01-07",
       "file": "data/odds/2024-01-07.json.gz",
-      "rows": 10311,
-      "size_bytes": 58181
+      "rows": 18336,
+      "size_bytes": 102331
     },
     {
       "date": "2024-01-12",
@@ -6243,14 +5013,14 @@
     {
       "date": "2024-01-13",
       "file": "data/odds/2024-01-13.json.gz",
-      "rows": 13270,
-      "size_bytes": 72575
+      "rows": 19510,
+      "size_bytes": 108429
     },
     {
       "date": "2024-01-14",
       "file": "data/odds/2024-01-14.json.gz",
-      "rows": 9458,
-      "size_bytes": 53465
+      "rows": 18003,
+      "size_bytes": 100513
     },
     {
       "date": "2024-01-19",
@@ -6261,14 +5031,14 @@
     {
       "date": "2024-01-20",
       "file": "data/odds/2024-01-20.json.gz",
-      "rows": 14370,
-      "size_bytes": 79444
+      "rows": 19800,
+      "size_bytes": 110192
     },
     {
       "date": "2024-01-21",
       "file": "data/odds/2024-01-21.json.gz",
-      "rows": 12125,
-      "size_bytes": 67226
+      "rows": 20507,
+      "size_bytes": 114048
     },
     {
       "date": "2024-01-26",
@@ -6279,14 +5049,14 @@
     {
       "date": "2024-01-27",
       "file": "data/odds/2024-01-27.json.gz",
-      "rows": 14727,
-      "size_bytes": 81929
+      "rows": 20967,
+      "size_bytes": 117561
     },
     {
       "date": "2024-01-28",
       "file": "data/odds/2024-01-28.json.gz",
-      "rows": 13939,
-      "size_bytes": 78997
+      "rows": 21964,
+      "size_bytes": 123434
     },
     {
       "date": "2024-02-02",
@@ -6297,14 +5067,14 @@
     {
       "date": "2024-02-03",
       "file": "data/odds/2024-02-03.json.gz",
-      "rows": 18242,
-      "size_bytes": 100100
+      "rows": 24192,
+      "size_bytes": 134221
     },
     {
       "date": "2024-02-04",
       "file": "data/odds/2024-02-04.json.gz",
-      "rows": 17811,
-      "size_bytes": 95407
+      "rows": 28348,
+      "size_bytes": 152801
     },
     {
       "date": "2024-02-16",
@@ -6315,14 +5085,14 @@
     {
       "date": "2024-02-17",
       "file": "data/odds/2024-02-17.json.gz",
-      "rows": 15931,
-      "size_bytes": 86839
+      "rows": 22171,
+      "size_bytes": 121978
     },
     {
       "date": "2024-02-18",
       "file": "data/odds/2024-02-18.json.gz",
-      "rows": 21493,
-      "size_bytes": 111403
+      "rows": 31599,
+      "size_bytes": 164817
     },
     {
       "date": "2024-02-23",
@@ -6333,14 +5103,14 @@
     {
       "date": "2024-02-24",
       "file": "data/odds/2024-02-24.json.gz",
-      "rows": 20108,
-      "size_bytes": 104555
+      "rows": 26348,
+      "size_bytes": 140535
     },
     {
       "date": "2024-02-25",
       "file": "data/odds/2024-02-25.json.gz",
-      "rows": 15730,
-      "size_bytes": 85119
+      "rows": 25620,
+      "size_bytes": 138465
     },
     {
       "date": "2024-03-01",
@@ -6351,14 +5121,14 @@
     {
       "date": "2024-03-02",
       "file": "data/odds/2024-03-02.json.gz",
-      "rows": 12645,
-      "size_bytes": 71550
+      "rows": 18595,
+      "size_bytes": 105704
     },
     {
       "date": "2024-03-03",
       "file": "data/odds/2024-03-03.json.gz",
-      "rows": 13939,
-      "size_bytes": 76712
+      "rows": 21317,
+      "size_bytes": 118000
     },
     {
       "date": "2024-03-08",
@@ -6369,14 +5139,14 @@
     {
       "date": "2024-03-09",
       "file": "data/odds/2024-03-09.json.gz",
-      "rows": 12609,
-      "size_bytes": 70904
+      "rows": 18269,
+      "size_bytes": 103201
     },
     {
       "date": "2024-03-10",
       "file": "data/odds/2024-03-10.json.gz",
-      "rows": 13359,
-      "size_bytes": 74740
+      "rows": 25008,
+      "size_bytes": 135635
     },
     {
       "date": "2024-03-15",
@@ -6387,14 +5157,14 @@
     {
       "date": "2024-03-16",
       "file": "data/odds/2024-03-16.json.gz",
-      "rows": 14073,
-      "size_bytes": 79051
+      "rows": 20313,
+      "size_bytes": 114850
     },
     {
       "date": "2024-03-17",
       "file": "data/odds/2024-03-17.json.gz",
-      "rows": 15724,
-      "size_bytes": 83684
+      "rows": 24076,
+      "size_bytes": 130347
     },
     {
       "date": "2024-03-22",
@@ -6405,14 +5175,14 @@
     {
       "date": "2024-03-23",
       "file": "data/odds/2024-03-23.json.gz",
-      "rows": 13649,
-      "size_bytes": 76642
+      "rows": 19599,
+      "size_bytes": 110880
     },
     {
       "date": "2024-03-24",
       "file": "data/odds/2024-03-24.json.gz",
-      "rows": 13002,
-      "size_bytes": 72169
+      "rows": 22892,
+      "size_bytes": 128023
     },
     {
       "date": "2024-03-29",
@@ -6423,14 +5193,14 @@
     {
       "date": "2024-03-30",
       "file": "data/odds/2024-03-30.json.gz",
-      "rows": 13649,
-      "size_bytes": 75726
+      "rows": 19889,
+      "size_bytes": 111435
     },
     {
       "date": "2024-03-31",
       "file": "data/odds/2024-03-31.json.gz",
-      "rows": 12415,
-      "size_bytes": 69316
+      "rows": 24694,
+      "size_bytes": 130062
     },
     {
       "date": "2024-04-05",
@@ -6441,14 +5211,14 @@
     {
       "date": "2024-04-06",
       "file": "data/odds/2024-04-06.json.gz",
-      "rows": 11021,
-      "size_bytes": 62901
+      "rows": 16741,
+      "size_bytes": 95796
     },
     {
       "date": "2024-04-07",
       "file": "data/odds/2024-04-07.json.gz",
-      "rows": 11071,
-      "size_bytes": 63297
+      "rows": 22120,
+      "size_bytes": 122225
     },
     {
       "date": "2024-04-12",
@@ -6459,14 +5229,14 @@
     {
       "date": "2024-04-13",
       "file": "data/odds/2024-04-13.json.gz",
-      "rows": 9434,
-      "size_bytes": 54009
+      "rows": 15094,
+      "size_bytes": 86571
     },
     {
       "date": "2024-04-14",
       "file": "data/odds/2024-04-14.json.gz",
-      "rows": 15649,
-      "size_bytes": 80990
+      "rows": 24751,
+      "size_bytes": 130200
     },
     {
       "date": "2024-04-19",
@@ -6477,14 +5247,14 @@
     {
       "date": "2024-04-20",
       "file": "data/odds/2024-04-20.json.gz",
-      "rows": 11605,
-      "size_bytes": 66223
+      "rows": 17325,
+      "size_bytes": 98577
     },
     {
       "date": "2024-04-21",
       "file": "data/odds/2024-04-21.json.gz",
-      "rows": 13843,
-      "size_bytes": 73244
+      "rows": 24023,
+      "size_bytes": 129970
     },
     {
       "date": "2024-04-26",
@@ -6495,14 +5265,14 @@
     {
       "date": "2024-04-27",
       "file": "data/odds/2024-04-27.json.gz",
-      "rows": 12868,
-      "size_bytes": 73154
+      "rows": 19108,
+      "size_bytes": 109050
     },
     {
       "date": "2024-04-28",
       "file": "data/odds/2024-04-28.json.gz",
-      "rows": 12779,
-      "size_bytes": 70962
+      "rows": 22238,
+      "size_bytes": 122460
     },
     {
       "date": "2024-05-03",
@@ -6513,14 +5283,14 @@
     {
       "date": "2024-05-04",
       "file": "data/odds/2024-05-04.json.gz",
-      "rows": 9317,
-      "size_bytes": 52097
+      "rows": 15557,
+      "size_bytes": 88005
     },
     {
       "date": "2024-05-05",
       "file": "data/odds/2024-05-05.json.gz",
-      "rows": 10275,
-      "size_bytes": 57442
+      "rows": 22797,
+      "size_bytes": 121197
     },
     {
       "date": "2024-05-10",
@@ -6531,14 +5301,14 @@
     {
       "date": "2024-05-11",
       "file": "data/odds/2024-05-11.json.gz",
-      "rows": 11835,
-      "size_bytes": 66403
+      "rows": 17265,
+      "size_bytes": 97718
     },
     {
       "date": "2024-05-12",
       "file": "data/odds/2024-05-12.json.gz",
-      "rows": 12966,
-      "size_bytes": 70078
+      "rows": 20581,
+      "size_bytes": 114358
     },
     {
       "date": "2024-05-17",
@@ -6549,14 +5319,14 @@
     {
       "date": "2024-05-18",
       "file": "data/odds/2024-05-18.json.gz",
-      "rows": 11605,
-      "size_bytes": 65107
+      "rows": 17265,
+      "size_bytes": 97618
     },
     {
       "date": "2024-05-19",
       "file": "data/odds/2024-05-19.json.gz",
-      "rows": 16830,
-      "size_bytes": 84171
+      "rows": 24943,
+      "size_bytes": 129404
     },
     {
       "date": "2024-05-24",
@@ -6567,14 +5337,14 @@
     {
       "date": "2024-05-25",
       "file": "data/odds/2024-05-25.json.gz",
-      "rows": 12125,
-      "size_bytes": 68986
+      "rows": 18075,
+      "size_bytes": 103031
     },
     {
       "date": "2024-05-26",
       "file": "data/odds/2024-05-26.json.gz",
-      "rows": 8684,
-      "size_bytes": 49733
+      "rows": 21373,
+      "size_bytes": 115641
     },
     {
       "date": "2024-05-31",
@@ -6585,14 +5355,14 @@
     {
       "date": "2024-06-01",
       "file": "data/odds/2024-06-01.json.gz",
-      "rows": 9801,
-      "size_bytes": 55534
+      "rows": 16041,
+      "size_bytes": 91264
     },
     {
       "date": "2024-06-02",
       "file": "data/odds/2024-06-02.json.gz",
-      "rows": 8847,
-      "size_bytes": 50158
+      "rows": 19019,
+      "size_bytes": 105290
     },
     {
       "date": "2024-06-07",
@@ -6603,14 +5373,14 @@
     {
       "date": "2024-06-08",
       "file": "data/odds/2024-06-08.json.gz",
-      "rows": 9954,
-      "size_bytes": 56870
+      "rows": 16194,
+      "size_bytes": 92939
     },
     {
       "date": "2024-06-09",
       "file": "data/odds/2024-06-09.json.gz",
-      "rows": 9688,
-      "size_bytes": 54925
+      "rows": 16582,
+      "size_bytes": 94492
     },
     {
       "date": "2024-06-14",
@@ -6621,14 +5391,14 @@
     {
       "date": "2024-06-15",
       "file": "data/odds/2024-06-15.json.gz",
-      "rows": 10929,
-      "size_bytes": 61124
+      "rows": 16879,
+      "size_bytes": 95220
     },
     {
       "date": "2024-06-16",
       "file": "data/odds/2024-06-16.json.gz",
-      "rows": 12319,
-      "size_bytes": 67322
+      "rows": 17713,
+      "size_bytes": 98501
     },
     {
       "date": "2024-06-21",
@@ -6639,14 +5409,14 @@
     {
       "date": "2024-06-22",
       "file": "data/odds/2024-06-22.json.gz",
-      "rows": 11768,
-      "size_bytes": 66850
+      "rows": 18008,
+      "size_bytes": 102872
     },
     {
       "date": "2024-06-23",
       "file": "data/odds/2024-06-23.json.gz",
-      "rows": 12542,
-      "size_bytes": 70833
+      "rows": 18559,
+      "size_bytes": 105101
     },
     {
       "date": "2024-06-28",
@@ -6657,14 +5427,14 @@
     {
       "date": "2024-06-29",
       "file": "data/odds/2024-06-29.json.gz",
-      "rows": 9887,
-      "size_bytes": 56915
+      "rows": 16127,
+      "size_bytes": 92684
     },
     {
       "date": "2024-06-30",
       "file": "data/odds/2024-06-30.json.gz",
-      "rows": 7184,
-      "size_bytes": 41250
+      "rows": 20264,
+      "size_bytes": 109876
     },
     {
       "date": "2024-07-05",
@@ -6675,14 +5445,14 @@
     {
       "date": "2024-07-06",
       "file": "data/odds/2024-07-06.json.gz",
-      "rows": 10385,
-      "size_bytes": 58590
+      "rows": 16335,
+      "size_bytes": 92681
     },
     {
       "date": "2024-07-07",
       "file": "data/odds/2024-07-07.json.gz",
-      "rows": 10105,
-      "size_bytes": 56723
+      "rows": 20373,
+      "size_bytes": 115768
     },
     {
       "date": "2024-07-12",
@@ -6693,14 +5463,14 @@
     {
       "date": "2024-07-13",
       "file": "data/odds/2024-07-13.json.gz",
-      "rows": 9784,
-      "size_bytes": 56226
+      "rows": 14694,
+      "size_bytes": 84016
     },
     {
       "date": "2024-07-14",
       "file": "data/odds/2024-07-14.json.gz",
-      "rows": 9168,
-      "size_bytes": 52219
+      "rows": 18463,
+      "size_bytes": 105874
     },
     {
       "date": "2024-07-19",
@@ -6711,14 +5481,14 @@
     {
       "date": "2024-07-20",
       "file": "data/odds/2024-07-20.json.gz",
-      "rows": 10661,
-      "size_bytes": 60506
+      "rows": 16321,
+      "size_bytes": 93041
     },
     {
       "date": "2024-07-21",
       "file": "data/odds/2024-07-21.json.gz",
-      "rows": 11665,
-      "size_bytes": 66889
+      "rows": 19043,
+      "size_bytes": 108752
     },
     {
       "date": "2024-07-26",
@@ -6729,8 +5499,8 @@
     {
       "date": "2024-07-27",
       "file": "data/odds/2024-07-27.json.gz",
-      "rows": 10565,
-      "size_bytes": 59695
+      "rows": 16515,
+      "size_bytes": 94211
     },
     {
       "date": "2024-07-28",
@@ -6747,8 +5517,8 @@
     {
       "date": "2024-08-03",
       "file": "data/odds/2024-08-03.json.gz",
-      "rows": 15655,
-      "size_bytes": 88409
+      "rows": 10275,
+      "size_bytes": 57268
     },
     {
       "date": "2024-08-04",
@@ -6765,8 +5535,14 @@
     {
       "date": "2024-08-10",
       "file": "data/odds/2024-08-10.json.gz",
-      "rows": 5787,
-      "size_bytes": 33449
+      "rows": 6240,
+      "size_bytes": 35787
+    },
+    {
+      "date": "2024-08-11",
+      "file": "data/odds/2024-08-11.json.gz",
+      "rows": 11114,
+      "size_bytes": 63936
     },
     {
       "date": "2024-08-16",
@@ -6777,14 +5553,14 @@
     {
       "date": "2024-08-17",
       "file": "data/odds/2024-08-17.json.gz",
-      "rows": 12899,
-      "size_bytes": 71881
+      "rows": 18849,
+      "size_bytes": 105916
     },
     {
       "date": "2024-08-18",
       "file": "data/odds/2024-08-18.json.gz",
-      "rows": 13613,
-      "size_bytes": 75848
+      "rows": 18463,
+      "size_bytes": 103706
     },
     {
       "date": "2024-08-23",
@@ -6795,14 +5571,14 @@
     {
       "date": "2024-08-24",
       "file": "data/odds/2024-08-24.json.gz",
-      "rows": 12772,
-      "size_bytes": 73082
+      "rows": 18202,
+      "size_bytes": 104252
     },
     {
       "date": "2024-08-25",
       "file": "data/odds/2024-08-25.json.gz",
-      "rows": 14146,
-      "size_bytes": 79693
+      "rows": 18603,
+      "size_bytes": 104985
     },
     {
       "date": "2024-08-30",
@@ -6813,14 +5589,14 @@
     {
       "date": "2024-08-31",
       "file": "data/odds/2024-08-31.json.gz",
-      "rows": 13225,
-      "size_bytes": 75400
+      "rows": 19465,
+      "size_bytes": 110869
     },
     {
       "date": "2024-09-01",
       "file": "data/odds/2024-09-01.json.gz",
-      "rows": 11085,
-      "size_bytes": 63879
+      "rows": 19630,
+      "size_bytes": 113059
     },
     {
       "date": "2024-09-06",
@@ -6831,14 +5607,14 @@
     {
       "date": "2024-09-07",
       "file": "data/odds/2024-09-07.json.gz",
-      "rows": 18804,
-      "size_bytes": 100400
+      "rows": 25044,
+      "size_bytes": 136119
     },
     {
       "date": "2024-09-08",
       "file": "data/odds/2024-09-08.json.gz",
-      "rows": 12216,
-      "size_bytes": 62953
+      "rows": 20634,
+      "size_bytes": 110622
     },
     {
       "date": "2024-09-13",
@@ -6849,14 +5625,14 @@
     {
       "date": "2024-09-14",
       "file": "data/odds/2024-09-14.json.gz",
-      "rows": 14511,
-      "size_bytes": 80656
+      "rows": 20751,
+      "size_bytes": 116514
     },
     {
       "date": "2024-09-15",
       "file": "data/odds/2024-09-15.json.gz",
-      "rows": 12542,
-      "size_bytes": 70785
+      "rows": 21964,
+      "size_bytes": 124498
     },
     {
       "date": "2024-09-27",
@@ -6867,14 +5643,14 @@
     {
       "date": "2024-09-28",
       "file": "data/odds/2024-09-28.json.gz",
-      "rows": 15872,
-      "size_bytes": 86771
+      "rows": 21822,
+      "size_bytes": 121101
     },
     {
       "date": "2024-09-29",
       "file": "data/odds/2024-09-29.json.gz",
-      "rows": 15750,
-      "size_bytes": 86773
+      "rows": 22519,
+      "size_bytes": 124869
     },
     {
       "date": "2024-10-04",
@@ -6885,14 +5661,14 @@
     {
       "date": "2024-10-05",
       "file": "data/odds/2024-10-05.json.gz",
-      "rows": 13002,
-      "size_bytes": 74301
+      "rows": 18662,
+      "size_bytes": 106726
     },
     {
       "date": "2024-10-06",
       "file": "data/odds/2024-10-06.json.gz",
-      "rows": 13062,
-      "size_bytes": 74949
+      "rows": 19043,
+      "size_bytes": 108857
     },
     {
       "date": "2024-10-11",
@@ -6903,14 +5679,14 @@
     {
       "date": "2024-10-12",
       "file": "data/odds/2024-10-12.json.gz",
-      "rows": 14006,
-      "size_bytes": 77469
+      "rows": 19666,
+      "size_bytes": 109964
     },
     {
       "date": "2024-10-13",
       "file": "data/odds/2024-10-13.json.gz",
-      "rows": 14794,
-      "size_bytes": 76596
+      "rows": 21882,
+      "size_bytes": 116870
     },
     {
       "date": "2024-10-18",
@@ -6921,14 +5697,14 @@
     {
       "date": "2024-10-19",
       "file": "data/odds/2024-10-19.json.gz",
-      "rows": 12125,
-      "size_bytes": 68389
+      "rows": 18075,
+      "size_bytes": 102471
     },
     {
       "date": "2024-10-20",
       "file": "data/odds/2024-10-20.json.gz",
-      "rows": 10045,
-      "size_bytes": 57549
+      "rows": 17719,
+      "size_bytes": 98818
     },
     {
       "date": "2024-10-25",
@@ -6939,14 +5715,14 @@
     {
       "date": "2024-10-26",
       "file": "data/odds/2024-10-26.json.gz",
-      "rows": 13790,
-      "size_bytes": 76282
+      "rows": 18990,
+      "size_bytes": 106112
     },
     {
       "date": "2024-10-27",
       "file": "data/odds/2024-10-27.json.gz",
-      "rows": 12415,
-      "size_bytes": 69822
+      "rows": 21644,
+      "size_bytes": 121194
     },
     {
       "date": "2024-11-01",
@@ -6957,14 +5733,14 @@
     {
       "date": "2024-11-02",
       "file": "data/odds/2024-11-02.json.gz",
-      "rows": 11181,
-      "size_bytes": 62535
+      "rows": 16901,
+      "size_bytes": 94903
     },
     {
       "date": "2024-11-03",
       "file": "data/odds/2024-11-03.json.gz",
-      "rows": 10474,
-      "size_bytes": 60393
+      "rows": 20223,
+      "size_bytes": 114015
     },
     {
       "date": "2024-11-08",
@@ -6975,14 +5751,14 @@
     {
       "date": "2024-11-09",
       "file": "data/odds/2024-11-09.json.gz",
-      "rows": 10081,
-      "size_bytes": 57806
+      "rows": 16031,
+      "size_bytes": 91902
     },
     {
       "date": "2024-11-10",
       "file": "data/odds/2024-11-10.json.gz",
-      "rows": 10045,
-      "size_bytes": 56732
+      "rows": 21639,
+      "size_bytes": 117414
     },
     {
       "date": "2024-11-15",
@@ -6993,14 +5769,14 @@
     {
       "date": "2024-11-16",
       "file": "data/odds/2024-11-16.json.gz",
-      "rows": 14207,
-      "size_bytes": 77956
+      "rows": 19347,
+      "size_bytes": 107519
     },
     {
       "date": "2024-11-17",
       "file": "data/odds/2024-11-17.json.gz",
-      "rows": 14006,
-      "size_bytes": 76265
+      "rows": 21800,
+      "size_bytes": 118259
     },
     {
       "date": "2024-11-22",
@@ -7011,14 +5787,14 @@
     {
       "date": "2024-11-23",
       "file": "data/odds/2024-11-23.json.gz",
-      "rows": 12712,
-      "size_bytes": 70637
+      "rows": 18952,
+      "size_bytes": 106089
     },
     {
       "date": "2024-11-24",
       "file": "data/odds/2024-11-24.json.gz",
-      "rows": 10728,
-      "size_bytes": 61071
+      "rows": 26042,
+      "size_bytes": 135194
     },
     {
       "date": "2024-11-29",
@@ -7029,14 +5805,14 @@
     {
       "date": "2024-11-30",
       "file": "data/odds/2024-11-30.json.gz",
-      "rows": 11478,
-      "size_bytes": 64345
+      "rows": 16908,
+      "size_bytes": 95547
     },
     {
       "date": "2024-12-01",
       "file": "data/odds/2024-12-01.json.gz",
-      "rows": 12894,
-      "size_bytes": 69279
+      "rows": 22212,
+      "size_bytes": 119130
     },
     {
       "date": "2024-12-06",
@@ -7047,14 +5823,14 @@
     {
       "date": "2024-12-07",
       "file": "data/odds/2024-12-07.json.gz",
-      "rows": 11181,
-      "size_bytes": 62391
+      "rows": 17421,
+      "size_bytes": 97893
     },
     {
       "date": "2024-12-08",
       "file": "data/odds/2024-12-08.json.gz",
-      "rows": 12542,
-      "size_bytes": 69173
+      "rows": 24119,
+      "size_bytes": 131941
     },
     {
       "date": "2024-12-13",
@@ -7065,14 +5841,14 @@
     {
       "date": "2024-12-14",
       "file": "data/odds/2024-12-14.json.gz",
-      "rows": 12379,
-      "size_bytes": 68174
+      "rows": 18619,
+      "size_bytes": 103982
     },
     {
       "date": "2024-12-15",
       "file": "data/odds/2024-12-15.json.gz",
-      "rows": 12669,
-      "size_bytes": 71794
+      "rows": 21913,
+      "size_bytes": 123358
     },
     {
       "date": "2024-12-20",
@@ -7083,14 +5859,14 @@
     {
       "date": "2024-12-21",
       "file": "data/odds/2024-12-21.json.gz",
-      "rows": 15441,
-      "size_bytes": 85190
+      "rows": 21681,
+      "size_bytes": 120861
     },
     {
       "date": "2024-12-22",
       "file": "data/odds/2024-12-22.json.gz",
-      "rows": 14006,
-      "size_bytes": 78314
+      "rows": 24974,
+      "size_bytes": 137060
     },
     {
       "date": "2024-12-27",
@@ -7101,14 +5877,14 @@
     {
       "date": "2024-12-28",
       "file": "data/odds/2024-12-28.json.gz",
-      "rows": 16912,
-      "size_bytes": 92855
+      "rows": 22112,
+      "size_bytes": 122707
     },
     {
       "date": "2024-12-29",
       "file": "data/odds/2024-12-29.json.gz",
-      "rows": 15010,
-      "size_bytes": 84060
+      "rows": 24900,
+      "size_bytes": 138304
     },
     {
       "date": "2025-01-03",
@@ -7119,14 +5895,14 @@
     {
       "date": "2025-01-04",
       "file": "data/odds/2025-01-04.json.gz",
-      "rows": 14207,
-      "size_bytes": 80370
+      "rows": 19927,
+      "size_bytes": 113388
     },
     {
       "date": "2025-01-05",
       "file": "data/odds/2025-01-05.json.gz",
-      "rows": 13129,
-      "size_bytes": 73367
+      "rows": 22804,
+      "size_bytes": 126665
     },
     {
       "date": "2025-01-10",
@@ -7137,14 +5913,14 @@
     {
       "date": "2025-01-11",
       "file": "data/odds/2025-01-11.json.gz",
-      "rows": 13857,
-      "size_bytes": 78105
+      "rows": 20097,
+      "size_bytes": 114190
     },
     {
       "date": "2025-01-12",
       "file": "data/odds/2025-01-12.json.gz",
-      "rows": 12238,
-      "size_bytes": 69557
+      "rows": 22418,
+      "size_bytes": 126473
     },
     {
       "date": "2025-01-17",
@@ -7155,14 +5931,14 @@
     {
       "date": "2025-01-18",
       "file": "data/odds/2025-01-18.json.gz",
-      "rows": 14296,
-      "size_bytes": 80364
+      "rows": 20016,
+      "size_bytes": 113232
     },
     {
       "date": "2025-01-19",
       "file": "data/odds/2025-01-19.json.gz",
-      "rows": 14653,
-      "size_bytes": 81860
+      "rows": 24112,
+      "size_bytes": 134751
     },
     {
       "date": "2025-01-24",
@@ -7173,14 +5949,14 @@
     {
       "date": "2025-01-25",
       "file": "data/odds/2025-01-25.json.gz",
-      "rows": 14653,
-      "size_bytes": 84253
+      "rows": 20893,
+      "size_bytes": 120064
     },
     {
       "date": "2025-01-26",
       "file": "data/odds/2025-01-26.json.gz",
-      "rows": 13939,
-      "size_bytes": 80235
+      "rows": 24119,
+      "size_bytes": 138353
     },
     {
       "date": "2025-02-07",
@@ -7191,14 +5967,14 @@
     {
       "date": "2025-02-08",
       "file": "data/odds/2025-02-08.json.gz",
-      "rows": 14296,
-      "size_bytes": 80770
+      "rows": 20536,
+      "size_bytes": 116704
     },
     {
       "date": "2025-02-09",
       "file": "data/odds/2025-02-09.json.gz",
-      "rows": 15367,
-      "size_bytes": 87613
+      "rows": 25042,
+      "size_bytes": 142954
     },
     {
       "date": "2025-02-14",
@@ -7209,14 +5985,14 @@
     {
       "date": "2025-02-15",
       "file": "data/odds/2025-02-15.json.gz",
-      "rows": 14794,
-      "size_bytes": 84196
+      "rows": 20514,
+      "size_bytes": 116921
     },
     {
       "date": "2025-02-16",
       "file": "data/odds/2025-02-16.json.gz",
-      "rows": 15084,
-      "size_bytes": 84824
+      "rows": 25621,
+      "size_bytes": 142984
     },
     {
       "date": "2025-02-21",
@@ -7227,14 +6003,14 @@
     {
       "date": "2025-02-22",
       "file": "data/odds/2025-02-22.json.gz",
-      "rows": 15084,
-      "size_bytes": 85536
+      "rows": 20224,
+      "size_bytes": 115148
     },
     {
       "date": "2025-02-23",
       "file": "data/odds/2025-02-23.json.gz",
-      "rows": 15953,
-      "size_bytes": 87645
+      "rows": 24765,
+      "size_bytes": 136554
     },
     {
       "date": "2025-02-28",
@@ -7245,14 +6021,14 @@
     {
       "date": "2025-03-01",
       "file": "data/odds/2025-03-01.json.gz",
-      "rows": 12252,
-      "size_bytes": 70686
+      "rows": 19242,
+      "size_bytes": 110670
     },
     {
       "date": "2025-03-02",
       "file": "data/odds/2025-03-02.json.gz",
-      "rows": 13582,
-      "size_bytes": 78138
+      "rows": 23331,
+      "size_bytes": 132452
     },
     {
       "date": "2025-03-07",
@@ -7263,14 +6039,14 @@
     {
       "date": "2025-03-08",
       "file": "data/odds/2025-03-08.json.gz",
-      "rows": 15477,
-      "size_bytes": 77604
+      "rows": 19309,
+      "size_bytes": 109437
     },
     {
       "date": "2025-03-09",
       "file": "data/odds/2025-03-09.json.gz",
-      "rows": 13292,
-      "size_bytes": 75607
+      "rows": 23398,
+      "size_bytes": 131261
     },
     {
       "date": "2025-03-14",
@@ -7281,14 +6057,14 @@
     {
       "date": "2025-03-15",
       "file": "data/odds/2025-03-15.json.gz",
-      "rows": 11732,
-      "size_bytes": 67211
+      "rows": 18722,
+      "size_bytes": 107280
     },
     {
       "date": "2025-03-16",
       "file": "data/odds/2025-03-16.json.gz",
-      "rows": 16260,
-      "size_bytes": 86670
+      "rows": 25652,
+      "size_bytes": 139397
     },
     {
       "date": "2025-03-21",
@@ -7299,14 +6075,14 @@
     {
       "date": "2025-03-22",
       "file": "data/odds/2025-03-22.json.gz",
-      "rows": 11895,
-      "size_bytes": 68022
+      "rows": 18655,
+      "size_bytes": 106717
     },
     {
       "date": "2025-03-23",
       "file": "data/odds/2025-03-23.json.gz",
-      "rows": 15482,
-      "size_bytes": 84436
+      "rows": 25588,
+      "size_bytes": 137762
     },
     {
       "date": "2025-03-28",
@@ -7317,14 +6093,14 @@
     {
       "date": "2025-03-29",
       "file": "data/odds/2025-03-29.json.gz",
-      "rows": 12542,
-      "size_bytes": 71133
+      "rows": 19822,
+      "size_bytes": 113025
     },
     {
       "date": "2025-03-30",
       "file": "data/odds/2025-03-30.json.gz",
-      "rows": 15010,
-      "size_bytes": 84598
+      "rows": 25190,
+      "size_bytes": 140552
     },
     {
       "date": "2025-04-04",
@@ -7335,14 +6111,14 @@
     {
       "date": "2025-04-05",
       "file": "data/odds/2025-04-05.json.gz",
-      "rows": 11605,
-      "size_bytes": 65324
+      "rows": 18365,
+      "size_bytes": 104258
     },
     {
       "date": "2025-04-06",
       "file": "data/odds/2025-04-06.json.gz",
-      "rows": 12422,
-      "size_bytes": 69571
+      "rows": 24916,
+      "size_bytes": 133766
     },
     {
       "date": "2025-04-11",
@@ -7353,14 +6129,14 @@
     {
       "date": "2025-04-12",
       "file": "data/odds/2025-04-12.json.gz",
-      "rows": 10795,
-      "size_bytes": 61318
+      "rows": 17265,
+      "size_bytes": 98412
     },
     {
       "date": "2025-04-13",
       "file": "data/odds/2025-04-13.json.gz",
-      "rows": 15469,
-      "size_bytes": 82123
+      "rows": 23479,
+      "size_bytes": 124679
     },
     {
       "date": "2025-04-18",
@@ -7371,14 +6147,14 @@
     {
       "date": "2025-04-19",
       "file": "data/odds/2025-04-19.json.gz",
-      "rows": 13970,
-      "size_bytes": 78097
+      "rows": 20960,
+      "size_bytes": 118100
     },
     {
       "date": "2025-04-20",
       "file": "data/odds/2025-04-20.json.gz",
-      "rows": 13201,
-      "size_bytes": 71615
+      "rows": 23738,
+      "size_bytes": 128370
     },
     {
       "date": "2025-04-25",
@@ -7389,14 +6165,14 @@
     {
       "date": "2025-04-26",
       "file": "data/odds/2025-04-26.json.gz",
-      "rows": 12319,
-      "size_bytes": 68518
+      "rows": 19599,
+      "size_bytes": 110243
     },
     {
       "date": "2025-04-27",
       "file": "data/odds/2025-04-27.json.gz",
-      "rows": 17331,
-      "size_bytes": 93024
+      "rows": 25787,
+      "size_bytes": 139651
     },
     {
       "date": "2025-05-02",
@@ -7407,32 +6183,32 @@
     {
       "date": "2025-05-03",
       "file": "data/odds/2025-05-03.json.gz",
-      "rows": 11605,
-      "size_bytes": 65862
+      "rows": 15765,
+      "size_bytes": 89357
     },
     {
       "date": "2025-05-04",
       "file": "data/odds/2025-05-04.json.gz",
-      "rows": 13062,
-      "size_bytes": 72153
+      "rows": 20730,
+      "size_bytes": 114299
     },
     {
       "date": "2025-05-09",
       "file": "data/odds/2025-05-09.json.gz",
-      "rows": 17682,
-      "size_bytes": 99326
+      "rows": 16642,
+      "size_bytes": 93190
     },
     {
       "date": "2025-05-10",
       "file": "data/odds/2025-05-10.json.gz",
-      "rows": 9228,
-      "size_bytes": 53049
+      "rows": 16508,
+      "size_bytes": 94972
     },
     {
       "date": "2025-05-11",
       "file": "data/odds/2025-05-11.json.gz",
-      "rows": 14463,
-      "size_bytes": 76247
+      "rows": 21254,
+      "size_bytes": 114196
     },
     {
       "date": "2025-05-16",
@@ -7443,14 +6219,14 @@
     {
       "date": "2025-05-17",
       "file": "data/odds/2025-05-17.json.gz",
-      "rows": 10014,
-      "size_bytes": 57559
+      "rows": 15727,
+      "size_bytes": 90579
     },
     {
       "date": "2025-05-18",
       "file": "data/odds/2025-05-18.json.gz",
-      "rows": 12851,
-      "size_bytes": 71055
+      "rows": 19872,
+      "size_bytes": 110957
     },
     {
       "date": "2025-05-23",
@@ -7461,14 +6237,14 @@
     {
       "date": "2025-05-24",
       "file": "data/odds/2025-05-24.json.gz",
-      "rows": 9027,
-      "size_bytes": 50816
+      "rows": 14747,
+      "size_bytes": 83583
     },
     {
       "date": "2025-05-25",
       "file": "data/odds/2025-05-25.json.gz",
-      "rows": 10831,
-      "size_bytes": 61222
+      "rows": 20109,
+      "size_bytes": 109809
     },
     {
       "date": "2025-05-30",
@@ -7479,14 +6255,14 @@
     {
       "date": "2025-05-31",
       "file": "data/odds/2025-05-31.json.gz",
-      "rows": 9221,
-      "size_bytes": 53239
+      "rows": 16211,
+      "size_bytes": 93516
     },
     {
       "date": "2025-06-01",
       "file": "data/odds/2025-06-01.json.gz",
-      "rows": 9027,
-      "size_bytes": 51938
+      "rows": 17348,
+      "size_bytes": 96645
     },
     {
       "date": "2025-06-06",
@@ -7497,14 +6273,14 @@
     {
       "date": "2025-06-07",
       "file": "data/odds/2025-06-07.json.gz",
-      "rows": 7170,
-      "size_bytes": 41326
+      "rows": 14450,
+      "size_bytes": 82903
     },
     {
       "date": "2025-06-08",
       "file": "data/odds/2025-06-08.json.gz",
-      "rows": 9398,
-      "size_bytes": 53126
+      "rows": 18432,
+      "size_bytes": 104029
     },
     {
       "date": "2025-06-13",
@@ -7515,14 +6291,14 @@
     {
       "date": "2025-06-14",
       "file": "data/odds/2025-06-14.json.gz",
-      "rows": 10855,
-      "size_bytes": 61699
+      "rows": 16338,
+      "size_bytes": 93345
     },
     {
       "date": "2025-06-15",
       "file": "data/odds/2025-06-15.json.gz",
-      "rows": 12240,
-      "size_bytes": 67924
+      "rows": 18027,
+      "size_bytes": 101396
     },
     {
       "date": "2025-06-20",
@@ -7533,14 +6309,14 @@
     {
       "date": "2025-06-21",
       "file": "data/odds/2025-06-21.json.gz",
-      "rows": 8581,
-      "size_bytes": 48783
+      "rows": 15281,
+      "size_bytes": 87126
     },
     {
       "date": "2025-06-22",
       "file": "data/odds/2025-06-22.json.gz",
-      "rows": 12379,
-      "size_bytes": 70076
+      "rows": 20404,
+      "size_bytes": 114674
     },
     {
       "date": "2025-06-27",
@@ -7551,14 +6327,14 @@
     {
       "date": "2025-06-28",
       "file": "data/odds/2025-06-28.json.gz",
-      "rows": 10982,
-      "size_bytes": 62802
+      "rows": 17742,
+      "size_bytes": 101678
     },
     {
       "date": "2025-06-29",
       "file": "data/odds/2025-06-29.json.gz",
-      "rows": 11835,
-      "size_bytes": 66669
+      "rows": 22895,
+      "size_bytes": 123240
     },
     {
       "date": "2025-07-04",
@@ -7569,14 +6345,14 @@
     {
       "date": "2025-07-05",
       "file": "data/odds/2025-07-05.json.gz",
-      "rows": 7920,
-      "size_bytes": 45625
+      "rows": 13983,
+      "size_bytes": 80465
     },
     {
       "date": "2025-07-06",
       "file": "data/odds/2025-07-06.json.gz",
-      "rows": 10891,
-      "size_bytes": 61935
+      "rows": 17622,
+      "size_bytes": 100956
     },
     {
       "date": "2025-07-11",
@@ -7587,14 +6363,14 @@
     {
       "date": "2025-07-12",
       "file": "data/odds/2025-07-12.json.gz",
-      "rows": 9561,
-      "size_bytes": 54496
+      "rows": 16841,
+      "size_bytes": 96461
     },
     {
       "date": "2025-07-13",
       "file": "data/odds/2025-07-13.json.gz",
-      "rows": 11085,
-      "size_bytes": 62425
+      "rows": 18056,
+      "size_bytes": 101005
     },
     {
       "date": "2025-07-18",
@@ -7605,14 +6381,14 @@
     {
       "date": "2025-07-19",
       "file": "data/odds/2025-07-19.json.gz",
-      "rows": 9561,
-      "size_bytes": 54681
+      "rows": 15741,
+      "size_bytes": 90114
     },
     {
       "date": "2025-07-20",
       "file": "data/odds/2025-07-20.json.gz",
-      "rows": 12036,
-      "size_bytes": 69250
+      "rows": 20061,
+      "size_bytes": 114403
     },
     {
       "date": "2025-07-25",
@@ -7623,8 +6399,8 @@
     {
       "date": "2025-07-26",
       "file": "data/odds/2025-07-26.json.gz",
-      "rows": 10105,
-      "size_bytes": 58007
+      "rows": 14435,
+      "size_bytes": 83046
     },
     {
       "date": "2025-07-27",
@@ -7641,8 +6417,8 @@
     {
       "date": "2025-08-02",
       "file": "data/odds/2025-08-02.json.gz",
-      "rows": 15319,
-      "size_bytes": 85967
+      "rows": 8981,
+      "size_bytes": 51204
     },
     {
       "date": "2025-08-03",
@@ -7659,8 +6435,14 @@
     {
       "date": "2025-08-09",
       "file": "data/odds/2025-08-09.json.gz",
-      "rows": 8387,
-      "size_bytes": 47969
+      "rows": 4620,
+      "size_bytes": 26777
+    },
+    {
+      "date": "2025-08-10",
+      "file": "data/odds/2025-08-10.json.gz",
+      "rows": 12221,
+      "size_bytes": 70067
     },
     {
       "date": "2025-08-15",
@@ -7671,14 +6453,14 @@
     {
       "date": "2025-08-16",
       "file": "data/odds/2025-08-16.json.gz",
-      "rows": 10105,
-      "size_bytes": 57441
+      "rows": 16515,
+      "size_bytes": 94340
     },
     {
       "date": "2025-08-17",
       "file": "data/odds/2025-08-17.json.gz",
-      "rows": 13939,
-      "size_bytes": 79045
+      "rows": 18619,
+      "size_bytes": 105505
     },
     {
       "date": "2025-08-22",
@@ -7689,14 +6471,14 @@
     {
       "date": "2025-08-23",
       "file": "data/odds/2025-08-23.json.gz",
-      "rows": 13613,
-      "size_bytes": 77818
+      "rows": 19096,
+      "size_bytes": 109238
     },
     {
       "date": "2025-08-24",
       "file": "data/odds/2025-08-24.json.gz",
-      "rows": 12379,
-      "size_bytes": 70149
+      "rows": 20047,
+      "size_bytes": 112916
     },
     {
       "date": "2025-08-29",
@@ -7707,14 +6489,14 @@
     {
       "date": "2025-08-30",
       "file": "data/odds/2025-08-30.json.gz",
-      "rows": 11739,
-      "size_bytes": 67070
+      "rows": 19539,
+      "size_bytes": 112106
     },
     {
       "date": "2025-08-31",
       "file": "data/odds/2025-08-31.json.gz",
-      "rows": 14363,
-      "size_bytes": 80345
+      "rows": 22388,
+      "size_bytes": 124747
     },
     {
       "date": "2025-09-05",
@@ -7725,14 +6507,14 @@
     {
       "date": "2025-09-06",
       "file": "data/odds/2025-09-06.json.gz",
-      "rows": 12018,
-      "size_bytes": 68625
+      "rows": 18718,
+      "size_bytes": 107195
     },
     {
       "date": "2025-09-07",
       "file": "data/odds/2025-09-07.json.gz",
-      "rows": 13195,
-      "size_bytes": 72737
+      "rows": 20573,
+      "size_bytes": 115107
     },
     {
       "date": "2025-09-12",
@@ -7743,14 +6525,14 @@
     {
       "date": "2025-09-13",
       "file": "data/odds/2025-09-13.json.gz",
-      "rows": 8387,
-      "size_bytes": 48149
+      "rows": 15897,
+      "size_bytes": 91287
     },
     {
       "date": "2025-09-14",
       "file": "data/odds/2025-09-14.json.gz",
-      "rows": 11024,
-      "size_bytes": 62101
+      "rows": 18172,
+      "size_bytes": 102396
     },
     {
       "date": "2025-09-19",
@@ -7761,14 +6543,14 @@
     {
       "date": "2025-09-20",
       "file": "data/odds/2025-09-20.json.gz",
-      "rows": 13970,
-      "size_bytes": 77162
+      "rows": 20610,
+      "size_bytes": 115181
     },
     {
       "date": "2025-09-21",
       "file": "data/odds/2025-09-21.json.gz",
-      "rows": 14032,
-      "size_bytes": 77020
+      "rows": 21767,
+      "size_bytes": 119586
     },
     {
       "date": "2025-09-26",
@@ -7779,14 +6561,14 @@
     {
       "date": "2025-09-27",
       "file": "data/odds/2025-09-27.json.gz",
-      "rows": 12616,
-      "size_bytes": 70940
+      "rows": 20108,
+      "size_bytes": 113983
     },
     {
       "date": "2025-09-28",
       "file": "data/odds/2025-09-28.json.gz",
-      "rows": 13634,
-      "size_bytes": 76541
+      "rows": 21659,
+      "size_bytes": 121554
     },
     {
       "date": "2025-10-03",
@@ -7797,8 +6579,8 @@
     {
       "date": "2025-10-04",
       "file": "data/odds/2025-10-04.json.gz",
-      "rows": 23235,
-      "size_bytes": 129544
+      "rows": 14006,
+      "size_bytes": 78885
     },
     {
       "date": "2025-10-17",
@@ -7809,14 +6591,14 @@
     {
       "date": "2025-10-18",
       "file": "data/odds/2025-10-18.json.gz",
-      "rows": 14147,
-      "size_bytes": 79748
+      "rows": 19807,
+      "size_bytes": 112150
     },
     {
       "date": "2025-10-19",
       "file": "data/odds/2025-10-19.json.gz",
-      "rows": 16815,
-      "size_bytes": 90303
+      "rows": 26475,
+      "size_bytes": 143558
     },
     {
       "date": "2025-10-24",
@@ -7827,14 +6609,14 @@
     {
       "date": "2025-10-25",
       "file": "data/odds/2025-10-25.json.gz",
-      "rows": 15441,
-      "size_bytes": 84418
+      "rows": 21161,
+      "size_bytes": 117332
     },
     {
       "date": "2025-10-26",
       "file": "data/odds/2025-10-26.json.gz",
-      "rows": 13129,
-      "size_bytes": 71269
+      "rows": 29305,
+      "size_bytes": 146709
     },
     {
       "date": "2025-10-31",
@@ -7845,14 +6627,14 @@
     {
       "date": "2025-11-01",
       "file": "data/odds/2025-11-01.json.gz",
-      "rows": 15084,
-      "size_bytes": 82943
+      "rows": 21324,
+      "size_bytes": 118922
     },
     {
       "date": "2025-11-02",
       "file": "data/odds/2025-11-02.json.gz",
-      "rows": 15441,
-      "size_bytes": 84443
+      "rows": 24239,
+      "size_bytes": 131536
     },
     {
       "date": "2025-11-07",
@@ -7863,14 +6645,14 @@
     {
       "date": "2025-11-08",
       "file": "data/odds/2025-11-08.json.gz",
-      "rows": 13843,
-      "size_bytes": 76917
+      "rows": 20083,
+      "size_bytes": 112651
     },
     {
       "date": "2025-11-09",
       "file": "data/odds/2025-11-09.json.gz",
-      "rows": 13270,
-      "size_bytes": 74095
+      "rows": 22372,
+      "size_bytes": 123387
     },
     {
       "date": "2025-11-14",
@@ -7881,14 +6663,14 @@
     {
       "date": "2025-11-15",
       "file": "data/odds/2025-11-15.json.gz",
-      "rows": 12252,
-      "size_bytes": 68633
+      "rows": 18202,
+      "size_bytes": 102898
     },
     {
       "date": "2025-11-16",
       "file": "data/odds/2025-11-16.json.gz",
-      "rows": 13242,
-      "size_bytes": 72718
+      "rows": 22054,
+      "size_bytes": 118706
     },
     {
       "date": "2025-11-21",
@@ -7899,14 +6681,14 @@
     {
       "date": "2025-11-22",
       "file": "data/odds/2025-11-22.json.gz",
-      "rows": 15158,
-      "size_bytes": 82418
+      "rows": 21108,
+      "size_bytes": 116638
     },
     {
       "date": "2025-11-23",
       "file": "data/odds/2025-11-23.json.gz",
-      "rows": 13790,
-      "size_bytes": 75234
+      "rows": 24649,
+      "size_bytes": 128992
     },
     {
       "date": "2025-11-28",
@@ -7917,14 +6699,14 @@
     {
       "date": "2025-11-29",
       "file": "data/odds/2025-11-29.json.gz",
-      "rows": 15084,
-      "size_bytes": 82537
+      "rows": 20804,
+      "size_bytes": 114965
     },
     {
       "date": "2025-11-30",
       "file": "data/odds/2025-11-30.json.gz",
-      "rows": 18341,
-      "size_bytes": 95514
+      "rows": 25615,
+      "size_bytes": 136395
     },
     {
       "date": "2025-12-05",
@@ -7935,14 +6717,14 @@
     {
       "date": "2025-12-06",
       "file": "data/odds/2025-12-06.json.gz",
-      "rows": 14363,
-      "size_bytes": 79391
+      "rows": 20313,
+      "size_bytes": 113620
     },
     {
       "date": "2025-12-07",
       "file": "data/odds/2025-12-07.json.gz",
-      "rows": 13790,
-      "size_bytes": 76006
+      "rows": 21443,
+      "size_bytes": 118396
     },
     {
       "date": "2025-12-12",
@@ -7953,14 +6735,14 @@
     {
       "date": "2025-12-13",
       "file": "data/odds/2025-12-13.json.gz",
-      "rows": 13203,
-      "size_bytes": 72619
+      "rows": 18403,
+      "size_bytes": 102625
     },
     {
       "date": "2025-12-14",
       "file": "data/odds/2025-12-14.json.gz",
-      "rows": 12952,
-      "size_bytes": 72280
+      "rows": 19170,
+      "size_bytes": 107900
     },
     {
       "date": "2025-12-19",
@@ -7971,32 +6753,32 @@
     {
       "date": "2025-12-20",
       "file": "data/odds/2025-12-20.json.gz",
-      "rows": 15084,
-      "size_bytes": 82417
+      "rows": 19994,
+      "size_bytes": 110727
     },
     {
       "date": "2025-12-21",
       "file": "data/odds/2025-12-21.json.gz",
-      "rows": 15872,
-      "size_bytes": 85628
+      "rows": 24833,
+      "size_bytes": 132794
     },
     {
       "date": "2025-12-26",
       "file": "data/odds/2025-12-26.json.gz",
-      "rows": 22691,
-      "size_bytes": 125470
+      "rows": 21294,
+      "size_bytes": 117713
     },
     {
       "date": "2025-12-27",
       "file": "data/odds/2025-12-27.json.gz",
-      "rows": 15441,
-      "size_bytes": 85965
+      "rows": 22469,
+      "size_bytes": 125394
     },
     {
       "date": "2025-12-28",
       "file": "data/odds/2025-12-28.json.gz",
-      "rows": 13939,
-      "size_bytes": 76340
+      "rows": 24045,
+      "size_bytes": 130524
     }
   ],
   "fields": [
@@ -8009,5 +6791,5 @@
     "is_capped_odds",
     "arrival_order"
   ],
-  "generated_at": "2026-06-13T03:31:07.577501+00:00"
+  "generated_at": "2026-06-16T05:45:20.054426+00:00"
 }
